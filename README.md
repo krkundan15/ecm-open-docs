@@ -1,5 +1,13 @@
 # ContentDesk
 
+> ### Help shape the ContentDesk core engine
+>
+> I’m looking for engineers with deep experience managing unstructured data at enterprise scale. If you share my commitment to open-source development, I’d welcome your collaboration.
+>
+> Our first priority is a secure content engine that can manage billions of documents while enforcing access controls, verifying document integrity and maintaining a complete audit trail.
+>
+> [Introduce yourself on GitHub](https://github.com/krkundan15/ecm-open-docs/issues/new?title=ContentDesk%20collaboration) and share the area you’d like to contribute to.
+
 **Proposed development roadmap** · [Phases and milestones](docs/ContentDesk-Roadmap.html) · [Markdown](docs/ContentDesk-Roadmap.md) · [Printable PDF](docs/ContentDesk-Roadmap.pdf)
 
 [Open the local presentation library](ContentDesk.html) · [Core architecture video](docs/ContentDesk-Architecture.mp4) · [Presentation slides](docs/ContentDesk-Architecture-Slides.pdf) · [Business and technology pillars](docs/ContentDesk-Pillars.svg)
