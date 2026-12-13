@@ -1,5 +1,12 @@
 # ContentDesk
 
+Watch how ContentDesk connects a business answer to the original document, then explore the engine behind it. **Unmute either video for narration.**
+
+| Product vision · 1:59 | Core architecture · 3:29 |
+| :--- | :--- |
+| https://github.com/user-attachments/assets/95a18804-45d3-4ab9-adb5-03b1e4a1d6f3 | https://github.com/user-attachments/assets/63d9ed8a-6ec8-4a71-8b45-aeb86469c1fe |
+| [Download MP4](docs/ContentDesk-Vision.mp4?raw=true) · [English captions](docs/ContentDesk-Vision.srt) | [Download MP4](docs/ContentDesk-Architecture.mp4?raw=true) · [English captions](docs/ContentDesk-Architecture.srt) |
+
 > ### Help shape the ContentDesk core engine
 >
 > I’m looking for engineers with deep experience managing unstructured data at enterprise scale. If you share my commitment to open-source development, I’d welcome your collaboration.
@@ -10,9 +17,9 @@
 
 **Proposed development roadmap** · [Phases and milestones](docs/ContentDesk-Roadmap.html) · [Markdown](docs/ContentDesk-Roadmap.md) · [Printable PDF](docs/ContentDesk-Roadmap.pdf)
 
-[Open the local presentation library](ContentDesk.html) · [Core architecture video](docs/ContentDesk-Architecture.mp4) · [Presentation slides](docs/ContentDesk-Architecture-Slides.pdf) · [Business and technology pillars](docs/ContentDesk-Pillars.svg)
+[Open the local presentation library](ContentDesk.html) · [Presentation slides](docs/ContentDesk-Architecture-Slides.pdf) · [Business and technology pillars](docs/ContentDesk-Pillars.svg)
 
-[Product vision](docs/vision.md) · [Interactive brief](docs/vision.html) · [Narrated concept demo](docs/ContentDesk-Vision.mp4)
+[Product vision](docs/vision.md) · [Interactive brief](docs/vision.html)
 
 **Proposed enterprise architecture** · [Illustrated guide](docs/ContentDesk-Architecture.html) · [Markdown](docs/ContentDesk-Architecture.md) · [Printable PDF](docs/ContentDesk-Architecture.pdf)
 
