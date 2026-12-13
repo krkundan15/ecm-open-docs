@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 876" role="img" aria-labelledby="pillartitle pillardesc">
+<title id="pillartitle">ContentDesk connects four business pillars to four technology pillars</title>
+<desc id="pillardesc">From left to right, native integration enables freedom to move content, document intelligence delivers reliable information, workflow services enable faster verifiable decisions and the content engine provides continuity at scale. All four work through ContentDesk.</desc>
+<rect width="1440" height="876" fill="#f4f8f6" rx="22"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#082f32">
+<g font-size="21" letter-spacing="3.5" font-weight="700"><text x="32" y="48">BUSINESS PILLARS</text><text x="32" y="839">TECHNOLOGY PILLARS</text></g>
+<g fill="#45655f" font-size="20" text-anchor="end"><text x="1408" y="48">What the enterprise needs</text><text x="1408" y="839">What the product provides</text></g>
+<g transform="translate(32,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B01</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Freedom to</text><text x="20" y="132">move content</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Change systems without</text><text x="21" y="209">losing record history.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T01</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Native data</text><text x="20" y="132">integration</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Built-in ETL, mappings,</text><text x="21" y="209">reconciliation and export.</text></g></g></g><g transform="translate(380,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B02</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Reliable business</text><text x="20" y="132">information</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Turn print and handwriting</text><text x="21" y="209">into facts people can check.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T02</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Document</text><text x="20" y="132">intelligence</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Native OCR, ICR and</text><text x="21" y="209">open-source AI models.</text></g></g></g><g transform="translate(728,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B03</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Faster, verifiable</text><text x="20" y="132">decisions</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Ask in plain language and</text><text x="21" y="209">check the original in context.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T03</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Evidence and</text><text x="20" y="132">workflow services</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Natural-language UI, API,</text><text x="21" y="209">MCP and review history.</text></g></g></g><g transform="translate(1076,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B04</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Continuity</text><text x="20" y="132">at scale</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Keep every permitted version</text><text x="21" y="209">available as volumes grow.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T04</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Scalable</text><text x="20" y="132">content engine</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Versioned storage, verified</text><text x="21" y="209">reads, holds and recovery.</text></g></g></g>
+<rect x="32" y="374" width="1376" height="129" rx="17" fill="#082f32"/>
+<g text-anchor="middle"><text x="720" y="435" fill="#fff" font-size="54" font-weight="650" letter-spacing="-1.6">ContentDesk</text><text x="720" y="476" font-size="24" fill="#a1efd2">One record, one access policy and a direct link from each answer to the evidence</text></g>
+</g></svg>

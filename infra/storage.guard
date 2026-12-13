@@ -1,0 +1,32 @@
+rule private_versioned_storage {
+    Resources.Documents {
+        DeletionPolicy == 'Retain'
+        UpdateReplacePolicy == 'Retain'
+        Properties {
+            VersioningConfiguration.Status == 'Enabled'
+            PublicAccessBlockConfiguration {
+                BlockPublicAcls == true
+                BlockPublicPolicy == true
+                IgnorePublicAcls == true
+                RestrictPublicBuckets == true
+            }
+            BucketEncryption.ServerSideEncryptionConfiguration[0].ServerSideEncryptionByDefault.SSEAlgorithm == 'AES256'
+        }
+    }
+}
+rule require_tls {
+    Resources.SecureTransport.Properties.PolicyDocument.Statement[0] {
+        Effect == 'Deny'
+        Principal == '*'
+        Action == 's3:*'
+        Condition.Bool['aws:SecureTransport'] == 'false'
+    }
+}
+rule recoverable_catalogue {
+    Resources.Catalogue {
+        DeletionPolicy == 'Retain'
+        UpdateReplacePolicy == 'Retain'
+        Properties.SSESpecification.SSEEnabled == true
+        Properties.PointInTimeRecoverySpecification.PointInTimeRecoveryEnabled == true
+    }
+}

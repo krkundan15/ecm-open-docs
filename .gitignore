@@ -1,0 +1,14 @@
+node_modules/
+.env*
+!.env.example
+.aws/
+*.pem
+*.key
+*.log
+*.sqlite*
+.local/
+coverage/
+test-results/
+.DS_Store
+Thumbs.db
+.venv/

@@ -1,0 +1,54 @@
+# ContentDesk
+
+**Proposed development roadmap** · [Phases and milestones](docs/ContentDesk-Roadmap.html) · [Markdown](docs/ContentDesk-Roadmap.md) · [Printable PDF](docs/ContentDesk-Roadmap.pdf)
+
+[Open the local presentation library](ContentDesk.html) · [Core architecture video](docs/ContentDesk-Architecture.mp4) · [Presentation slides](docs/ContentDesk-Architecture-Slides.pdf) · [Business and technology pillars](docs/ContentDesk-Pillars.svg)
+
+[Product vision](docs/vision.md) · [Interactive brief](docs/vision.html) · [Narrated concept demo](docs/ContentDesk-Vision.mp4)
+
+**Proposed enterprise architecture** · [Illustrated guide](docs/ContentDesk-Architecture.html) · [Markdown](docs/ContentDesk-Architecture.md) · [Printable PDF](docs/ContentDesk-Architecture.pdf)
+
+A case officer can find a customer, file a document and retrieve an exact revision without navigating folders. This repository implements the first workflow from the [shared product conversation](https://chatgpt.com/share/6b1db986-bed8-83ec-99ee-276acabfb025?no_universal_links=1). It includes a browser interface, a Node.js API, local and AWS storage, and repeatable tests.
+
+**Use synthetic records only.** This is a single-operator development prototype. The case officer is a fictional persona. Anyone with access to the local endpoint can use the demo. Do not expose it to a network.
+
+## Start here
+
+From this folder on the prepared Windows machine, choose one command. Keep the terminal open. If a server is already running, use its link.
+
+| Mode | Command | Open |
+| --- | --- | --- |
+| Local SQLite | `.\ContentDesk.cmd` | [Local workspace](http://127.0.0.1:4173) |
+| Private AWS storage | `.\ContentDesk.cmd --aws` | [Sydney workspace](http://127.0.0.1:4174) |
+
+The two stores are independent. On another machine install Node.js 24 and pnpm 11, then run `pnpm install --frozen-lockfile`. Use `pnpm start` or `pnpm run start:aws`. AWS mode also needs an authenticated AWS CLI v2 profile and the storage stack. [Operations and costs](docs/aws.md) covers startup, verification, stopping and retirement.
+
+## Two-minute demo
+
+1. Find `CUST1001` and check Olivia Bennett's name. On a phone, open the menu first.
+2. Choose **Power of Attorney**, select **Version 1**, then **Download v1**. Look for the SHA-256 confirmation. Click the sample image to inspect the full page.
+3. Choose **Upload document** and file [authority-v1.txt](examples/authority-v1.txt) as *Authority Review* under Legal. If the record is already there, inspect its two versions or use a different title.
+4. Select **Add revision** and choose [authority-v2.txt](examples/authority-v2.txt). Refresh, search by title, then compare the two downloads. **Recent activity** shows the selected customer's revision history.
+5. Switch to a different customer and verify the new filing is absent.
+
+## Project map
+
+| Area | Purpose |
+| --- | --- |
+| [Product brief and delivery gates](docs/product.md) | Vision, user experience, acceptance criteria, evidence still needed |
+| [Architecture](docs/architecture.md) | Request paths, integrity rules, API and target AWS design |
+| [Scale and economics](docs/scale.md) | Assumptions, workload calculator and benchmark plan |
+| [AWS operations](docs/aws.md) | Deployed resources, validation, profile and cleanup |
+| [Web](apps/web/) and [API](apps/api/) | Plain browser modules and Node.js service |
+| [Infrastructure](infra/) | CloudFormation template and project Guard rules |
+| [Tests](tests/) and [scripts](scripts/) | Local regression suite, live smoke test and calculator |
+| [Contributor context](AGENTS.md) | Scope and development conventions for later sessions |
+
+## Verify
+
+- `pnpm test` runs the offline suite. `node --test` is equivalent.
+- `pnpm run scale` prints three illustrative scenarios.
+- `pnpm run aws:check` checks the signed-in identity and validates the template with AWS.
+- `pnpm run aws:smoke` **writes two small synthetic revisions** to the configured development stack and reads them back. Run it only in the intended account.
+
+No model API, access key in the repo, hosted website or public bucket is required. The prototype has not been qualified for regulated records or billion-document workloads.

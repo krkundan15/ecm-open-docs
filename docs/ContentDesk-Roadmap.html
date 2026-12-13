@@ -1,0 +1,567 @@
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ContentDesk | Product development roadmap</title><style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}html{background:#e8eeeb;color:#13353a;font:16px/1.46 "Segoe UI",Arial,sans-serif;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{margin:0}a{color:#006956;text-underline-offset:.17em;text-decoration-thickness:.07em}a:hover{color:#ab5012}a:focus-visible{outline:3px solid #c86d1d}
+main{max-width:1000px;margin:auto;padding:32px 20px}
+.sheet{background:#fff;padding:48px 6.5% 34px;border-radius:8px;margin-bottom:28px;box-shadow:0 6px 35px #0f383511;position:relative;break-after:page}
+.sheet:last-child{break-after:auto}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;text-wrap:balance;line-height:1.09;letter-spacing:-.025em}h2{font-size:2.45em;margin:.58em 0 .52em;color:#062f31}h3{font-size:1.12em;color:#006452;line-height:1.27;margin:1.2em 0 .36em}p,ul,ol{margin:.65em 0}ul,ol{padding-left:1.4em}li{padding-left:.2em;margin:.37em 0}li::marker{color:#007661;font-weight:bold}strong{color:#062f31}code{font: .92em Consolas,monospace}
+header,footer,.brand{display:flex;justify-content:space-between;align-items:center;gap:10px}
+header,.kicker,footer,.group{font-size:.76em;text-transform:uppercase;letter-spacing:.115em;font-weight:700;color:#17685d}
+header{border-bottom:1px solid #a5c4bd;padding-bottom:1em}
+footer{border-top:1px solid #b6d0ca;padding-top:1em;margin-top:3em;color:#4d6b68;letter-spacing:.07em}
+header a,footer a{text-decoration:none}header b{color:#fff;background:#076554;border-radius:4px;display:inline-block;padding:.3em .7em;margin-right:1em}
+table{border-collapse:collapse;width:100%;font-size:.915em;line-height:1.35;margin:1.05em 0;overflow-wrap:anywhere}
+tr{break-inside:avoid}td,th{text-align:left;padding:.56em .72em;vertical-align:top}
+th{background:#0b3b3b;color:white;font-weight:600}th:first-child{border-radius:6px 0 0 0}th:last-child{border-radius:0 6px 0 0}
+td{border-bottom:1px solid #d4e4e0}td:first-child{font-weight:600;color:#0b4943;width:23%}tr:nth-child(even) td{background:#f1f7f4}
+#s18 td:first-child,#s19 td:first-child,#s20 td:first-child{width:57%}
+#s18 td,#s19 td,#s20 td{font-variant-numeric:tabular-nums}
+blockquote{margin:1.15em 0 .6em;background:#fff5d9;border-left:4px solid #e3ab3b;padding:.75em 1.05em;font-size:.95em}blockquote p{margin:0}
+.flow{display:grid;gap:.75em;background:#e5f3ef;padding:1em;border-radius:10px;margin:1.1em 0;font-size:.88em}
+.lane{position:relative;display:grid;grid-template-columns:16% repeat(3,1fr);gap:.55em}
+.lane>*{display:flex;align-items:center;justify-content:center;text-align:center;background:#fff;border-radius:.32em;font-weight:600;padding:.54em .4em;line-height:1.25}
+.lane>b{background:#084442;color:#a1efd2;font-size:.84em;letter-spacing:.07em}
+.lane:not(:last-child):after{position:absolute;content:'';width:0;height:0;top:calc(100% + .16em);left:calc(8% - .38em);border-top:.45em solid #08725e;border-left:.38em solid transparent;border-right:.38em solid transparent}
+.lane:last-child>b{background:#ffda85;color:#183837}
+.cover{background:#062e30;color:white;overflow:hidden}
+.brand{font-size:1.4em;font-weight:650;justify-content:start;letter-spacing:-.035em}.brand span{display:inline-block;background:#a1efd2;width:1.46em;height:.96em;border-radius:3px;position:relative}
+.brand span:before{content:'';position:absolute;top:-.17em;left:0;width:.72em;height:.25em;background:#a1efd2;border-radius:3px 3px 0 0}
+.brand span:after{content:'';position:absolute;top:.29em;left:.17em;width:1.1em;height:.09em;background:#062e30}
+.cover .kicker{margin-top:5.4em;color:#a1efd2}.cover h1{font-size:4.6em;margin:.34em 0 .45em;line-height:1.02}
+.cover p{font-size:1.23em;max-width:33em;color:#c1ddd7}.cover svg{width:100%;display:block;margin:2.6em 0 1.7em}.cover footer,.cover a{color:#b2efd8;border-color:#40716b}
+.cover h1 em{color:#ffdc8b;font-weight:400}.cover .date{margin-left:auto;font-size:.54em;letter-spacing:.05em;font-weight:500;color:#b9dad4}
+.tocnav{display:grid;grid-template-columns:1fr 1fr;gap:0 2.1em;margin:1.7em 0}
+.tocnav a{display:flex;gap:.75em;align-items:center;min-height:3.65em;border-bottom:1px solid #c7dbd5;color:#123a38;text-decoration:none;font-size:.97em;font-weight:550;line-height:1.2;padding:.44em 0}
+.tocnav a:hover{color:#00705f;background:#edf8f5}.tocnav span{font-size:.88em;color:#00705a;font-weight:700;font-variant-numeric:tabular-nums}
+.group{background:#dff3ec;padding:.7em .8em;margin-top:1em;letter-spacing:.07em}
+@media screen and (max-width:710px){
+html{font-size:15.5px}main{padding:0}.sheet{border-radius:0;padding:28px 5%;margin:0 0 12px}.cover h1{font-size:clamp(2.15em,10vw,4.2em)}
+.cover .kicker{margin-top:4em}.cover p{font-size:1.04em}.brand{font-size:1.15em}.cover .date{font-size:.56em;max-width:105px;text-align:right}
+.tocnav{grid-template-columns:1fr}h2{font-size:2em}.flow{padding:.7em}.lane{grid-template-columns:1fr}.lane:not(:last-child):after{left:49%}
+header,footer{font-size:.67em;letter-spacing:.06em}header a{white-space:nowrap}
+table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}tr{margin:.85em 0;border:1px solid #bcd3cc;border-radius:6px;overflow:hidden}
+td{border:0;text-align:left!important;width:100%!important}td:first-child{background:#0b3b3b!important;color:white}
+td:not(:first-child):before{display:block;content:attr(data-label);font-size:.85em;font-weight:700;color:#07634f;margin-bottom:.12em}
+}
+@media print{
+html{background:white}main{max-width:none;padding:0}
+.sheet{height:297mm;width:210mm;padding:13mm 15mm 14mm;margin:0;border-radius:0;box-shadow:none;font-size:var(--size,15px)}
+footer{position:absolute;bottom:12mm;left:15mm;right:15mm;margin:0}
+.cover{font-size:16px}.cover .kicker{margin-top:6.5em}.cover svg{margin-top:3.3em}
+.tocnav{gap:0 1.7em}
+}
+
+.figure svg{width:100%;display:block} .figure{margin-bottom:1em} @media screen and (max-width:710px){.figure{overflow:auto}.figure svg{min-width:830px}}
+@media print{.tocnav a{min-height:2.96em;padding:.33em 0}.tocnav{margin:1em 0}.group{margin-top:.7em}}
+#cover .kicker{margin-top:3em}#cover h1{font-size:clamp(2.6em,6vw,4em);margin:.37em 0}#cover .lede{font-size:1.11em}
+.chart{margin:2.1em 0 1.6em}.barrow{display:grid;grid-template-columns:37% 1fr;align-items:center;padding:.46em 0;border-bottom:1px solid #295457;gap:.65em}
+.chart a{text-decoration:none;color:white}.chart a:hover{background:#16494a}.barrow span{line-height:1.1;font-weight:500;font-size:.95em}
+.barrow em{font-family:Consolas,monospace;color:#9ce7cd;font-size:.86em;font-style:normal;margin-right:.7em}
+.track{display:grid;grid-template-columns:repeat(11,1fr);gap:3px;background:repeating-linear-gradient(to right,#204b4a 0,#204b4a 1px,transparent 1px,transparent 9.09%);align-items:center}
+.track b{background:#9ce7cd;color:#062e30;border-radius:3px;padding:4px 0;text-align:center;font:600 .79em/1.4 "Segoe UI",Arial,sans-serif}
+.barrow:nth-child(n+6) b{background:#ffdb88}.barrow:last-child b{background:transparent;color:#ffdb88;outline:1px dashed #ffdb88}
+#cover .summary{color:#b8ded6;font-size:.89em}.jump{display:flex;flex-wrap:wrap;gap:.52em 1.25em;font-size:.89em;margin-top:1.7em}
+#cover .jump a{color:#ffdb88}#plan td:first-child{width:17%}#plan td:first-child a{color:inherit}
+#pillars td:first-child{width:19%}#people td:first-child{width:20%}
+#indexlinks{font-size:.84em} #controls td:first-child{width:37%}
+.ticks{display:flex;gap:4px;margin:1.3em 0}.ticks a{height:7px;flex:1;background:#d7e8e3;border-radius:2px}.ticks a.before{background:#379984}.ticks a.active{background:#ffbe4a}.ticks a:hover{background:#082f32}
+.content>h2+p>strong:first-child{color:#066450}#p1 td:first-child{width:15%}
+footer a,header a{color:#17685d}
+@media screen and (max-width:710px){#cover h1{font-size:2.55em}.barrow{grid-template-columns:1fr;gap:.35em}.barrow .track{width:100%}.barrow span{font-size:1.03em}.barrow em{margin-right:1em}td:first-child a{color:white}.brand .date{font-size:.52em}#cover .kicker{margin-top:2em}.ticks a{height:10px}}
+@media print{#cover h1{font-size:4em}.barrow{padding:.56em 0}.jump{font-size:.9em}.cover{font-size:16px}}
+
+#p9 td:first-child{width:58%}#p9 td{font-variant-numeric:tabular-nums} #p8 td:first-child{width:19%}
+#cover{--size:16px}#plan{--size:16.2px}#pillars{--size:16.1px}#p1{--size:16.2px}#p2{--size:15.3px}#p3{--size:16.3px}#p4{--size:15.8px}#p5{--size:16.3px}#p6{--size:16.3px}#p7{--size:16.3px}#p8{--size:15.4px}#p9{--size:15.8px}#learning{--size:16.3px}#people{--size:15.4px}#controls{--size:16.2px}</style></head><body><main><section id="cover" class="sheet cover"><div class="content"><div class="brand"><span></span> ContentDesk<div class="date">13 DECEMBER 2026</div></div>
+<div class="kicker">Proposed plan &nbsp; / &nbsp; Review edition 1.0</div>
+<h1>Product development<br><em>roadmap</em></h1>
+<p class="lede">Prove the engine in the first 90 days. Put a verifiable answer in a business workflow by month 15. Make a release decision at month 30, within measured limits.</p>
+<nav class="chart" aria-label="Proposed phase windows in months"><a href="#p1" class="barrow"><span><em>01</em>Content engine</span><div class="track"><b style="grid-column:1 / span 1">1–3</b></div></a><a href="#p2" class="barrow"><span><em>02</em>Documents and reports</span><div class="track"><b style="grid-column:2 / span 1">4–6</b></div></a><a href="#p3" class="barrow"><span><em>03</em>Native ETL</span><div class="track"><b style="grid-column:3 / span 1">7–9</b></div></a><a href="#p4" class="barrow"><span><em>04</em>OCR and ICR</span><div class="track"><b style="grid-column:4 / span 1">10–12</b></div></a><a href="#p5" class="barrow"><span><em>05</em>Verified answers</span><div class="track"><b style="grid-column:5 / span 1">13–15</b></div></a><a href="#p6" class="barrow"><span><em>06</em>Operational pilot</span><div class="track"><b style="grid-column:6 / span 1">16–18</b></div></a><a href="#p7" class="barrow"><span><em>07</em>Cell qualification</span><div class="track"><b style="grid-column:7 / span 2">19–24</b></div></a><a href="#p8" class="barrow"><span><em>08</em>Replacement tests</span><div class="track"><b style="grid-column:9 / span 2">25–30</b></div></a><a href="#p9" class="barrow"><span><em>09</em>Billion-document trials</span><div class="track"><b style="grid-column:11 / span 1">31+</b></div></a></nav>
+<div class="summary">Months from authorisation. Select a phase for its work and acceptance criteria. Phase 9 has no fixed end date. The private learning track is optional.</div>
+<nav class="jump"><a href="#pillars">Four pillars</a><a href="#learning">Private learning</a><a href="#people">Resourcing</a><a href="#controls">Decision rules</a></nav></div>
+<footer><a href="#plan">Release sequence ↓</a><span>Design proposal &nbsp; / &nbsp; 01</span></footer></section><section class="sheet" id="plan"><div class="content"><header><span><b>02</b>Delivery strategy</span><a href="#cover">Timeline ↑</a></header><h2>Release sequence</h2><p><strong>Start with the content engine.</strong> Prove that a person with the right access can retrieve the exact version after a failure. Then move records in and out, read them, and let people verify a business answer in their everyday tools.</p>
+<p>Month 1 begins only after a separate decision to fund development. The windows below are planning estimates for parallel teams. Reforecast after each review. An unmet criterion delays dependent work and limits release scope.</p>
+<table>
+<thead>
+<tr>
+<th>Phase and window</th>
+<th>What becomes possible</th>
+<th>Decision at the end</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Phase and window"><a href="#p1">1 · M1–3</a></td>
+<td data-label="What becomes possible">File and recover an exact revision</td>
+<td data-label="Decision at the end">Accept the core integrity contract on 10,000 synthetic documents.</td>
+</tr>
+<tr>
+<td data-label="Phase and window"><a href="#p2">2 · M4–6</a></td>
+<td data-label="What becomes possible">Manage working documents and statement archives</td>
+<td data-label="Decision at the end">Accept both engine paths for integration testing.</td>
+</tr>
+<tr>
+<td data-label="Phase and window"><a href="#p3">3 · M7–9</a></td>
+<td data-label="What becomes possible">Import, reconcile, export and reopen records</td>
+<td data-label="Decision at the end">Accept a reversible transfer with the source still authoritative.</td>
+</tr>
+<tr>
+<td data-label="Phase and window"><a href="#p4">4 · M10–12</a></td>
+<td data-label="What becomes possible">Read print and handwriting with traceable evidence</td>
+<td data-label="Decision at the end">Approve specific document classes for assisted review.</td>
+</tr>
+<tr>
+<td data-label="Phase and window"><a href="#p5">5 · M13–15</a></td>
+<td data-label="What becomes possible">Ask, check and use a fact through UI, API and MCP</td>
+<td data-label="Decision at the end">Decide whether the complete synthetic workflow merits a controlled pilot.</td>
+</tr>
+<tr>
+<td data-label="Phase and window"><a href="#p6">6 · M16–18</a></td>
+<td data-label="What becomes possible">Operate a pilot with one million stored objects</td>
+<td data-label="Decision at the end">Confirm support, recovery and safe coexistence.</td>
+</tr>
+<tr>
+<td data-label="Phase and window"><a href="#p7">7 · M19–24</a></td>
+<td data-label="What becomes possible">Qualify a deployment unit and isolate failures</td>
+<td data-label="Decision at the end">Establish a measured capacity limit and costs.</td>
+</tr>
+<tr>
+<td data-label="Phase and window"><a href="#p8">8 · M25–30</a></td>
+<td data-label="What becomes possible">Compare both incumbent workloads and rehearse rollout</td>
+<td data-label="Decision at the end">Decide release eligibility within proven limits.</td>
+</tr>
+<tr>
+<td data-label="Phase and window"><a href="#p9">9 · M31 onward</a></td>
+<td data-label="What becomes possible">Qualify seven billion, then ten billion documents</td>
+<td data-label="Decision at the end">Make two separate decisions on funded evidence.</td>
+</tr>
+</tbody></table>
+<p><strong>Current position</strong> · A local prototype demonstrates filing, revision conflicts and verified retrieval. Live storage evidence is limited to a small private AWS smoke test. All nine phases remain proposed. No launch date, capacity claim or production migration follows from this plan.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#pillars">Next ↓</a></footer></section>
+<section class="sheet" id="pillars"><div class="content"><header><span><b>03</b>Delivery strategy</span><a href="#cover">Timeline ↑</a></header><h2>How the four pillars mature</h2><p><strong>The first complete product milestone is the renewal workflow in Phase 5.</strong> The engine comes first because a business answer loses its value if someone cannot recover the record that supports it.</p>
+<table>
+<thead>
+<tr>
+<th>Business outcome</th>
+<th>ContentDesk technology</th>
+<th>First useful result</th>
+<th>What must mature</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Business outcome">Continuity at scale</td>
+<td data-label="ContentDesk technology">T04 · Scalable content engine</td>
+<td data-label="First useful result">P1–2 · Exact versions and individual statements</td>
+<td data-label="What must mature">P6–9 · Recovery, partition moves, mixed workloads and independently tested volumes</td>
+</tr>
+<tr>
+<td data-label="Business outcome">Freedom to move</td>
+<td data-label="ContentDesk technology">T01 · Native data integration</td>
+<td data-label="First useful result">P3 · A reversible transfer including rights and history</td>
+<td data-label="What must mature">P5–8 · Portable citations, change replay, cutover and exit rehearsal</td>
+</tr>
+<tr>
+<td data-label="Business outcome">Reliable information</td>
+<td data-label="ContentDesk technology">T02 · Document intelligence</td>
+<td data-label="First useful result">P4 · Print and handwriting linked to the original</td>
+<td data-label="What must mature">P5–8 · Grounded answers, quality controls and optional private training</td>
+</tr>
+<tr>
+<td data-label="Business outcome">Faster, verifiable decisions</td>
+<td data-label="ContentDesk technology">T03 · Evidence and workflow services</td>
+<td data-label="First useful result">P5 · One reviewed fact through three channels</td>
+<td data-label="What must mature">P6–8 · Accessibility, workflow receipts, usability and operational support</td>
+</tr>
+</tbody></table>
+<h3>Dependencies and parallel work</h3>
+<ul>
+<li><strong>Critical path.</strong> Stable revision and evidence identifiers precede transfer mappings. Approved mapping and retention rules precede recognition. Verified anchors precede automated answers. Operations must demonstrate recovery before scale expansion.</li>
+<li><strong>Start discovery early.</strong> During Phase 1, inventory report formats, source behaviour and benchmark environments. During Phase 2, prepare synthetic migration fixtures and labelled pages. During Phase 3, observe how officers verify clauses today. These activities do not bypass the previous phase’s acceptance tests.</li>
+<li><strong>Keep learning optional.</strong> The <a href="#learning">private model track</a> begins after evidence review works. A delayed model, index or training job cannot hold up record management.</li>
+</ul>
+<h3>Two recurring demonstrations</h3>
+<p>Follow synthetic agreement <strong>AGR-204</strong> from version 3 to clause 7.2 and the renewal form. Separately, retrieve page 2 of statement <strong>S-018</strong> without exposing another account. Repeat both tests after transfer, access changes, recovery and each scale increase.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#p1">Next ↓</a></footer></section>
+<section class="sheet" id="p1"><div class="content"><header><span><b>04</b>Phase 1 of 9</span><a href="#cover">Timeline ↑</a></header><nav class="ticks" aria-label="Jump to a phase"><a href="#p1" class="active" aria-label="1 Content engine" title="1 · Content engine"></a><a href="#p2" class="" aria-label="2 Documents and reports" title="2 · Documents and reports"></a><a href="#p3" class="" aria-label="3 Native ETL" title="3 · Native ETL"></a><a href="#p4" class="" aria-label="4 OCR and ICR" title="4 · OCR and ICR"></a><a href="#p5" class="" aria-label="5 Verified answers" title="5 · Verified answers"></a><a href="#p6" class="" aria-label="6 Operational pilot" title="6 · Operational pilot"></a><a href="#p7" class="" aria-label="7 Cell qualification" title="7 · Cell qualification"></a><a href="#p8" class="" aria-label="8 Replacement tests" title="8 · Replacement tests"></a><a href="#p9" class="" aria-label="9 Billion-document trials" title="9 · Billion-document trials"></a></nav><h2>Prove the content engine</h2><p><strong>Months 1–3 · T04 · Accountable owner — content engineering lead</strong></p>
+<p>Keep the local SQLite contract as a regression reference. Target private, versioned S3 storage and a DynamoDB revision catalogue in Sydney for the AWS path. Use synthetic data. The service must work with search, recognition and models turned off.</p>
+<table>
+<thead>
+<tr>
+<th>First 90 days</th>
+<th>Work in priority order</th>
+<th>Evidence for the review</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="First 90 days">Days 1–15</td>
+<td data-label="Work in priority order">Agree document, revision, original, rendition, customer and tenant identities. Define the two incumbent workloads, failure cases, retention classes and recovery needs.</td>
+<td data-label="Evidence for the review">Versioned contract, workload inventory, access matrix and signed success criteria.</td>
+</tr>
+<tr>
+<td data-label="First 90 days">Days 16–30</td>
+<td data-label="Work in priority order">Bind identity and current case rights at the service. Issue opaque keys. Stage uploads privately, quarantine unsafe files and compute a full SHA-256 digest.</td>
+<td data-label="Evidence for the review">Demonstrate denied access, duplicate submission, interrupted upload and an untrusted filename.</td>
+</tr>
+<tr>
+<td data-label="First 90 days">Days 31–60</td>
+<td data-label="Work in priority order">Commit the expected head, immutable revision, receipt, audit event and pending work together. Reconcile staged storage after failures. Page history and add resumable transfers.</td>
+<td data-label="Evidence for the review">Inject failure between object storage and catalogue commit. Prove one winning write and replay from the receipt.</td>
+</tr>
+<tr>
+<td data-label="First 90 days">Days 61–90</td>
+<td data-label="Work in priority order">Retrieve a pinned version, verify length and digest before release, check current permission again and restore from a protected copy.</td>
+<td data-label="Evidence for the review">Run the same repository contract locally and in a separately approved private test environment. Record results independently.</td>
+</tr>
+</tbody></table>
+<h3>Gate 1 · Internal engine alpha</h3>
+<p>Use 10,000 documents across two tenants. Reconcile every acknowledged revision. Require zero wrong versions, silent corruption, duplicate commits, cross-tenant disclosures or lost protected acknowledgements. Test access revocation during a large transfer. Resolve every orphan or retain it explicitly for investigation.</p>
+<p><strong>If the gate fails</strong> · Keep the engine isolated. Reproduce the fault and repeat the full integrity suite before either workload depends on it. This test covers custody. The complete 10,000-document workflow returns in Phase 5.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#p2">Next ↓</a></footer></section>
+<section class="sheet" id="p2"><div class="content"><header><span><b>05</b>Phase 2 of 9</span><a href="#cover">Timeline ↑</a></header><nav class="ticks" aria-label="Jump to a phase"><a href="#p1" class="before" aria-label="1 Content engine" title="1 · Content engine"></a><a href="#p2" class="active" aria-label="2 Documents and reports" title="2 · Documents and reports"></a><a href="#p3" class="" aria-label="3 Native ETL" title="3 · Native ETL"></a><a href="#p4" class="" aria-label="4 OCR and ICR" title="4 · OCR and ICR"></a><a href="#p5" class="" aria-label="5 Verified answers" title="5 · Verified answers"></a><a href="#p6" class="" aria-label="6 Operational pilot" title="6 · Operational pilot"></a><a href="#p7" class="" aria-label="7 Cell qualification" title="7 · Cell qualification"></a><a href="#p8" class="" aria-label="8 Replacement tests" title="8 · Replacement tests"></a><a href="#p9" class="" aria-label="9 Billion-document trials" title="9 · Billion-document trials"></a></nav><h2>Support both engine workloads</h2><p><strong>Months 4–6 · T04 · Accountable owner — core platform lead</strong></p>
+<p>Enter after Gate 1. One custody service must handle documents that people edit and reports that need to reproduce an issued record. Split the specialist work between two teams and share identity, grants, audit and recovery.</p>
+<h3>Working documents</h3>
+<ul>
+<li>Map object stores, schema inheritance, typed properties, relationships, folders and multiple filings. Maintain distinct working, current and released references.</li>
+<li>Add checkout, cancellation, major and minor versions, compound files, annotations and event subscriptions. Pin every element of a released composition.</li>
+<li>Test concurrent edits, an older released copy, changes to inherited rights and a refile while a record is on hold.</li>
+</ul>
+<h3>Statement archives</h3>
+<ul>
+<li>Pin each report definition, input stream and rendering resources. Start with one synthetic bank statement layout. Exercise PDF, line data and AFP samples against the required format inventory.</li>
+<li>Split statements deterministically, index account and period, reconcile counts and control totals, then publish a sealed generation. Preserve superseded runs.</li>
+<li>Retrieve and reprint a single authorised statement. Test missing overlays, changed fonts, an interrupted load, duplicate account keys and a held statement within an expiring batch.</li>
+</ul>
+<h3>Gate 2 · Dual-workload alpha</h3>
+<table>
+<thead>
+<tr>
+<th>Demonstration</th>
+<th>Required result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Demonstration">Agreement</td>
+<td data-label="Required result">A released copy stays readable while a private edit is pending. A rejected writer creates no extra release.</td>
+</tr>
+<tr>
+<td data-label="Demonstration">Report</td>
+<td data-label="Required result">Every expected page appears once in its intended statement. A missing resource prevents publication. An altered template cannot change an old reprint.</td>
+</tr>
+<tr>
+<td data-label="Demonstration">Shared controls</td>
+<td data-label="Required result">Holds survive restore. Denied objects stay out of results, counts, exports and audit views available to ordinary users.</td>
+</tr>
+</tbody></table>
+<p>Record every unsupported behaviour in the comparison register. Keep unsupported cohorts at source. An incomplete report or access mismatch blocks its integration path. Engine alpha establishes representative workflows. Full parity is assessed in Phase 8.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#p3">Next ↓</a></footer></section>
+<section class="sheet" id="p3"><div class="content"><header><span><b>06</b>Phase 3 of 9</span><a href="#cover">Timeline ↑</a></header><nav class="ticks" aria-label="Jump to a phase"><a href="#p1" class="before" aria-label="1 Content engine" title="1 · Content engine"></a><a href="#p2" class="before" aria-label="2 Documents and reports" title="2 · Documents and reports"></a><a href="#p3" class="active" aria-label="3 Native ETL" title="3 · Native ETL"></a><a href="#p4" class="" aria-label="4 OCR and ICR" title="4 · OCR and ICR"></a><a href="#p5" class="" aria-label="5 Verified answers" title="5 · Verified answers"></a><a href="#p6" class="" aria-label="6 Operational pilot" title="6 · Operational pilot"></a><a href="#p7" class="" aria-label="7 Cell qualification" title="7 · Cell qualification"></a><a href="#p8" class="" aria-label="8 Replacement tests" title="8 · Replacement tests"></a><a href="#p9" class="" aria-label="9 Billion-document trials" title="9 · Billion-document trials"></a></nav><h2>Move records in both directions</h2><p><strong>Months 7–9 · T01 + T04 · Accountable owner — integration lead</strong></p>
+<p>Enter after both engine paths pass Gate 2. Deliver extract, transform and load (ETL) inside ContentDesk. An administrator must be able to plan a transfer, explain an exception and prove the result without running a separate integration product.</p>
+<h3>Work sequence</h3>
+<ol>
+<li><strong>Discover and map.</strong> Inventory file shares, a working-document repository and a report archive. Capture native IDs, versions, filing relationships, retention triggers, group mappings, report resources and the source change watermark.</li>
+<li><strong>Preview and import.</strong> Add a mapping editor and dry run. Show expected bytes, counts and unresolved permissions. Support reference in place and read-only copy modes. Keep the source authoritative. Resume per partition and source version.</li>
+<li><strong>Catch up.</strong> Replay additions, corrections, deletions and access changes. Throttle bulk jobs before they harm interactive work. If a source has no reliable change feed, rehearse a controlled freeze and final comparison.</li>
+<li><strong>Export and reopen.</strong> Create documented manifests, original files, resource bundles, source-to-destination ID maps, review history and integrity receipts. Validate the package independently and re-import into an empty destination.</li>
+</ol>
+<h3>Gate 3 · Reversible migration</h3>
+<p>For the selected synthetic cohort, reconcile 100% of versions, byte lengths, hashes, relationships, effective permissions, holds, statement members and pages. Require zero unexplained duplicates, omissions or silent access changes. Open both test records using their historical references after re-import.</p>
+<p>Inject a failed batch and a changed source permission during transfer. Verify that only unfinished work resumes. Demonstrate a return to the original read route and keep source writes unchanged throughout.</p>
+<p><strong>If the gate fails</strong> · Quarantine the affected cohort, retain the original identifiers and resolve discrepancies before switching any authority. Repeat the export test with evidence anchors and review decisions in Phase 5.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#p4">Next ↓</a></footer></section>
+<section class="sheet" id="p4"><div class="content"><header><span><b>07</b>Phase 4 of 9</span><a href="#cover">Timeline ↑</a></header><nav class="ticks" aria-label="Jump to a phase"><a href="#p1" class="before" aria-label="1 Content engine" title="1 · Content engine"></a><a href="#p2" class="before" aria-label="2 Documents and reports" title="2 · Documents and reports"></a><a href="#p3" class="before" aria-label="3 Native ETL" title="3 · Native ETL"></a><a href="#p4" class="active" aria-label="4 OCR and ICR" title="4 · OCR and ICR"></a><a href="#p5" class="" aria-label="5 Verified answers" title="5 · Verified answers"></a><a href="#p6" class="" aria-label="6 Operational pilot" title="6 · Operational pilot"></a><a href="#p7" class="" aria-label="7 Cell qualification" title="7 · Cell qualification"></a><a href="#p8" class="" aria-label="8 Replacement tests" title="8 · Replacement tests"></a><a href="#p9" class="" aria-label="9 Billion-document trials" title="9 · Billion-document trials"></a></nav><h2>Make every field verifiable</h2><p><strong>Months 10–12 · T02 + T04 · Accountable owner — document intelligence lead</strong></p>
+<p>Enter with the reconciled records from Gate 3. Deliver native optical character recognition (OCR) for print and intelligent character recognition (ICR) for handwriting. Prioritise signed agreements, scanned forms and statements. Use trustworthy embedded text or report indexes where possible.</p>
+<h3>Work sequence</h3>
+<ol>
+<li>Preserve the original. Detect page orientation, text layers, tables, reading order and handwritten regions. Track the transform from each image crop back to its original coordinates.</li>
+<li>Persist a versioned recognition layer with page, polygon, text span, engine version, language and confidence. Reprocess failed pages independently. Keep historical evidence after a recognition upgrade.</li>
+<li>Give reviewers a side-by-side crop and full page. Show partial coverage and contradictory passages. Save corrections, reasons and reviewer identity separately from the signed record.</li>
+<li>Establish a labelled synthetic evaluation set. Split related versions by family. Include poor scans, skew, tables, handwritten amendments and deliberately absent fields. Test each approved class and language separately.</li>
+</ol>
+<h3>Gate 4 · Assisted review</h3>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Proposed acceptance rule</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Test">Source fidelity</td>
+<td data-label="Proposed acceptance rule">Every released citation opens the correct revision and region. A broken anchor produces an explicit warning and blocks automated use.</td>
+</tr>
+<tr>
+<td data-label="Test">Field quality</td>
+<td data-label="Proposed acceptance rule">Suggested initial target of 98% exact match for printed critical fields on the held-out set, including units and conditions. Report sample size and uncertainty for each class.</td>
+</tr>
+<tr>
+<td data-label="Test">Handwriting</td>
+<td data-label="Proposed acceptance rule">Require manual confirmation for critical handwritten values. Measure correction and missed-field rates. Send uncertain initials to review.</td>
+</tr>
+<tr>
+<td data-label="Test">Degraded operation</td>
+<td data-label="Proposed acceptance rule">Disable recognition. Exact retrieval, authorised reading and manual annotation must still work.</td>
+</tr>
+</tbody></table>
+<p>If a class misses its threshold, keep that class manual. Adjust recognition or the review policy and rerun against an untouched evaluation set before widening scope.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#p5">Next ↓</a></footer></section>
+<section class="sheet" id="p5"><div class="content"><header><span><b>08</b>Phase 5 of 9</span><a href="#cover">Timeline ↑</a></header><nav class="ticks" aria-label="Jump to a phase"><a href="#p1" class="before" aria-label="1 Content engine" title="1 · Content engine"></a><a href="#p2" class="before" aria-label="2 Documents and reports" title="2 · Documents and reports"></a><a href="#p3" class="before" aria-label="3 Native ETL" title="3 · Native ETL"></a><a href="#p4" class="before" aria-label="4 OCR and ICR" title="4 · OCR and ICR"></a><a href="#p5" class="active" aria-label="5 Verified answers" title="5 · Verified answers"></a><a href="#p6" class="" aria-label="6 Operational pilot" title="6 · Operational pilot"></a><a href="#p7" class="" aria-label="7 Cell qualification" title="7 · Cell qualification"></a><a href="#p8" class="" aria-label="8 Replacement tests" title="8 · Replacement tests"></a><a href="#p9" class="" aria-label="9 Billion-document trials" title="9 · Billion-document trials"></a></nav><h2>Complete the business workflow</h2><p><strong>Months 13–15 · T03 with T01, T02 and T04 · Accountable owner — product lead</strong></p>
+<p>Enter with at least one approved agreement class and one validated report layout. Deliver the first complete synthetic product pilot. All channels use the same permissions, typed facts, evidence references and review decisions.</p>
+<h3>Demonstrate a renewal from start to finish</h3>
+<ol>
+<li>Import agreement AGR-204. Ask “How much notice do we need?” Return “At least 60 calendar days before renewal, in writing.” Keep the value proposed until reviewed.</li>
+<li>Open version 3, page 4, clause 7.2 in one action. Review adjacent terms and uncertain initials. A newer amendment must block stale publication.</li>
+<li>Confirm the answer in the native interface. Send the value, qualifiers, review state and evidence ID together through the enterprise API. Offer read-only discovery and citation through an approved Model Context Protocol (MCP) client.</li>
+<li>Revoke access and retry from all three channels. Export and re-import the cohort. Confirm that authorised historical links still resolve to the same passage.</li>
+<li>Package a candidate open-source model within the approved boundary. Test rules-only operation, model refusal, prompt injection, exhausted budgets and manual fallback. Require a separate human action for consequential updates.</li>
+</ol>
+<h3>Gate 5 · First complete pilot</h3>
+<p>Repeat the 10,000-document, two-tenant suite across all four pillars. Require matching facts, source links and denials across all channels. No unsupported critical answer may be published. Exercise keyboard-only and phone review.</p>
+<p>Run balanced trials with 12 officers using equivalent fictional cases. Compare the filing task with Box and clause verification with the current renewal process. Target at least 11 unaided completions, 25% lower median time than the existing workflow, no increase in wrong approvals and zero wrong-customer disclosures. Report filing and clause verification separately.</p>
+<p><strong>If the gate fails</strong> · Keep the workflow in supervised testing. Disable the affected model or client. Preserve the ability to verify a record manually.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#p6">Next ↓</a></footer></section>
+<section class="sheet" id="p6"><div class="content"><header><span><b>09</b>Phase 6 of 9</span><a href="#cover">Timeline ↑</a></header><nav class="ticks" aria-label="Jump to a phase"><a href="#p1" class="before" aria-label="1 Content engine" title="1 · Content engine"></a><a href="#p2" class="before" aria-label="2 Documents and reports" title="2 · Documents and reports"></a><a href="#p3" class="before" aria-label="3 Native ETL" title="3 · Native ETL"></a><a href="#p4" class="before" aria-label="4 OCR and ICR" title="4 · OCR and ICR"></a><a href="#p5" class="before" aria-label="5 Verified answers" title="5 · Verified answers"></a><a href="#p6" class="active" aria-label="6 Operational pilot" title="6 · Operational pilot"></a><a href="#p7" class="" aria-label="7 Cell qualification" title="7 · Cell qualification"></a><a href="#p8" class="" aria-label="8 Replacement tests" title="8 · Replacement tests"></a><a href="#p9" class="" aria-label="9 Billion-document trials" title="9 · Billion-document trials"></a></nav><h2>Rehearse enterprise operations</h2><p><strong>Months 16–18 · All pillars · Accountable owner — service reliability lead</strong></p>
+<p>Enter after Gate 5 and a separately costed test plan. Exercise one million physically stored objects containing synthetic data. Record the number of logical documents, versions, pages, stored bytes and derivatives independently.</p>
+<h3>Pilot backlog</h3>
+<ul>
+<li>Integrate a test identity provider and changing case entitlements. Separate operating, export, key administration and records roles. Exercise key rotation, audit reconciliation, retention expiry, legal holds and disposal.</li>
+<li>Separate interactive services from background workers on the proposed AWS platform. Use SQS queues and tenant limits for ETL, recognition and search. Prove that retries cannot duplicate a workflow action. Rebuild an index without interrupting direct reads.</li>
+<li>Rehearse failure of the catalogue, queues, storage access, a key and a model endpoint. Restore into isolation. Replay holds, revocations and deletion records before opening traffic.</li>
+<li>Complete administrator guides, incident procedures, on-call ownership and metering. Record cost per thousand verified reads, per accepted field, per thousand statements and per retained terabyte.</li>
+</ul>
+<h3>Gate 6 · Operational pilot</h3>
+<p>Collect a full month of eligible reads. Target 99.95% successful verified online deliveries. For warm online originals up to 2 MB, target a 99th percentile of five seconds to the first verified byte and 500 milliseconds for exact metadata. Report larger downloads and archived restores separately.</p>
+<p>Recover from a zone failure within 15 minutes without losing an acknowledged revision. For a permitted asynchronous standby, separately test a four-hour recovery time and a maximum 15-minute loss window. For zero-loss classes, require verified durable copies in both approved locations before acknowledgement.</p>
+<p><strong>If the gate fails</strong> · Keep pilot traffic bounded. Reconcile the missing receipts or controls, reduce concurrency and repeat the drill. No customer-data cutover is authorised by this milestone.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#p7">Next ↓</a></footer></section>
+<section class="sheet" id="p7"><div class="content"><header><span><b>10</b>Phase 7 of 9</span><a href="#cover">Timeline ↑</a></header><nav class="ticks" aria-label="Jump to a phase"><a href="#p1" class="before" aria-label="1 Content engine" title="1 · Content engine"></a><a href="#p2" class="before" aria-label="2 Documents and reports" title="2 · Documents and reports"></a><a href="#p3" class="before" aria-label="3 Native ETL" title="3 · Native ETL"></a><a href="#p4" class="before" aria-label="4 OCR and ICR" title="4 · OCR and ICR"></a><a href="#p5" class="before" aria-label="5 Verified answers" title="5 · Verified answers"></a><a href="#p6" class="before" aria-label="6 Operational pilot" title="6 · Operational pilot"></a><a href="#p7" class="active" aria-label="7 Cell qualification" title="7 · Cell qualification"></a><a href="#p8" class="" aria-label="8 Replacement tests" title="8 · Replacement tests"></a><a href="#p9" class="" aria-label="9 Billion-document trials" title="9 · Billion-document trials"></a></nav><h2>Find the safe size of a cell</h2><p><strong>Months 19–24 · T04 under all-pillar load · Accountable owner — platform lead</strong></p>
+<p>Enter with a successful million-object recovery drill and measured unit costs. A cell is an independent deployment unit with its own storage, catalogue, workers and recovery boundary. Test 100 million logical documents as a candidate limit.</p>
+<h3>Three experiments</h3>
+<table>
+<thead>
+<tr>
+<th>Window</th>
+<th>Experiment</th>
+<th>Evidence required</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Window">M19–20</td>
+<td data-label="Experiment">Increase stored volume in steps. Replay busy customers, long version histories, large originals and uneven report loads.</td>
+<td data-label="Evidence required">Identify the first limit hit by storage, reads, writes, backlog or recovery. Report per-tenant tails and cost.</td>
+</tr>
+<tr>
+<td data-label="Window">M21–22</td>
+<td data-label="Experiment">Introduce another cell. Copy one partition while it remains active. Fence the previous writer, replay changes and switch the routing generation.</td>
+<td data-label="Evidence required">Show only one valid writer, no lost or duplicated revision, stable evidence IDs and a rehearsed reversal.</td>
+</tr>
+<tr>
+<td data-label="Window">M23–24</td>
+<td data-label="Experiment">Run interactive traffic together with migration, report intake, recognition and index rebuild. Remove a zone and isolate a cell.</td>
+<td data-label="Evidence required">Prove isolation, pressure controls and recovery. Verify that unrelated tenants continue to meet their objectives.</td>
+</tr>
+</tbody></table>
+<h3>Gate 7 · Capacity envelope</h3>
+<p>Sustain a representative peak and a complete nightly load. Repeat Gate 6 service tests. Require 99% of eligible text indexed within five minutes of availability and a 95th percentile within two seconds for the first 25 authorised results across up to four cells. Record partial coverage and recognition delays separately.</p>
+<p>Publish a per-cell operating limit for documents, retained bytes, peak rates, report pages and recovery time. Start planning at 70% of the measured limiting capacity. Keep separate provision for failover and skew.</p>
+<p><strong>If the cell reaches its limit early</strong> · Lower the supported ceiling and reprice the fleet. Repeat isolation and recovery at that ceiling. A smaller validated deployment can still enter a bounded release review. Do not extrapolate a billion-document claim.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#p8">Next ↓</a></footer></section>
+<section class="sheet" id="p8"><div class="content"><header><span><b>11</b>Phase 8 of 9</span><a href="#cover">Timeline ↑</a></header><nav class="ticks" aria-label="Jump to a phase"><a href="#p1" class="before" aria-label="1 Content engine" title="1 · Content engine"></a><a href="#p2" class="before" aria-label="2 Documents and reports" title="2 · Documents and reports"></a><a href="#p3" class="before" aria-label="3 Native ETL" title="3 · Native ETL"></a><a href="#p4" class="before" aria-label="4 OCR and ICR" title="4 · OCR and ICR"></a><a href="#p5" class="before" aria-label="5 Verified answers" title="5 · Verified answers"></a><a href="#p6" class="before" aria-label="6 Operational pilot" title="6 · Operational pilot"></a><a href="#p7" class="before" aria-label="7 Cell qualification" title="7 · Cell qualification"></a><a href="#p8" class="active" aria-label="8 Replacement tests" title="8 · Replacement tests"></a><a href="#p9" class="" aria-label="9 Billion-document trials" title="9 · Billion-document trials"></a></nav><h2>Prove replacement readiness</h2><p><strong>Months 25–30 · All pillars · Accountable owner — product director</strong></p>
+<p>Enter with the measured cell limit, matched incumbent environments and an independently reviewed test plan. Freeze the versions, workloads, protection levels, costs, clients and acceptance thresholds before comparison. Turn generative AI off for core tests. Report p99, the time within which 99% of eligible requests finish.</p>
+<table>
+<thead>
+<tr>
+<th>Comparison</th>
+<th>Required behaviour</th>
+<th>Proposed improvement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Comparison">IBM FileNet Content Engine</td>
+<td data-label="Required behaviour">Match required classes, relationships, versions, ACLs, checkout, search, subscriptions and integrations.</td>
+<td data-label="Proposed improvement">At equal successful throughput, at least 20% lower p99 verified retrieval time during migration and 25% shorter verified recovery.</td>
+</tr>
+<tr>
+<td data-label="Comparison">IBM Content Manager OnDemand (CMOD)</td>
+<td data-label="Required behaviour">Match report ingestion, indexed lookup, visual fidelity, reprints, page access, retention and archive restoration.</td>
+<td data-label="Proposed improvement">At least 20% more reconciled statements per hour and 20% lower p99 time to the first authorised online page.</td>
+</tr>
+<tr>
+<td data-label="Comparison">Combined service</td>
+<td data-label="Required behaviour">Run both with a nightly batch, migration and one cell impaired. Protect interactive work and isolate failures.</td>
+<td data-label="Proposed improvement">Meet both workload objectives without increasing the error rate or total cost for equivalent work.</td>
+</tr>
+</tbody></table>
+<p>For the illustrative archive run, target ten million three-page statements in two hours. That requires 1,389 statements and 4,167 pages per second before retries. Meeting that load alone cannot establish superiority.</p>
+<h3>Gate 8 · Release decision</h3>
+<p>Pass every mandatory scenario and in-use integration. Repeat paired cold and warm runs in random order. Require the 95% confidence bound to clear each improvement threshold. Publish failures and native versus equivalent verified timings. No critical regression is acceptable. Missing baseline evidence leaves the comparison open.</p>
+<p>Rehearse one synthetic cohort through read-only comparison, source write freeze, final delta, reconciliation, authority switch and reversal. Before reverting after a new write, fence the destination, replay its changes back and reconcile again. Never reopen two writers.</p>
+<p><strong>Release options</strong> · Approve a separately governed rollout within tested limits, continue coexistence, or defer. A failed workload stays at source. Both comparisons must pass before claiming replacement of both engines. A successful pilot alone cannot retire a repository.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#p9">Next ↓</a></footer></section>
+<section class="sheet" id="p9"><div class="content"><header><span><b>12</b>Phase 9 of 9</span><a href="#cover">Timeline ↑</a></header><nav class="ticks" aria-label="Jump to a phase"><a href="#p1" class="before" aria-label="1 Content engine" title="1 · Content engine"></a><a href="#p2" class="before" aria-label="2 Documents and reports" title="2 · Documents and reports"></a><a href="#p3" class="before" aria-label="3 Native ETL" title="3 · Native ETL"></a><a href="#p4" class="before" aria-label="4 OCR and ICR" title="4 · OCR and ICR"></a><a href="#p5" class="before" aria-label="5 Verified answers" title="5 · Verified answers"></a><a href="#p6" class="before" aria-label="6 Operational pilot" title="6 · Operational pilot"></a><a href="#p7" class="before" aria-label="7 Cell qualification" title="7 · Cell qualification"></a><a href="#p8" class="before" aria-label="8 Replacement tests" title="8 · Replacement tests"></a><a href="#p9" class="active" aria-label="9 Billion-document trials" title="9 · Billion-document trials"></a></nav><h2>Qualify billions independently</h2><p><strong>Month 31 onward · T04 and the full product · Accountable owner — capacity programme lead</strong></p>
+<p>Start only with Gate 8 evidence, a funded environment, a validated service envelope and explicit authority for the proposed test volume. Recalculate the figures below from measured inventory before sourcing capacity.</p>
+<table>
+<thead>
+<tr>
+<th>Independent campaign</th>
+<th align="right">Seven billion</th>
+<th align="right">Ten billion</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Independent campaign">Retained originals at 2 MB plus 20% history</td>
+<td data-label="Seven billion" align="right">16.8 PB</td>
+<td data-label="Ten billion" align="right">24 PB</td>
+</tr>
+<tr>
+<td data-label="Independent campaign">Cells if 100 million qualify and planned occupancy is 70%</td>
+<td data-label="Seven billion" align="right">100</td>
+<td data-label="Ten billion" align="right">143</td>
+</tr>
+<tr>
+<td data-label="Independent campaign">Minimum imports per productive second over 180 days at 70% duty</td>
+<td data-label="Seven billion" align="right">644</td>
+<td data-label="Ten billion" align="right">919</td>
+</tr>
+<tr>
+<td data-label="Independent campaign">Peak interactive reads per second at 20× mean</td>
+<td data-label="Seven billion" align="right">1,081</td>
+<td data-label="Ten billion" align="right">1,544</td>
+</tr>
+<tr>
+<td data-label="Independent campaign">Payload with history before verification, retries and protocol overhead</td>
+<td data-label="Seven billion" align="right">12.35 Gbit/s</td>
+<td data-label="Ten billion" align="right">17.64 Gbit/s</td>
+</tr>
+</tbody></table>
+<h3>Gate 9A · Seven billion</h3>
+<p>Verify actual bytes and version distribution, hot collections, permissions, cell placement, restore throughput, cost and cross-cell routing. Run the approved mixed workload, the two incumbent comparisons and a disruption drill. Independently reconcile every manifest. Document precisely which logical records and physical bytes were exercised.</p>
+<h3>Gate 9B · Ten billion</h3>
+<p>Proceed only after closing 9A findings and reassessing cost. Recalculate capacity for the new distribution and sign off a fresh test plan. Repeat the full workload and recovery tests at ten billion, including first-page access and reprints. Verify old citations after partition movement and export.</p>
+<p><strong>Time and cost</strong> · The 180 days model a migration workload. Scheduling the two campaigns needs measured loading speeds, retention, backup, transfer, compute, cleanup and recovery budgets. No completion date is assumed. A simulated catalogue can test routing only. If full funding is unavailable, report the largest verified scale and label all larger scenarios as projections.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#learning">Next ↓</a></footer></section>
+<section class="sheet" id="learning"><div class="content"><header><span><b>13</b>Programme governance</span><a href="#cover">Timeline ↑</a></header><h2>Optional track · Private model learning</h2><p><strong>Starts with Phase 5 · T02 with T01, T03 and T04 · Accountable owner — AI governance lead</strong></p>
+<p>ContentDesk should ship a supported open-source model inside the enterprise boundary. Evaluate the architecture’s English-language candidate, Ai2 Olmo 3 7B Instruct, against smaller alternatives and deterministic rules. Verify licence, accuracy, language coverage and serving cost before choosing. Training remains off by default.</p>
+<table>
+<thead>
+<tr>
+<th>Earliest window</th>
+<th>Capability</th>
+<th>Approval evidence</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Earliest window">P5 · Grounded answers</td>
+<td data-label="Capability">Retrieve permitted passages and require citations. Offer a pinned built-in model, an enterprise-approved endpoint or no inference.</td>
+<td data-label="Approval evidence">Compare accuracy, abstentions and cost with manual and rules-only review. Enforce input, output and retry limits.</td>
+</tr>
+<tr>
+<td data-label="Earliest window">P6 · Feedback collection</td>
+<td data-label="Capability">Collect only permitted, reviewed corrections in a separate dataset. Record source, purpose, audience and expiry.</td>
+<td data-label="Approval evidence">Reproduce the manifest, isolate related document families from evaluation, rehearse withdrawal and test deletion obligations.</td>
+</tr>
+<tr>
+<td data-label="Earliest window">P7 · Private adaptation</td>
+<td data-label="Capability">Train an isolated adapter on approved examples using a separate budget. Compare with the unchanged base on identical evidence.</td>
+<td data-label="Approval evidence">Demonstrate a proposed 10% relative reduction in review time with no loss of full-field accuracy or critical group regression.</td>
+</tr>
+<tr>
+<td data-label="Earliest window">P8 onward · Recurring evaluation</td>
+<td data-label="Capability">Schedule batches by drift or approved volume. Trial continued pretraining only if simpler methods miss specialised terminology.</td>
+<td data-label="Approval evidence">Require privacy, memorisation, access, cost and rollback tests for every release. Require model and business owner approval.</td>
+</tr>
+</tbody></table>
+<h3>Protect the enterprise boundary</h3>
+<p>Never treat access or a reviewer correction as training consent. No pooling across customers. Cap training tokens, GPU-hours and retained checkpoints separately from inference. If scope is withdrawn, stop affected jobs, quarantine derived models and return to a clean release. Rebuild from a clean ancestor where needed.</p>
+<p><strong>Stop rule</strong> · Any observed disclosure or critical incorrect citation blocks model promotion. Keep the released engine, authorised original and manual workflow available.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#people">Next ↓</a></footer></section>
+<section class="sheet" id="people"><div class="content"><header><span><b>14</b>Programme governance</span><a href="#cover">Timeline ↑</a></header><h2>People, investment and dependencies</h2><p><strong>Planning assumption</strong> · The windows assume parallel work by a dedicated product team with access to enterprise specialists. These staffing ranges are estimates for sequencing. They are neither approved positions nor a cost quote.</p>
+<table>
+<thead>
+<tr>
+<th>Window</th>
+<th>Illustrative staffing</th>
+<th>Primary allocation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Window">P1 · M1–3</td>
+<td data-label="Illustrative staffing">8–10 full-time equivalents</td>
+<td data-label="Primary allocation">Core engineering, reliability, test automation, product and security. Bring in records specialists for the custody contract.</td>
+</tr>
+<tr>
+<td data-label="Window">P2–3 · M4–9</td>
+<td data-label="Illustrative staffing">14–18</td>
+<td data-label="Primary allocation">Retain the engine team. Add report-format specialists and integration engineers. Secure administrators for both source systems.</td>
+</tr>
+<tr>
+<td data-label="Window">P4–5 · M10–15</td>
+<td data-label="Illustrative staffing">20–26</td>
+<td data-label="Primary allocation">Add recognition, model evaluation, experience design, accessibility and workflow integration. Reserve officer time for trials.</td>
+</tr>
+<tr>
+<td data-label="Window">P6–8 · M16–30</td>
+<td data-label="Illustrative staffing">24–32</td>
+<td data-label="Primary allocation">Add performance engineering, incident response, recovery, service support and independent benchmark oversight.</td>
+</tr>
+<tr>
+<td data-label="Window">P9 · Separate decision</td>
+<td data-label="Illustrative staffing">Re-estimate after P7 and P8</td>
+<td data-label="Primary allocation">Size operations and migration staffing against measured queues, exception rates, running costs and restoration time.</td>
+</tr>
+</tbody></table>
+<h3>Decisions that control the schedule</h3>
+<ul>
+<li><strong>Before Phase 1.</strong> Product and records owners nominate the first agreement class, report layout, identity authority, retention triggers and recovery classes. Confirm allowed locations for originals, keys, derived data and backups.</li>
+<li><strong>By Phase 2.</strong> Source owners identify installed versions, options, custom applications, print resources, data distributions and supported export methods. Missing access to a baseline blocks a comparison claim.</li>
+<li><strong>Before Phase 5.</strong> Select pilot personas, task baselines, supported languages, critical fields, model policies and permitted workflow destinations. Freeze the evaluation dataset before tuning.</li>
+</ul>
+<h3>Investment reviews</h3>
+<p>Initially estimate Phase 1 alone. At each expansion, multiply team-months by the agreed loaded monthly rate. Add physical storage, test traffic, compute, licence access, independent testing and dual operation. Track recurring service costs separately from one-time migration and verification. Pause the next volume increase if projected spend exceeds the approved envelope.</p>
+</div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#controls">Next ↓</a></footer></section>
+<section class="sheet" id="controls"><div class="content"><header><span><b>15</b>Programme governance</span><a href="#cover">Timeline ↑</a></header><h2>Risk controls and release decisions</h2><p><strong>Each gate needs an evidence owner and a decision.</strong> Product records the supported scope. Engineering records the test configuration. Security and records management review access, retention and exceptions. Operations signs off restoration and support readiness.</p>
+<table>
+<thead>
+<tr>
+<th>Warning signal</th>
+<th>Owner and response</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Warning signal">A receipt has no retrievable version, a wrong digest or missing audit evidence</td>
+<td data-label="Owner and response">Engine lead stops affected releases, isolates the cohort and independently reconciles custody before reopening.</td>
+</tr>
+<tr>
+<td data-label="Warning signal">A source permission, hold or report resource cannot be represented</td>
+<td data-label="Owner and response">Migration lead keeps the source authoritative. Records and archive owners agree a mapping and rerun comparisons.</td>
+</tr>
+<tr>
+<td data-label="Warning signal">Busy tenants or nightly loads breach read objectives</td>
+<td data-label="Owner and response">Reliability lead throttles bulk work, isolates queues and lowers cell occupancy until the repeat test passes.</td>
+</tr>
+<tr>
+<td data-label="Warning signal">OCR misses a critical field or a model cites the wrong version</td>
+<td data-label="Owner and response">Intelligence lead routes the class to manual review, rolls back the release and reruns held-out tests.</td>
+</tr>
+<tr>
+<td data-label="Warning signal">A scale test exceeds budget or the incumbent cannot be reproduced</td>
+<td data-label="Owner and response">Programme lead pauses expansion, records the proven scope and revises the forecast. No comparative claim is released.</td>
+</tr>
+</tbody></table>
+<h3>Review rhythm and evidence</h3>
+<p>Every two weeks demonstrate the relevant agreement and statement scenario. Monthly, review risks, staffing, spend, scope changes and the next decision. At each phase end, record the workload seed, environment, product versions, volumes, error counts, tail latencies, cost, exceptions, rollback evidence, owners and sign-off date.</p>
+<p>Choose <strong>advance</strong>, <strong>repeat with a named corrective action</strong>, or <strong>hold the affected scope</strong>. Never waive an integrity, disclosure or prohibited-disposal failure. Retest previously accepted workflows whenever a dependency changes.</p>
+<h3>First decision</h3>
+<p>The proposed first funding decision covers the 90-day engine plan only. Its output would be the Gate 1 evidence pack and a revised estimate for Phase 2. Product development, AWS provisioning, data migration and model training all remain outside this planning document.</p>
+<nav id="indexlinks" class="jump"><a href="#cover">Timeline</a><a href="#plan">Release sequence</a><a href="#p1">First 90 days</a></nav></div>
+<footer><a href="#plan">ContentDesk &nbsp; / &nbsp; Roadmap</a><a href="#cover">Back to top ↑</a></footer></section></main></body></html>

@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>ContentDesk · Enterprise product vision</title>
+<style>
+:root{--night:#092f32;--paper:#f8f7f1;--muted:#536361;--rule:#cdd5cd;--mint:#a3efd5;--teal:#096756;--gold:#ffd57d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--night);font:16px/1.55 'Segoe UI',sans-serif}
+main,header,footer,.intro{max-width:1250px;margin:auto;padding:0 48px}
+header,nav,.row,.brand,.stats,.result,.seg{display:flex;align-items:center}
+header,.row{justify-content:space-between}
+header{height:76px;border-bottom:1px solid #ffffff35}
+.brand{font-size:23px;letter-spacing:-1px;font-weight:700;gap:10px}
+nav{gap:30px}
+a{color:inherit;text-underline-offset:5px}
+nav a{text-decoration:none;font-size:14px;color:#d6eae4}
+nav a:hover{text-decoration:underline}
+.top{background:var(--night);color:#fffef4}
+.hero{display:grid;grid-template-columns:1.18fr 1fr;gap:24px;align-items:center;padding:65px 0}
+h1,h2,h3,p{margin:0}
+h1,h2,.num{font:400 clamp(46px,5.2vw,76px)/1.04 Georgia,serif;letter-spacing:-.05em;text-wrap:balance}
+h1{margin:22px 0}
+h1 em{color:var(--mint);font-weight:400}
+.eyebrow{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;font-weight:700;color:var(--teal)}
+.top .eyebrow,.panel .eyebrow{color:var(--mint)}
+.hero p{font-size:18px;max-width:570px;line-height:1.55;color:#d2e8e1}
+.play{display:inline-block;margin-top:24px;background:var(--gold);padding:12px 19px;border-radius:6px;text-decoration:none;font-size:15px;font-weight:650;color:var(--night)}
+video{width:100%;aspect-ratio:16/9;display:block;background:var(--night);border-radius:12px}
+.film{display:grid;grid-template-columns:1fr 1.6fr;gap:34px;align-items:center}
+.film h2{font-size:clamp(34px,3.3vw,46px)}
+.foundation{margin:32px 0 0}
+.foundation h3{font-size:clamp(29px,3vw,44px)}
+.foundation .flow{margin-top:24px}
+.foundation .flow>div{border-color:#567976}
+.foundation strong{color:var(--mint);display:block;font-size:18px;margin-bottom:7px}
+.flow .eyebrow{margin-bottom:10px}
+@media(max-width:740px){.film{grid-template-columns:1fr}nav a:nth-child(2){display:none}}
+@media print{.film,.play{display:none}}
+.art{width:100%;display:block}
+.stats{border-top:1px solid #ffffff35;padding:25px 0 34px;gap:38px}
+.stats>div{flex:1;display:flex;flex-direction:column;gap:4px}
+.stats>div+div{border-left:1px solid #ffffff35;padding-left:36px}
+.num{font-size:38px;letter-spacing:-.04em;font-variant-numeric:lining-nums}
+.stats small{font-size:14px;color:#cbe1dc}
+section{padding:66px 0;border-bottom:1px solid var(--rule)}
+h2{font-size:clamp(34px,3.5vw,51px);margin:12px 0 18px}
+.lede{font-size:18px;color:var(--muted);max-width:825px}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:34px}
+.flow>div{border-top:2px solid var(--teal);padding-top:16px}
+h3{font-size:19px;font-weight:650;letter-spacing:-.03em;margin-bottom:7px}
+.flow p,.note,footer{font-size:15px;color:var(--muted)}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{background:transparent;border:1px solid #acbcb2;padding:10px 17px;border-radius:5px;font-size:14px;font-weight:600}
+button:hover{background:#e2ede7}
+button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+:focus-visible{outline:3px solid #d28b25;outline-offset:3px}
+.seg{gap:8px;flex-wrap:wrap;margin:28px 0 16px}
+.panel{background:var(--night);color:white;padding:32px;border-radius:10px}
+.routes,.calculator{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.panel h3{font:normal 29px/1.18 Georgia,serif;letter-spacing:-.03em;color:var(--gold);margin:12px 0}
+.panel p{color:#d2e8e1}
+dl{margin:0}
+dl>div{display:grid;grid-template-columns:115px 1fr;gap:12px;border-top:1px solid #ffffff38;padding:11px 0}
+dt{color:var(--mint);font-size:13px;font-weight:600}
+dd{margin:0;font-size:15px}
+.note{margin-top:16px;max-width:925px}
+.calculator{margin-top:30px;align-items:start}
+.inputs{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+label{font-size:14px;font-weight:600}
+input{display:block;width:100%;min-width:0;background:#fff;border:1px solid #b9c8bd;border-radius:5px;font-size:19px;padding:9px 12px;margin-top:6px;font-weight:500}
+.inputs .row{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:15px;font-size:14px;color:var(--muted);gap:10px}
+.result{gap:14px;flex-wrap:wrap;margin:14px 0}
+.result strong{font-size:43px;color:var(--gold);overflow-wrap:anywhere}
+.result span{font-size:14px;color:#d2e8e1}
+meter{width:100%;height:18px;display:block;margin-bottom:15px;accent-color:var(--mint)}
+meter::-webkit-meter-bar{background:#466366;border:none}
+meter::-webkit-meter-optimum-value{background:var(--mint)}
+.results dl>div{grid-template-columns:1fr auto}
+.results dd{font-weight:600;font-variant-numeric:tabular-nums}
+.results p{font-size:14px;margin-top:12px}
+#invalid{color:#ffdea1}
+footer{padding-block:25px 46px}
+footer strong{color:var(--night)}
+.review{border:1px solid #bbcfc6;display:grid;grid-template-columns:1fr 1fr;border-radius:9px;overflow:hidden;background:#eef2ec}
+.review>div{min-width:0;padding:30px}
+.review h3{font:normal 26px/1.2 Georgia,serif;margin:14px 0}
+.review p{margin:10px 0}
+.review button{background:var(--teal);color:white;margin-top:12px;border:0}
+.review button:hover{background:var(--night)}
+.review .source{background:#dbe6df;display:grid;align-content:center}
+.sheet{background:white;box-shadow:0 3px 12px #133d2b15;padding:24px;color:#253334;font:16px/1.5 Georgia,serif}
+.sheet small{display:block;font:600 11px 'Segoe UI',sans-serif;letter-spacing:1px;color:#46635e;border-bottom:1px solid #c4cec9;padding-bottom:12px}
+.sheet h3{font-size:22px}
+.sheet mark{background:transparent;color:inherit}
+.sheet:focus{outline:2px solid var(--teal)}
+.review.open mark{background:#ffe299;box-shadow:0 0 0 2px #ffe299}
+.review.open .sheet{box-shadow:0 0 0 2px var(--teal)}
+#example{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 Consolas,monospace}
+.review .note{font-size:14px}
+@media(max-width:740px){.review{grid-template-columns:1fr}.review>div{padding:19px}}
+@media(max-width:920px){
+main,header,footer,.intro{padding-inline:26px}
+.hero{padding:45px 0;grid-template-columns:1.2fr 1fr}
+.panel{padding:23px}
+.stats,.routes,.calculator{gap:22px}
+.stats>div+div{padding-left:20px}
+.stats .num{font-size:31px}
+}
+@media(max-width:740px){
+main,header,footer,.intro{padding-inline:20px}
+header{height:65px}
+nav{gap:15px}
+nav a{font-size:13px}
+nav a:first-child{display:none}
+.brand{font-size:20px;gap:7px}
+.hero,.routes,.flow,.calculator{grid-template-columns:1fr}
+.hero{padding:40px 0 18px}
+.art{max-height:243px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:start}
+.stats>div+div{padding-left:10px}
+.stats small{font-size:12px}
+.stats .num{font-size:23px}
+section{padding:42px 0}
+.seg button{padding:9px 11px}
+.flow{gap:20px}
+dl>div{grid-template-columns:85px 1fr}
+.inputs{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.inputs label{display:flex;flex-direction:column;justify-content:space-between}
+}
+@media print{
+*{print-color-adjust:exact}
+header{height:55px}
+nav,#reset{display:none}
+.hero{padding:28px 0}
+section{padding:24px 0;break-inside:avoid}
+h1{font-size:44px}
+h2{font-size:29px}
+.panel{padding:16px}
+}
+</style></head>
+<body>
+<div class="top">
+<header><div class="brand"><svg width="31" height="30" viewBox="0 0 36 36" aria-hidden="true"><path fill="#44ac99" d="M2 7a4 4 0 0 1 4-4h10l5 5h9a4 4 0 0 1 4 4v15H2Z"/><path fill="white" d="M6 11h23v17H6z"/><path fill="#93e9cb" d="M2 17a3 3 0 0 1 3-3h27a3 3 0 0 1 3 3l-2 12a4 4 0 0 1-4 3H6a4 4 0 0 1-4-4Z"/></svg>ContentDesk</div>
+<nav><a href="#pillars">Four pillars</a><a href="#work">Workflow</a><a href="#boundary">Policy</a><a href="#usage">Budget</a></nav></header>
+<div class="intro">
+<div class="hero"><div>
+<div class="eyebrow">Enterprise product vision &nbsp; / &nbsp; Proposal</div>
+<h1>Ask a question.<br><em>See the evidence.</em></h1>
+<p>Get the business information you need from billions of files without leaving your workflow. Open the exact passage in the original document with one click.</p>
+<a class="play" href="#demo">▶ &nbsp; Watch the vision &nbsp; · &nbsp; 1 min 59 sec</a>
+</div>
+<svg class="art" role="img" aria-label="A verified version is selected from layers of enterprise records" viewBox="0 0 510 370">
+<defs>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#96d8c8" opacity=".27"/></pattern>
+<g id="folio" stroke="#75cbb7" stroke-linejoin="round"><path d="M63 103 228 18 434 108 268 194Z" fill="#103e41"/><path d="M63 103v8l205 91 166-86v-8l-166 86Z" fill="#225150"/><path d="M268 194v8"/></g>
+</defs>
+<rect width="510" height="370" fill="url(#dots)"/>
+<g opacity=".55"><use href="#folio" y="141"/><use href="#folio" y="125"/><use href="#folio" y="109"/></g>
+<use href="#folio" y="93"/><use href="#folio" y="77"/><use href="#folio" y="61"/>
+<g stroke="#bdeed7" stroke-dasharray="4 4" fill="none"><path d="M63 103v61m165-146v61m206 29v61m-166 25v61"/></g>
+<path d="M63 103 228 18 434 108 268 194Z" fill="#a6efd4" stroke="#d7fff1"/>
+<g transform="matrix(1 .44 -1 .51 221 38)" fill="#136456">
+<rect width="47" height="12" rx="2"/><rect y="26" width="116" height="5"/><rect y="38" width="146" height="5"/><rect y="50" width="132" height="5"/>
+<rect y="72" width="153" height="17" fill="#ffd57d"/><rect y="78" x="5" width="128" height="5"/>
+<rect y="101" width="96" height="5"/><rect y="113" width="123" height="5"/>
+</g>
+<circle cx="398" cy="93" r="35" fill="#ffd57d" stroke="#092f32" stroke-width="5"/>
+<path d="m383 94 10 10 19-22" fill="none" stroke="#093337" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+</svg></div>
+<div class="stats"><div><span class="num">7–10B</span><small>Logical files targeted</small></div><div><span class="num">16.8–24 PB</span><small>At 2 MB per file plus 20% for versions</small></div><div><span class="num">0 tokens</span><small>For filing and exact retrieval</small></div></div>
+</div></div>
+<main id="brief">
+<section id="demo" class="film">
+<div>
+<div class="eyebrow">Narrated concept demo</div>
+<h2>From a signed page to a verified answer.</h2>
+<p class="lede">Follow one renewal agreement as it enters the product, becomes searchable and supplies a fact that a reviewer can check.</p>
+<p class="note"><a href="ContentDesk-Vision.mp4">Open MP4 with voiceover and English captions</a></p>
+</div>
+<video controls playsinline preload="metadata" aria-label="ContentDesk narrated product vision" src="ContentDesk-Vision.mp4">Open ContentDesk-Vision.mp4 alongside this file.</video>
+</section>
+<section id="pillars">
+<div class="eyebrow">The product vision</div>
+<h2>Four business outcomes, one product.</h2>
+<p class="lede">ContentDesk connects each business need to a technology pillar. The content engine supports all four, so the same evidence stays accessible as records move, change and grow.</p>
+<div style="overflow:auto;margin:1.6rem 0" tabindex="0" role="region" aria-label="Business and technology pillars. Scroll across to view all four.">
+<svg style="width:100%;min-width:880px;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 876" role="img" aria-labelledby="pillartitle pillardesc">
+<title id="pillartitle">ContentDesk connects four business pillars to four technology pillars</title>
+<desc id="pillardesc">From left to right, native integration enables freedom to move content, document intelligence delivers reliable information, workflow services enable faster verifiable decisions and the content engine provides continuity at scale. All four work through ContentDesk.</desc>
+<rect width="1440" height="876" fill="#f4f8f6" rx="22"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#082f32">
+<g font-size="21" letter-spacing="3.5" font-weight="700"><text x="32" y="48">BUSINESS PILLARS</text><text x="32" y="839">TECHNOLOGY PILLARS</text></g>
+<g fill="#45655f" font-size="20" text-anchor="end"><text x="1408" y="48">What the enterprise needs</text><text x="1408" y="839">What the product provides</text></g>
+<g transform="translate(32,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B01</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Freedom to</text><text x="20" y="132">move content</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Change systems without</text><text x="21" y="209">losing record history.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T01</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Native data</text><text x="20" y="132">integration</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Built-in ETL, mappings,</text><text x="21" y="209">reconciliation and export.</text></g></g></g><g transform="translate(380,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B02</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Reliable business</text><text x="20" y="132">information</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Turn print and handwriting</text><text x="21" y="209">into facts people can check.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T02</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Document</text><text x="20" y="132">intelligence</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Native OCR, ICR and</text><text x="21" y="209">open-source AI models.</text></g></g></g><g transform="translate(728,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B03</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Faster, verifiable</text><text x="20" y="132">decisions</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Ask in plain language and</text><text x="21" y="209">check the original in context.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T03</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Evidence and</text><text x="20" y="132">workflow services</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Natural-language UI, API,</text><text x="21" y="209">MCP and review history.</text></g></g></g><g transform="translate(1076,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B04</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Continuity</text><text x="20" y="132">at scale</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Keep every permitted version</text><text x="21" y="209">available as volumes grow.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T04</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Scalable</text><text x="20" y="132">content engine</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Versioned storage, verified</text><text x="21" y="209">reads, holds and recovery.</text></g></g></g>
+<rect x="32" y="374" width="1376" height="129" rx="17" fill="#082f32"/>
+<g text-anchor="middle"><text x="720" y="435" fill="#fff" font-size="54" font-weight="650" letter-spacing="-1.6">ContentDesk</text><text x="720" y="476" font-size="24" fill="#a1efd2">One record, one access policy and a direct link from each answer to the evidence</text></g>
+</g></svg>
+</div>
+<p class="note"><a href="ContentDesk-Pillars.svg">Open the diagram</a> &nbsp; · &nbsp; <a href="ContentDesk-Architecture.html#pillars">Explore the enterprise architecture</a></p>
+<p class="lede">The content engine is the foundation. Data integration, recognition and the user experience come with it. Enterprises can run the complete workflow without installing a separate ETL, OCR or ICR product or plug-in.</p>
+<div class="flow">
+<div><div class="eyebrow">T01 · Native data integration</div><h3>Freedom to move content</h3><p>Extract originals and histories, transform metadata and permission mappings, then load verified batches. Preview exceptions, resume a transfer or move records back out. Keep the original bytes intact.</p></div>
+<div><div class="eyebrow">T02 · Document intelligence</div><h3>Reliable business information</h3><p>Optical character recognition reads print. Intelligent character recognition reads handwriting. Store text separately, anchored to the scan. Preserve tables, page order and annotations. Show doubtful readings to a reviewer.</p></div>
+<div><div class="eyebrow">T03 · Evidence and workflow services</div><h3>Faster, verifiable decisions</h3><p>Ask in the context of a case, contract or asset. Check the answer alongside the original page. Confirm, correct or flag it without searching through folders or choosing a model.</p></div>
+</div>
+<div class="panel foundation">
+<div class="eyebrow">T04 · Scalable content engine &nbsp; / &nbsp; The foundation</div>
+<h3>Continuity at scale</h3>
+<p>Preserve every original and retrieve the exact authorised version as volume grows. The goal is to add capacity at any scale without replacing the platform or breaking a single reference.</p>
+<div class="flow">
+<div><strong>Store faithfully</strong><p>Keep immutable revisions, integrity checks, source identifiers, permissions, holds and an auditable history.</p></div>
+<div><strong>Retrieve reliably</strong><p>Serve a verified revision by its stable ID even during a search rebuild, migration or model outage.</p></div>
+<div><strong>Grow and recover</strong><p>Scale storage, catalogues and reads independently. Isolate faults and reconcile restored records against the original bytes.</p></div>
+</div></div>
+</section>
+<section id="work">
+<div class="eyebrow">Workflow concept · Synthetic example</div>
+<h2>One answer, wherever you work.</h2>
+<p class="lede">A procurement officer is reviewing a renewal. Choose an interface, then open the cited clause to check the answer before using it.</p>
+<div class="seg" role="group" aria-label="Workflow interface">
+<button data-channel="0" aria-pressed="true">Native UI</button>
+<button data-channel="1" aria-pressed="false">Enterprise API</button>
+<button data-channel="2" aria-pressed="false">MCP assistant</button>
+</div>
+<div class="review" id="review">
+<div aria-live="polite">
+<div class="eyebrow" id="surface"></div>
+<h3>How much notice do we need for this renewal?</h3>
+<p><strong>60 calendar days</strong> before renewal. Notice must be in writing.</p>
+<pre id="example" hidden></pre>
+<p class="note" id="context"></p>
+<button id="cite" aria-controls="clause">View source · v3 · page 4 ↗</button>
+<p class="note" id="state">Pending human review</p>
+</div>
+<div class="source">
+<article class="sheet" tabindex="-1" id="clause">
+<small>AGR-204 &nbsp; / &nbsp; V3 &nbsp; / &nbsp; PAGE 4 &nbsp; / &nbsp; SAMPLE</small>
+<h3>7. Renewal terms</h3>
+<p>7.1 &nbsp; The agreement renews annually on the anniversary of the effective date.</p>
+<p><mark>7.2 &nbsp; Either party may prevent renewal by giving written notice at least 60 calendar days before the renewal date.</mark></p>
+<p>7.3 &nbsp; Notices must be delivered to the address specified in Schedule A.</p>
+</article>
+</div>
+</div>
+<p class="note">This local illustration uses fixed sample text. In the proposed product, the source link checks access and opens the cited version at the exact clause, cell, image region or time range. Conflicting evidence goes to a reviewer.</p>
+<div class="flow">
+<div><h3>Bring records in</h3><p>Connect a repository in place or import original files and versions. Preview the mapping, resume interrupted transfers and reconcile permissions, hashes and holds.</p></div>
+<div><h3>Keep the reference</h3><p>Carry the verified value and its evidence ID together into a claim, case or contract. A newer amendment never changes what a historical citation opens.</p></div>
+<div><h3>Move records out</h3><p>Export files, metadata, history and source locations in documented formats. Test old links against the destination before retiring the original system.</p></div>
+</div>
+</section>
+<section id="boundary">
+<div class="eyebrow">Model policy across all four pillars</div>
+<h2>Where may the evidence travel?</h2>
+<p>ContentDesk would ship with an open-source model. The <a href="ContentDesk-Architecture.html#s24">continuous training roadmap</a> lets an enterprise choose which documents and reviewed corrections may improve its private model. Each update goes through evaluation and approval, with a way back to the previous version.</p>
+<p class="lede">Choose a record class to see an example enterprise policy. The right to open a file is separate from permission to process it with a model.</p>
+<div class="seg" role="group" aria-label="Example record class">
+<button data-case="0" aria-pressed="false">Investigation</button>
+<button data-case="1" aria-pressed="true">Customer authority</button>
+<button data-case="2" aria-pressed="false">Engineering manual</button>
+<button data-case="3" aria-pressed="false">Published guidance</button>
+</div>
+<div class="panel routes" aria-live="polite">
+<div><div class="eyebrow" id="route"></div><h3 id="task"></h3><p id="action"></p></div>
+<dl><div><dt>Processing</dt><dd id="place"></dd></div><div><dt>Allowed input</dt><dd id="scope"></dd></div><div><dt>Retention</dt><dd id="keep"></dd></div></dl>
+</div>
+<p class="note">The enterprise controls where prompts, OCR and ICR text, embeddings, caches, answers, logs and backups may go. Generative AI can be off while permitted native recognition continues. A stricter no-inference policy also skips model-based recognition. If permissions change or a route fails, stop inference and offer authorised manual access. Never silently change providers.</p>
+</section>
+<section id="usage">
+<div class="eyebrow">Usage planning</div>
+<h2>How much work fits the budget?</h2>
+<p class="lede">Model a monthly batch of eligible comparisons. Only changed versions that pass policy enter the queue. Each task reserves its maximum input and output before it starts.</p>
+<div class="calculator">
+<div class="inputs">
+<label>Files, billions<input id="files" type="number" min="0.001" max="100" step="any" value="10" required></label>
+<label>Monthly changes, %<input id="change" type="number" min="0" max="100" step="any" value="0.5" required></label>
+<label>Eligible changes, %<input id="share" type="number" min="0" max="100" step="any" value="2" required></label>
+<label>Monthly cap, million tokens<input id="cap" type="number" min="0" max="1000000000" step="any" value="1750" required></label>
+<label>Input tokens per task<input id="prompt" type="number" min="1" max="2000000" value="1500" required></label>
+<label>Output tokens per task<input id="reply" type="number" min="1" max="2000000" value="250" required></label>
+<div class="row">Illustrative assumptions<button id="reset">Reset example</button></div>
+</div>
+<div class="panel results" aria-live="polite">
+<div id="invalid" hidden>Check the highlighted inputs.</div>
+<div id="output"><div class="eyebrow">Comparisons within the monthly cap</div>
+<div class="result"><strong class="num" id="admit"></strong><span id="available"></span></div>
+<meter aria-label="Share of eligible tasks within budget" id="meter" min="0" max="1"></meter>
+<dl>
+<div><dt>Changed versions</dt><dd id="changed"></dd></div>
+<div><dt>Eligible tasks</dt><dd id="eligible"></dd></div>
+<div><dt>Tokens requested</dt><dd id="demand"></dd></div>
+<div><dt>Tokens reserved</dt><dd id="reserved"></dd></div>
+<div><dt>Deferred tasks</dt><dd id="deferred"></dd></div>
+</dl>
+<p id="summary"></p></div>
+</div></div>
+<p class="note">This independent scenario assumes one attempt per eligible version and one shared token cap. A zero cap disables this batch. Tokens alone do not measure cost. Compare the cost of accepted work including processing, infrastructure, retries and human review. No data is sent anywhere by this calculator.</p>
+</section>
+<section>
+<div class="eyebrow">Investment decision</div>
+<h2>Prove one workflow before scaling.</h2>
+<p class="lede">Prove one field across two repositories, three interfaces and a round-trip migration. Then test working documents and high-volume statement archives separately.</p>
+<div class="flow"><div><h3>Trust</h3><p>Reconcile 10,000 synthetic records across two tenants. Test revoked access, holds and interrupted imports. Stop rollout for any unauthorised disclosure.</p></div><div><h3>Value</h3><p>Measure correct decisions with cited versions, elapsed time and total cost per confirmed case. Include refused requests and manual corrections.</p></div><div><h3>Scale</h3><p>Test 1 million objects, then 100 million per deployment unit. Qualify 7 billion and 10 billion independently under live reads, migration and recovery.</p></div></div>
+<p class="note"><strong>Both workloads must pass.</strong> The core must surpass IBM FileNet Content Engine for document retrieval and recovery, and IBM Content Manager OnDemand for statement loading and first-page retrieval. Preserve access, integrity, history and rendering in both. See the <a href="ContentDesk-Architecture.html#s32">proposed acceptance tests</a>.</p>
+</section>
+</main>
+<footer><strong>ContentDesk · Product vision · 13 December 2026</strong><br>The current prototype supports synthetic filing, versions and verified retrieval. Enterprise controls, improved performance and billion-file capacity remain proposals to test.</footer>
+<script>
+const byId = id => document.getElementById(id)
+const surfaces = [
+  ['ContentDesk · Contract review','The reviewer can confirm, correct or flag the extracted field alongside the signed terms.',''],
+  ['API · Renewal workflow','The renewal system can prefill the field and retain the evidence ID for verification.', 'POST /v1/facts/query\nAGR-204 · renewal_notice · 2026-03-15\n\n{"value":60, "unit":"calendar_days",\n "evidence":"EV-204-3-72",\n "state":"pending_review"}'],
+  ['MCP · Approved assistant','The assistant acts with the user’s permissions. A restricted document can require opening the human viewer instead.', 'get_business_fact("AGR-204",\n  "renewal_notice", "2026-03-15")\nopen_evidence("EV-204-3-72")']
+]
+function showChannel(button){
+  for(const el of document.querySelectorAll('[data-channel]')) el.setAttribute('aria-pressed',String(button===el))
+  const [name,description,sample]=surfaces[button.dataset.channel]
+  byId('surface').textContent=name
+  byId('context').textContent=description
+  byId('example').hidden=!sample
+  byId('example').textContent=sample
+  byId('review').classList.remove('open')
+  byId('state').textContent='Pending human review'
+}
+for(const button of document.querySelectorAll('[data-channel]')) button.onclick=()=>showChannel(button)
+showChannel(document.querySelector('[data-channel="0"]'))
+byId('cite').onclick=()=>{
+  byId('review').classList.add('open')
+  byId('state').textContent='Clause 7.2 highlighted · EV-204-3-72 · Pending review'
+  byId('clause').focus()
+  byId('clause').scrollIntoView({block:'nearest'})
+}
+const policies = [
+  ['Models off','Review the originals manually','Use permitted metadata and exact version retrieval. No model receives the investigation records.','Authorised repository only','No inference, embeddings or model-based OCR','Source retention and holds apply. No AI derivatives.'],
+  ['Built-in model','Compare two authority versions','A packaged model runs within the customer environment. Show page citations for each proposed change and leave the decision to the officer.','Customer-controlled environment in Australia','Selected clauses from two named revisions','Transient context and draft. No training. Keep a minimal decision log.'],
+  ['Enterprise-hosted model','Locate a revised specification','Use a specialist model chosen and operated by the manufacturer. Recheck project rights before returning cited passages.','Approved corporate inference service','Permitted excerpts for this project only','Regional search index with expiry and access linked to the source.'],
+  ['Approved managed model','Draft a public guidance summary','Use only the approved endpoint and model version. Stop if the question introduces private client or case information.','Named service and authorised region','Published text and a public-safe question','Require approved retention terms and prohibit training on requests.']
+]
+function selectPolicy(b){
+  for(const button of document.querySelectorAll('[data-case]')) button.setAttribute('aria-pressed',String(button===b))
+  const values = policies[b.dataset.case]
+  const fields = ['route','task','action','place','scope','keep']
+  fields.forEach((id,i)=>byId(id).textContent=values[i])
+}
+for(const b of document.querySelectorAll('[data-case]')) b.onclick=()=>selectPolicy(b)
+selectPolicy(document.querySelector('[data-case="1"]'))
+const inputs = [...document.querySelectorAll('input')]
+const fmt = n=>n.toLocaleString('en-US')
+function plan(files,change,share,cap,prompt,reply) {
+  const changed = Math.floor(files*1e9*change/100)
+  const eligible = Math.floor(changed*share/100)
+  const perTask = prompt+reply
+  const admit = Math.min(eligible,Math.floor(cap*1e6/perTask))
+  return {changed,eligible,admit,demand:BigInt(eligible)*BigInt(perTask),reserved:BigInt(admit)*BigInt(perTask),deferred:eligible-admit}
+}
+function render(){
+  const bad = inputs.find(i=>!i.validity.valid)
+  byId('invalid').hidden = !bad
+  byId('output').hidden = !!bad
+  if(bad){
+    byId('invalid').textContent=bad.parentElement.textContent+' — '+bad.validationMessage
+    return
+  }
+  const p = plan(...inputs.map(i=>i.valueAsNumber))
+  for(const [k,n] of Object.entries(p)) byId(k).textContent=fmt(n)
+  const portion = p.eligible ? p.admit/p.eligible : 0
+  byId('meter').value = portion
+  byId('available').textContent = p.eligible ? (portion*100).toLocaleString('en-US',{maximumFractionDigits:2})+'% of eligible tasks' : 'No eligible tasks'
+  byId('summary').textContent = p.deferred ? 'Pause the remaining tasks or send them for authorised manual review.' : 'The planned work fits the cap. Filing and retrieval continue independently.'
+}
+inputs.forEach(i=>i.oninput=render)
+byId('reset').onclick=()=>{inputs.forEach(i=>i.value=i.defaultValue);render()}
+render()
+</script>
+</body></html>

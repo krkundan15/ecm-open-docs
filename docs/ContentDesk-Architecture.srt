@@ -1,0 +1,307 @@
+1
+00:00:00,380 --> 00:00:03,030
+Imagine a customer asks about a signed
+agreement,
+
+2
+00:00:03,030 --> 00:00:05,200
+and a charge on last month's statement.
+
+3
+00:00:05,200 --> 00:00:09,824
+With ContentDesk, you could check both,
+without leaving the conversation.
+
+4
+00:00:10,713 --> 00:00:13,163
+Four business needs shape the design.
+
+5
+00:00:13,163 --> 00:00:14,673
+Move records freely.
+
+6
+00:00:14,673 --> 00:00:16,693
+Get reliable information.
+
+7
+00:00:16,693 --> 00:00:18,583
+Make decisions you can verify.
+
+8
+00:00:18,583 --> 00:00:23,637
+And keep the originals available, even as
+the collection grows to billions.
+
+9
+00:00:24,505 --> 00:00:27,005
+Two kinds of work share one content
+engine.
+
+10
+00:00:27,005 --> 00:00:30,035
+An agreement changes as people edit and
+approve it.
+
+11
+00:00:30,035 --> 00:00:31,915
+A statement comes from a batch of
+millions,
+
+12
+00:00:31,915 --> 00:00:35,485
+and has to look the way it did on the day
+it was issued.
+
+13
+00:00:36,380 --> 00:00:39,560
+Built-in data integration brings in the
+original files,
+
+14
+00:00:39,560 --> 00:00:41,760
+their history and their permissions.
+
+15
+00:00:41,760 --> 00:00:43,550
+Each version gets a receipt.
+
+16
+00:00:43,550 --> 00:00:47,040
+If a transfer stops, it can pick up where
+it left off.
+
+17
+00:00:47,040 --> 00:00:49,832
+The same checks apply when records move
+out.
+
+18
+00:00:50,713 --> 00:00:53,663
+Here's what happens when someone files a
+new version.
+
+19
+00:00:53,663 --> 00:00:57,333
+The engine checks the bytes, confirms who
+can make the change,
+
+20
+00:00:57,333 --> 00:01:00,153
+then records the version and its receipt
+together.
+
+21
+00:01:00,153 --> 00:01:03,757
+If someone else has edited it first, the
+update pauses.
+
+22
+00:01:04,630 --> 00:01:08,130
+On the way back, the engine locates the
+exact version.
+
+23
+00:01:08,130 --> 00:01:10,420
+It checks the whole file against its
+stored
+
+24
+00:01:10,420 --> 00:01:12,750
+fingerprint before releasing a download.
+
+25
+00:01:12,750 --> 00:01:17,506
+If the check fails, the file stays private
+and the recovery process begins.
+
+26
+00:01:18,380 --> 00:01:21,420
+Now consider a nightly run of ten million
+statements.
+
+27
+00:01:21,420 --> 00:01:23,810
+To finish in two hours, we'd need to
+process
+
+28
+00:01:23,810 --> 00:01:26,530
+nearly fourteen hundred statements a
+second.
+
+29
+00:01:26,530 --> 00:01:28,750
+The engine would check every boundary and
+
+30
+00:01:28,750 --> 00:01:31,088
+total before making that run available.
+
+31
+00:01:31,963 --> 00:01:34,433
+To open one statement, the engine uses the
+
+32
+00:01:34,433 --> 00:01:36,853
+account and date to find the right pages.
+
+33
+00:01:36,853 --> 00:01:40,533
+It loads the original layout resources,
+checks access,
+
+34
+00:01:40,533 --> 00:01:42,871
+and shows only that customer's statement.
+
+35
+00:01:43,755 --> 00:01:47,805
+For the agreement, built-in recognition
+reads print and handwriting.
+
+36
+00:01:47,805 --> 00:01:51,795
+Here, the clause says at least 60 calendar
+days, in writing.
+
+37
+00:01:51,795 --> 00:01:54,495
+A reviewer can check the words on page
+four,
+
+38
+00:01:54,495 --> 00:01:57,207
+and inspect the handwritten initials
+separately.
+
+39
+00:01:58,088 --> 00:02:02,018
+The same verified answer can reach a
+renewal form through an API,
+
+40
+00:02:02,018 --> 00:02:04,288
+or an approved assistant through MCP.
+
+41
+00:02:04,288 --> 00:02:06,218
+The evidence travels with it.
+
+42
+00:02:06,218 --> 00:02:09,548
+Opening that evidence triggers a fresh
+access check.
+
+43
+00:02:10,422 --> 00:02:15,052
+On AWS, we'd divide the collection into
+independent units called cells.
+
+44
+00:02:15,052 --> 00:02:18,652
+Each cell has its own catalogue, storage
+and workers.
+
+45
+00:02:18,652 --> 00:02:21,102
+If a search index needs rebuilding,
+
+46
+00:02:21,102 --> 00:02:23,922
+you can still retrieve a document by its
+reference.
+
+47
+00:02:24,797 --> 00:02:26,417
+At ten billion documents,
+
+48
+00:02:26,417 --> 00:02:29,627
+an average of two megabytes each gives us
+twenty petabytes.
+
+49
+00:02:29,627 --> 00:02:32,057
+Allow another twenty per cent for history,
+
+50
+00:02:32,057 --> 00:02:35,437
+and that becomes twenty-four petabytes,
+before backups.
+
+51
+00:02:35,437 --> 00:02:37,289
+These are planning figures.
+
+52
+00:02:38,172 --> 00:02:41,572
+An open-source model would run inside the
+enterprise boundary.
+
+53
+00:02:41,572 --> 00:02:45,992
+The organisation chooses which passages it
+may see, and sets a token limit.
+
+54
+00:02:45,992 --> 00:02:49,896
+If that limit is reached, people can still
+check the original.
+
+55
+00:02:50,797 --> 00:02:53,357
+Over time, approved documents and reviewer
+
+56
+00:02:53,357 --> 00:02:55,777
+corrections could help train a private
+model.
+
+57
+00:02:55,777 --> 00:02:59,057
+Each candidate would be tested for
+accuracy and privacy.
+
+58
+00:02:59,057 --> 00:03:03,457
+The enterprise could approve the update,
+reject it, or roll it back.
+
+59
+00:03:04,338 --> 00:03:07,928
+To prove the design, we'd run two separate
+comparisons.
+
+60
+00:03:07,928 --> 00:03:11,738
+For working documents, we'd measure
+retrieval and recovery.
+
+61
+00:03:11,738 --> 00:03:14,308
+For statements, we'd measure the time to
+
+62
+00:03:14,308 --> 00:03:16,428
+load a batch and open the first page.
+
+63
+00:03:16,428 --> 00:03:18,270
+Both tests have to pass.
+
+64
+00:03:19,172 --> 00:03:21,992
+That's the proposed architecture for
+ContentDesk.
+
+65
+00:03:21,992 --> 00:03:25,052
+Whether it's one clause or one statement
+in a billion,
+
+66
+00:03:25,052 --> 00:03:28,256
+the person making the decision can get
+back to the evidence.
+

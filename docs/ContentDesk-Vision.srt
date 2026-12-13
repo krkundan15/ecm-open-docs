@@ -1,0 +1,163 @@
+1
+00:00:00,380 --> 00:00:02,550
+Imagine you're reviewing a contract.
+
+2
+00:00:02,550 --> 00:00:05,840
+How much notice do you need to give before
+it renews?
+
+3
+00:00:05,840 --> 00:00:09,704
+Even with billions of files, the answer
+should be easy to check.
+
+4
+00:00:10,588 --> 00:00:12,898
+That's the idea behind ContentDesk.
+
+5
+00:00:12,898 --> 00:00:15,948
+Three of its four pillars help you work
+with documents.
+
+6
+00:00:15,948 --> 00:00:19,432
+The fourth, the content engine, holds it
+all together.
+
+7
+00:00:20,297 --> 00:00:22,707
+First, built-in data integration.
+
+8
+00:00:22,707 --> 00:00:24,767
+Choose your archive, match up the contract
+
+9
+00:00:24,767 --> 00:00:27,877
+numbers and check that every version has
+arrived.
+
+10
+00:00:27,877 --> 00:00:31,829
+If you ever move your records elsewhere,
+the references go with them.
+
+11
+00:00:32,713 --> 00:00:35,623
+Second, ContentDesk reads both print and
+handwriting.
+
+12
+00:00:35,623 --> 00:00:39,483
+Here, it picks up the notice period in the
+printed clause.
+
+13
+00:00:39,483 --> 00:00:42,453
+The handwritten initials are harder to
+read,
+
+14
+00:00:42,453 --> 00:00:44,461
+so it flags them for you to check.
+
+15
+00:00:45,338 --> 00:00:48,488
+Third, you can ask a question in your own
+words.
+
+16
+00:00:48,488 --> 00:00:50,218
+How much notice do we need?
+
+17
+00:00:50,218 --> 00:00:53,750
+The answer is at least 60 calendar days,
+in writing.
+
+18
+00:00:54,630 --> 00:00:58,940
+One click takes you to clause 7.2, on page
+four of version three.
+
+19
+00:00:58,940 --> 00:01:02,480
+You can read the surrounding terms and
+confirm the answer,
+
+20
+00:01:02,480 --> 00:01:04,698
+without changing the signed agreement.
+
+21
+00:01:05,588 --> 00:01:09,648
+That same answer can go straight into a
+renewal form through an API,
+
+22
+00:01:09,648 --> 00:01:12,138
+or to an approved assistant through MCP.
+
+23
+00:01:12,138 --> 00:01:16,256
+The reference stays with it, and access is
+checked each time.
+
+24
+00:01:17,130 --> 00:01:20,990
+Your organisation decides which model can
+read the selected clauses,
+
+25
+00:01:20,990 --> 00:01:24,090
+where it runs, and how many tokens it can
+use.
+
+26
+00:01:24,090 --> 00:01:27,870
+Even if you reach the limit, you can still
+review the original.
+
+27
+00:01:28,755 --> 00:01:30,995
+The fourth pillar is the most important.
+
+28
+00:01:30,995 --> 00:01:34,885
+The content engine keeps the original file
+and every revision intact.
+
+29
+00:01:34,885 --> 00:01:39,515
+As your collection grows, storage and
+retrieval can scale independently,
+
+30
+00:01:39,515 --> 00:01:41,487
+while the reference stays the same.
+
+31
+00:01:42,380 --> 00:01:46,680
+We'd test recovery after a failure,
+retrieval during migration,
+
+32
+00:01:46,680 --> 00:01:50,328
+and record integrity at seven and ten
+billion files.
+
+33
+00:01:51,213 --> 00:01:53,513
+Ask a question, check the evidence,
+
+34
+00:01:53,513 --> 00:01:56,033
+and take the answer straight back to your
+work.
+
+35
+00:01:56,033 --> 00:01:58,137
+That's the vision for ContentDesk.
+

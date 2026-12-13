@@ -1,0 +1,1323 @@
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ContentDesk | Enterprise product architecture</title><style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}html{background:#e8eeeb;color:#13353a;font:16px/1.46 "Segoe UI",Arial,sans-serif;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{margin:0}a{color:#006956;text-underline-offset:.17em;text-decoration-thickness:.07em}a:hover{color:#ab5012}a:focus-visible{outline:3px solid #c86d1d}
+main{max-width:1000px;margin:auto;padding:32px 20px}
+.sheet{background:#fff;padding:48px 6.5% 34px;border-radius:8px;margin-bottom:28px;box-shadow:0 6px 35px #0f383511;position:relative;break-after:page}
+.sheet:last-child{break-after:auto}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;text-wrap:balance;line-height:1.09;letter-spacing:-.025em}h2{font-size:2.45em;margin:.58em 0 .52em;color:#062f31}h3{font-size:1.12em;color:#006452;line-height:1.27;margin:1.2em 0 .36em}p,ul,ol{margin:.65em 0}ul,ol{padding-left:1.4em}li{padding-left:.2em;margin:.37em 0}li::marker{color:#007661;font-weight:bold}strong{color:#062f31}code{font: .92em Consolas,monospace}
+header,footer,.brand{display:flex;justify-content:space-between;align-items:center;gap:10px}
+header,.kicker,footer,.group{font-size:.76em;text-transform:uppercase;letter-spacing:.115em;font-weight:700;color:#17685d}
+header{border-bottom:1px solid #a5c4bd;padding-bottom:1em}
+footer{border-top:1px solid #b6d0ca;padding-top:1em;margin-top:3em;color:#4d6b68;letter-spacing:.07em}
+header a,footer a{text-decoration:none}header b{color:#fff;background:#076554;border-radius:4px;display:inline-block;padding:.3em .7em;margin-right:1em}
+table{border-collapse:collapse;width:100%;font-size:.915em;line-height:1.35;margin:1.05em 0;overflow-wrap:anywhere}
+tr{break-inside:avoid}td,th{text-align:left;padding:.56em .72em;vertical-align:top}
+th{background:#0b3b3b;color:white;font-weight:600}th:first-child{border-radius:6px 0 0 0}th:last-child{border-radius:0 6px 0 0}
+td{border-bottom:1px solid #d4e4e0}td:first-child{font-weight:600;color:#0b4943;width:23%}tr:nth-child(even) td{background:#f1f7f4}
+#s18 td:first-child,#s19 td:first-child,#s20 td:first-child{width:57%}
+#s18 td,#s19 td,#s20 td{font-variant-numeric:tabular-nums}
+blockquote{margin:1.15em 0 .6em;background:#fff5d9;border-left:4px solid #e3ab3b;padding:.75em 1.05em;font-size:.95em}blockquote p{margin:0}
+.flow{display:grid;gap:.75em;background:#e5f3ef;padding:1em;border-radius:10px;margin:1.1em 0;font-size:.88em}
+.lane{position:relative;display:grid;grid-template-columns:16% repeat(3,1fr);gap:.55em}
+.lane>*{display:flex;align-items:center;justify-content:center;text-align:center;background:#fff;border-radius:.32em;font-weight:600;padding:.54em .4em;line-height:1.25}
+.lane>b{background:#084442;color:#a1efd2;font-size:.84em;letter-spacing:.07em}
+.lane:not(:last-child):after{position:absolute;content:'';width:0;height:0;top:calc(100% + .16em);left:calc(8% - .38em);border-top:.45em solid #08725e;border-left:.38em solid transparent;border-right:.38em solid transparent}
+.lane:last-child>b{background:#ffda85;color:#183837}
+.cover{background:#062e30;color:white;overflow:hidden}
+.brand{font-size:1.4em;font-weight:650;justify-content:start;letter-spacing:-.035em}.brand span{display:inline-block;background:#a1efd2;width:1.46em;height:.96em;border-radius:3px;position:relative}
+.brand span:before{content:'';position:absolute;top:-.17em;left:0;width:.72em;height:.25em;background:#a1efd2;border-radius:3px 3px 0 0}
+.brand span:after{content:'';position:absolute;top:.29em;left:.17em;width:1.1em;height:.09em;background:#062e30}
+.cover .kicker{margin-top:5.4em;color:#a1efd2}.cover h1{font-size:4.6em;margin:.34em 0 .45em;line-height:1.02}
+.cover p{font-size:1.23em;max-width:33em;color:#c1ddd7}.cover svg{width:100%;display:block;margin:2.6em 0 1.7em}.cover footer,.cover a{color:#b2efd8;border-color:#40716b}
+.cover h1 em{color:#ffdc8b;font-weight:400}.cover .date{margin-left:auto;font-size:.54em;letter-spacing:.05em;font-weight:500;color:#b9dad4}
+.tocnav{display:grid;grid-template-columns:1fr 1fr;gap:0 2.1em;margin:1.7em 0}
+.tocnav a{display:flex;gap:.75em;align-items:center;min-height:3.65em;border-bottom:1px solid #c7dbd5;color:#123a38;text-decoration:none;font-size:.97em;font-weight:550;line-height:1.2;padding:.44em 0}
+.tocnav a:hover{color:#00705f;background:#edf8f5}.tocnav span{font-size:.88em;color:#00705a;font-weight:700;font-variant-numeric:tabular-nums}
+.group{background:#dff3ec;padding:.7em .8em;margin-top:1em;letter-spacing:.07em}
+@media screen and (max-width:710px){
+html{font-size:15.5px}main{padding:0}.sheet{border-radius:0;padding:28px 5%;margin:0 0 12px}.cover h1{font-size:clamp(2.15em,10vw,4.2em)}
+.cover .kicker{margin-top:4em}.cover p{font-size:1.04em}.brand{font-size:1.15em}.cover .date{font-size:.56em;max-width:105px;text-align:right}
+.tocnav{grid-template-columns:1fr}h2{font-size:2em}.flow{padding:.7em}.lane{grid-template-columns:1fr}.lane:not(:last-child):after{left:49%}
+header,footer{font-size:.67em;letter-spacing:.06em}header a{white-space:nowrap}
+table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}tr{margin:.85em 0;border:1px solid #bcd3cc;border-radius:6px;overflow:hidden}
+td{border:0;text-align:left!important;width:100%!important}td:first-child{background:#0b3b3b!important;color:white}
+td:not(:first-child):before{display:block;content:attr(data-label);font-size:.85em;font-weight:700;color:#07634f;margin-bottom:.12em}
+}
+@media print{
+html{background:white}main{max-width:none;padding:0}
+.sheet{height:297mm;width:210mm;padding:13mm 15mm 14mm;margin:0;border-radius:0;box-shadow:none;font-size:var(--size,15px)}
+footer{position:absolute;bottom:12mm;left:15mm;right:15mm;margin:0}
+.cover{font-size:16px}.cover .kicker{margin-top:6.5em}.cover svg{margin-top:3.3em}
+.tocnav{gap:0 1.7em}
+}
+
+.figure svg{width:100%;display:block} .figure{margin-bottom:1em} @media screen and (max-width:710px){.figure{overflow:auto}.figure svg{min-width:830px}}
+@media print{.tocnav a{min-height:2.96em;padding:.33em 0}.tocnav{margin:1em 0}.group{margin-top:.7em}}
+#cover{--size:16px}#pillars{--size:14.8px}#contents{--size:15px}#s01{--size:15.1px}#s02{--size:15.3px}#s03{--size:15.3px}#s04{--size:15.7px}#s05{--size:16.3px}#s06{--size:16px}#s07{--size:14.3px}#s08{--size:15.3px}#s09{--size:15.6px}#s10{--size:14.3px}#s11{--size:15.7px}#s12{--size:14.9px}#s13{--size:15px}#s14{--size:16.3px}#s15{--size:15.5px}#s16{--size:15.8px}#s17{--size:16.3px}#s18{--size:16px}#s19{--size:16.3px}#s20{--size:16.1px}#s21{--size:16.2px}#s22{--size:16.3px}#s23{--size:16.3px}#s24{--size:16.3px}#s25{--size:16.1px}#s26{--size:16.3px}#s27{--size:16.1px}#s28{--size:16.3px}#s29{--size:16.3px}#s30{--size:16.3px}#s31{--size:16.3px}#s32{--size:16.3px}#s33{--size:14px}</style></head><body><main><section id="cover" class="sheet cover"><div class="brand"><span></span>ContentDesk <div class="date">REVIEW EDITION &nbsp; / &nbsp; 1.0</div></div>
+<div class="kicker">Proposed design &nbsp; · &nbsp; 13 December 2026</div>
+<h1>Enterprise product<br><em>architecture</em></h1>
+<p>Give people the business answer, the exact evidence and a reliable way to take their records with them. Preserve that chain as the estate grows to billions of documents.</p>
+<svg viewBox="0 0 690 343" role="img" aria-label="Four business outcomes, enabled through ContentDesk by four technology pillars.">
+<defs><pattern id="points" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#255354"/></pattern></defs>
+<rect width="690" height="343" rx="15" fill="url(#points)"/>
+<g transform="translate(6 0)"><path d="M81 82V265" stroke="#89d5c1" stroke-width="1.5"/><rect y="20" width="162" height="68" rx="9" fill="#103f41" stroke="#427170"/><text x="81" y="60" text-anchor="middle" font-size="19" fill="white">Portability</text><rect y="255" width="162" height="68" rx="9" fill="#a1efd2"/><text x="81" y="295" text-anchor="middle" font-size="17" font-weight="600" fill="#082f32">Native ETL</text></g><g transform="translate(178 0)"><path d="M81 82V265" stroke="#89d5c1" stroke-width="1.5"/><rect y="20" width="162" height="68" rx="9" fill="#103f41" stroke="#427170"/><text x="81" y="60" text-anchor="middle" font-size="19" fill="white">Accuracy</text><rect y="255" width="162" height="68" rx="9" fill="#a1efd2"/><text x="81" y="295" text-anchor="middle" font-size="17" font-weight="600" fill="#082f32">OCR, ICR &amp; AI</text></g><g transform="translate(350 0)"><path d="M81 82V265" stroke="#89d5c1" stroke-width="1.5"/><rect y="20" width="162" height="68" rx="9" fill="#103f41" stroke="#427170"/><text x="81" y="60" text-anchor="middle" font-size="19" fill="white">Decisions</text><rect y="255" width="162" height="68" rx="9" fill="#a1efd2"/><text x="81" y="295" text-anchor="middle" font-size="17" font-weight="600" fill="#082f32">UI, API &amp; MCP</text></g><g transform="translate(522 0)"><path d="M81 82V265" stroke="#89d5c1" stroke-width="1.5"/><rect y="20" width="162" height="68" rx="9" fill="#103f41" stroke="#427170"/><text x="81" y="60" text-anchor="middle" font-size="19" fill="white">Continuity</text><rect y="255" width="162" height="68" rx="9" fill="#a1efd2"/><text x="81" y="295" text-anchor="middle" font-size="17" font-weight="600" fill="#082f32">Content engine</text></g>
+<rect x="6" y="124" width="678" height="94" rx="10" fill="#ffdb88"/><text x="345" y="184" text-anchor="middle" font-size="38" font-weight="600" fill="#082f32">ContentDesk</text></svg>
+<footer><a href="#pillars">Explore the pillars ↓</a><a href="#contents">Contents ↓</a></footer></section><section class="sheet" id="pillars"><div class="content"><header><span>ContentDesk &nbsp; / &nbsp; Product model</span><a href="#contents">Contents ↓</a></header><h2>Business and technology pillars</h2><div class="figure"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 876" role="img" aria-labelledby="pillartitle pillardesc">
+<title id="pillartitle">ContentDesk connects four business pillars to four technology pillars</title>
+<desc id="pillardesc">From left to right, native integration enables freedom to move content, document intelligence delivers reliable information, workflow services enable faster verifiable decisions and the content engine provides continuity at scale. All four work through ContentDesk.</desc>
+<rect width="1440" height="876" fill="#f4f8f6" rx="22"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#082f32">
+<g font-size="21" letter-spacing="3.5" font-weight="700"><text x="32" y="48">BUSINESS PILLARS</text><text x="32" y="839">TECHNOLOGY PILLARS</text></g>
+<g fill="#45655f" font-size="20" text-anchor="end"><text x="1408" y="48">What the enterprise needs</text><text x="1408" y="839">What the product provides</text></g>
+<g transform="translate(32,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B01</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Freedom to</text><text x="20" y="132">move content</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Change systems without</text><text x="21" y="209">losing record history.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T01</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Native data</text><text x="20" y="132">integration</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Built-in ETL, mappings,</text><text x="21" y="209">reconciliation and export.</text></g></g></g><g transform="translate(380,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B02</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Reliable business</text><text x="20" y="132">information</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Turn print and handwriting</text><text x="21" y="209">into facts people can check.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T02</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Document</text><text x="20" y="132">intelligence</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Native OCR, ICR and</text><text x="21" y="209">open-source AI models.</text></g></g></g><g transform="translate(728,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B03</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Faster, verifiable</text><text x="20" y="132">decisions</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Ask in plain language and</text><text x="21" y="209">check the original in context.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T03</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Evidence and</text><text x="20" y="132">workflow services</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Natural-language UI, API,</text><text x="21" y="209">MCP and review history.</text></g></g></g><g transform="translate(1076,0)">
+<path d="M166 325V562" stroke="#11826d" stroke-width="4"/>
+<path d="M151 347L166 329L181 347 M151 531L166 513L181 531" fill="none" stroke="#11826d" stroke-width="4"/>
+<g transform="translate(0,77)">
+<rect width="332" height="242" rx="14" fill="#fff" stroke="#cadbd6" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#ffdb88"/>
+<text x="53" y="42" text-anchor="middle" fill="#083c35" font-size="19" font-weight="700">B04</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Continuity</text><text x="20" y="132">at scale</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Keep every permitted version</text><text x="21" y="209">available as volumes grow.</text></g></g><g transform="translate(0,560)">
+<rect width="332" height="242" rx="14" fill="#d9f1e8" stroke="#b3ddcd" stroke-width="2"/>
+<rect x="21" y="18" rx="8" width="64" height="35" fill="#0d6659"/>
+<text x="53" y="42" text-anchor="middle" fill="white" font-size="19" font-weight="700">T04</text>
+<g font-size="31" font-weight="650"><text x="20" y="96">Scalable</text><text x="20" y="132">content engine</text></g>
+<g font-size="21" fill="#294f4a"><text x="21" y="181">Versioned storage, verified</text><text x="21" y="209">reads, holds and recovery.</text></g></g></g>
+<rect x="32" y="374" width="1376" height="129" rx="17" fill="#082f32"/>
+<g text-anchor="middle"><text x="720" y="435" fill="#fff" font-size="54" font-weight="650" letter-spacing="-1.6">ContentDesk</text><text x="720" y="476" font-size="24" fill="#a1efd2">One record, one access policy and a direct link from each answer to the evidence</text></g>
+</g></svg>
+</div><p><strong>ContentDesk connects the four pillars.</strong> It gives people a consistent way to move a record, understand it, verify a decision and recover the original. Each column shows the primary technology behind one business outcome. The content engine underpins every column.</p>
+<table>
+<thead>
+<tr>
+<th>Business pillar</th>
+<th>Enabling technology</th>
+<th>How the enterprise measures value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Business pillar">B01 · Freedom to move content</td>
+<td data-label="Enabling technology">T01 · Native data integration</td>
+<td data-label="How the enterprise measures value">Percentage of versions, permissions and references reconciled after transfer. Time operations are interrupted during cutover.</td>
+</tr>
+<tr>
+<td data-label="Business pillar">B02 · Reliable business information</td>
+<td data-label="Enabling technology">T02 · Document intelligence</td>
+<td data-label="How the enterprise measures value">Percentage of complete fields correct on first review, including units, dates and conditions. Time spent correcting exceptions.</td>
+</tr>
+<tr>
+<td data-label="Business pillar">B03 · Faster, verifiable decisions</td>
+<td data-label="Enabling technology">T03 · Evidence and workflow services</td>
+<td data-label="How the enterprise measures value">Median time to a verified decision, wrong approvals and proportion of published answers with a working source link.</td>
+</tr>
+<tr>
+<td data-label="Business pillar">B04 · Continuity at scale</td>
+<td data-label="Enabling technology">T04 · Scalable content engine</td>
+<td data-label="How the enterprise measures value">Verified retrieval, report load rate, first-page latency, recovery time and any lost acknowledged revisions.</td>
+</tr>
+</tbody></table>
+<p><strong>One renewal, four outcomes</strong> · Move the signed agreement with its version history. Read the printed terms and flag uncertain handwriting. Check the clause before updating the renewal form. Reopen the same evidence years later, even if the storage location has changed.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 02 / 36</span></footer></section><section class="sheet" id="contents"><div class="content"><header><span>ContentDesk &nbsp; / &nbsp; Reader’s guide</span><a href="#pillars">Pillars ↑</a></header><h2>Inside the architecture</h2><p>Follow one agreement from intake to a verified business decision. Review the learning controls and the separate FileNet and CMOD comparisons in sections 28–32.</p>
+<div class="tocnav"><div><div class="group">01–08 &nbsp; Foundation and custody</div><a href="#s01"><span>01</span>The architecture decision</a><a href="#s02"><span>02</span>How the pieces fit</a><a href="#s03"><span>03</span>AWS deployment boundaries</a><a href="#s04"><span>04</span>Identity, custody and business time</a><a href="#s05"><span>05</span>Partitioning the content engine</a><a href="#s06"><span>06</span>Commit a managed revision</a><a href="#s07"><span>07</span>Retrieve exactly what was cited</a><a href="#s08"><span>08</span>Route, split and move cells</a><div class="group">09–17 &nbsp; Workflow and controls</div><a href="#s09"><span>09</span>Native ETL and repository coexistence</a><a href="#s10"><span>10</span>Reconciliation, cutover and exit</a><a href="#s11"><span>11</span>Native recognition and human correction</a><a href="#s12"><span>12</span>Business search and evidence anchors</a><a href="#s13"><span>13</span>Native interaction and review</a><a href="#s14"><span>14</span>Shared API and MCP contracts</a><a href="#s15"><span>15</span>Enterprise control of model use</a><a href="#s16"><span>16</span>Security, records and audit</a><a href="#s17"><span>17</span>Reliable background processing</a></div>
+<div><div class="group">18–23 &nbsp; Scale and reliability</div><a href="#s18"><span>18</span>Capacity at seven and ten billion</a><a href="#s19"><span>19</span>Peak traffic and migration sizing</a><a href="#s20"><span>20</span>Token limits and operating cost</a><a href="#s21"><span>21</span>Recovery and continuity</a><a href="#s22"><span>22</span>Service objectives and operations</a><a href="#s23"><span>23</span>Proving the design</a><div class="group">24–27 &nbsp; AI learning roadmap</div><a href="#s24"><span>24</span>Built-in open-source AI</a><a href="#s25"><span>25</span>Continuous training inside the enterprise</a><a href="#s26"><span>26</span>Learning permissions and data lineage</a><a href="#s27"><span>27</span>Learning roadmap and release gates</a><div class="group">28–33 &nbsp; Engine targets and decisions</div><a href="#s28"><span>28</span>Two workloads, one content engine</a><a href="#s29"><span>29</span>FileNet content services baseline</a><a href="#s30"><span>30</span>CMOD report archive baseline</a><a href="#s31"><span>31</span>Statement storage and retrieval</a><a href="#s32"><span>32</span>What surpassing both requires</a><a href="#s33"><span>33</span>Decisions before implementation</a></div></div>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 03 / 36</span></footer></section><section class="sheet" id="s01"><div class="content"><header><span><b>01</b>Product and platform</span><a href="#contents">Contents ↑</a></header><h2>The architecture decision</h2><p><strong>Make exact retrieval independent of AI, search and migration.</strong> Every business fact must lead back to the authorised original version. Organise storage and processing into regional cells that can be added, tested and recovered independently.</p>
+<h3>What the customer experiences</h3>
+<p>A procurement officer asks “How much notice do we need?” in renewal AGR-204. The proposed answer is <strong>at least 60 calendar days before renewal, in writing</strong>. One action opens version 3, page 4, clause 7.2 with the surrounding terms visible. A reviewer checks a handwritten annotation before publishing the value and its evidence link to the renewal system.</p>
+<table>
+<thead>
+<tr>
+<th>Technology pillar</th>
+<th>What ContentDesk supplies</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Technology pillar">T01 · Native data integration</td>
+<td data-label="What ContentDesk supplies">Built-in extract, transform and load (ETL) handles connectors, mappings, replay, reconciliation and portable export.</td>
+</tr>
+<tr>
+<td data-label="Technology pillar">T02 · Document intelligence</td>
+<td data-label="What ContentDesk supplies">Optical character recognition (OCR) reads print. Intelligent character recognition (ICR) reads handwriting. Both feed a native review queue. Recognition creates anchored derivatives while originals remain unchanged.</td>
+</tr>
+<tr>
+<td data-label="Technology pillar">T03 · Evidence and workflow services</td>
+<td data-label="What ContentDesk supplies">The UI, enterprise API and Model Context Protocol (MCP) tools share permissions, typed facts, review state and evidence resolution.</td>
+</tr>
+<tr>
+<td data-label="Technology pillar">T04 · Scalable content engine</td>
+<td data-label="What ContentDesk supplies">The engine owns the authoritative revision, exact byte locator, integrity proof, lifecycle state and custody history for managed records.</td>
+</tr>
+</tbody></table>
+<p><strong>Built-in open-source AI</strong> · Start with source-grounded answers. The future learning programme in sections 24–27 uses approved unstructured content and corrections to improve the model within each enterprise.</p>
+<h3>Scope of this proposal</h3>
+<p>The current banking prototype has a local Node service, SQLite or private AWS storage, synthetic customers, versioning and verified downloads. Its fixed grants, buffered uploads and whole-customer reads are prototype constraints. Previous smoke tests only cover a small synthetic dataset.</p>
+<p>The target is an enterprise product operated in an approved AWS environment, initially modelled on Sydney. This document makes design recommendations. It does not change the running system, authorise deployment or claim production readiness.</p>
+<blockquote>
+<p><strong>Decision requested</strong> · Approve the architecture for review against real inventory, access rules and recovery needs. Prove the engine first. Require separate proof of superiority over IBM FileNet Content Engine and IBM Content Manager OnDemand (CMOD) under the gates in sections 28–32.</p>
+</blockquote>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 04 / 36</span></footer></section>
+<section class="sheet" id="s02"><div class="content"><header><span><b>02</b>Product and platform</span><a href="#contents">Contents ↑</a></header><h2>How the pieces fit</h2><p>The product has a management plane for configuration and a regional data plane for customer work. A <strong>cell</strong> is a repeatable deployment unit with its own authoritative catalogue, object namespace, admission limits and recovery boundary.</p>
+<div class="flow"><div class="lane"><b>ENTRY</b><span>Native UI</span><span>Enterprise API</span><span>Approved MCP client</span></div><div class="lane"><b>ACCESS</b><span>Session or service identity</span><span>Purpose</span><span>Regional router</span></div><div class="lane"><b>PRODUCT</b><span>Business context</span><span>Evidence and review</span><span>Transfer jobs</span></div><div class="lane"><b>ENGINE</b><span>Revision catalogue</span><span>Original bytes</span><span>Custody and holds</span></div><div class="lane"><b>DERIVED</b><span>Native OCR and ICR</span><span>Search</span><span>Optional model execution</span></div></div>
+
+<h3>Boundaries and ownership</h3>
+<table>
+<thead>
+<tr>
+<th>Boundary</th>
+<th>Responsibility</th>
+<th>Contents that stay out</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Boundary">Management plane</td>
+<td data-label="Responsibility">Tenant placement, allowed regions, signed configuration, model and connector releases, aggregate capacity</td>
+<td data-label="Contents that stay out">Documents, user questions, customer names, embeddings and raw grants</td>
+</tr>
+<tr>
+<td data-label="Boundary">Regional access layer</td>
+<td data-label="Responsibility">Authenticate, bind tenant and business purpose, locate the cell and enforce limits</td>
+<td data-label="Contents that stay out">Direct client selection of physical stores or execution roles</td>
+</tr>
+<tr>
+<td data-label="Boundary">Cell</td>
+<td data-label="Responsibility">Commit versions, enforce grants and holds, serve exact reads, retain audit evidence and run local workers</td>
+<td data-label="Contents that stay out">Other cells’ credentials and unrestricted cross-region replication</td>
+</tr>
+<tr>
+<td data-label="Boundary">Enterprise systems</td>
+<td data-label="Responsibility">Supply identity, business relationships, repository authority and approval decisions</td>
+<td data-label="Contents that stay out">Direct modification of engine tables or object pointers</td>
+</tr>
+</tbody></table>
+<p><strong>Read the diagram as dependencies.</strong> The access layer sends a command to the owning cell. A successful commit emits work for derivatives. An exact read bypasses that work. Native ETL moves bytes through the same controlled intake and release paths as ordinary users.</p>
+<p><strong>Isolation during disruption.</strong> Each cell caches signed routing and product configuration for a bounded period. Existing work can continue while ownership and authorisation remain provable. A stale route cannot authorise a write. If current grants cannot be checked, access stops.</p>
+<p>AWS describes the failure-isolation rationale in its <a href="https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_fault_isolation_use_bulkhead.html">cell-based architecture guidance</a>.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 05 / 36</span></footer></section>
+<section class="sheet" id="s03"><div class="content"><header><span><b>03</b>Product and platform</span><a href="#contents">Contents ↑</a></header><h2>AWS deployment boundaries</h2><p>Use AWS as the infrastructure base. Ship ingestion, recognition, evidence review and model governance as ContentDesk capabilities under one release, administration experience and support contract. Internal workers can scale separately without requiring customers to install separate products.</p>
+<table>
+<thead>
+<tr>
+<th>Responsibility</th>
+<th>Proposed AWS placement</th>
+<th>Constraint</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Responsibility">Enterprise entry</td>
+<td data-label="Proposed AWS placement">Enterprise identity federation, regional load balancer, private connectivity where required, request filtering</td>
+<td data-label="Constraint">Authenticate each channel. Keep bulk bytes off the ordinary JSON request path.</td>
+</tr>
+<tr>
+<td data-label="Responsibility">Request handling</td>
+<td data-label="Proposed AWS placement">Stateless ContentDesk services on Amazon ECS across availability zones</td>
+<td data-label="Constraint">Separate pools for interactive requests, verified downloads and background work.</td>
+</tr>
+<tr>
+<td data-label="Responsibility">Original content</td>
+<td data-label="Proposed AWS placement">Private versioned S3 buckets for staging and managed content, KMS encryption, selected Object Lock policies</td>
+<td data-label="Constraint">Pin exact versions. Isolate staging, originals, derived content, transfer packages and audit records.</td>
+</tr>
+<tr>
+<td data-label="Responsibility">Authoritative state</td>
+<td data-label="Proposed AWS placement">Regional DynamoDB tables per cell, transactional updates and consistent base-table reads</td>
+<td data-label="Constraint">One writer location per partition. No cross-region atomic commit assumption.</td>
+</tr>
+<tr>
+<td data-label="Responsibility">Transfer and recognition</td>
+<td data-label="Proposed AWS placement">ContentDesk workers on ECS, EC2 capacity for specialised CPU or GPU workloads, SQS work queues</td>
+<td data-label="Constraint">ContentDesk supplies the ETL, OCR and ICR software. No external recognition service is required.</td>
+</tr>
+<tr>
+<td data-label="Responsibility">Discovery and AI</td>
+<td data-label="Proposed AWS placement">Regional OpenSearch projections, optional vector indexes, built-in open-source model runtime or governed endpoint</td>
+<td data-label="Constraint">No obligation to index or embed the entire estate. Disable optional inference independently.</td>
+</tr>
+<tr>
+<td data-label="Responsibility">Operations</td>
+<td data-label="Proposed AWS placement">CloudWatch metrics and traces, CloudTrail infrastructure activity, protected application audit archive</td>
+<td data-label="Constraint">Separate operations access from records access. Scrub payloads at collection.</td>
+</tr>
+</tbody></table>
+<h3>Deployment choices</h3>
+<p>Prefer dedicated accounts and keys for high-isolation tenants. Permit shared cells for compatible tenants only after isolation and noisy-neighbour tests. Separate development, qualification and production environments. Read access, operational support, key administration and deployment each use distinct identities.</p>
+<p>The starting design uses one regional home for each collection. Another region becomes a recovery destination only if the enterprise permits its data, keys, metadata and derived information there.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 06 / 36</span></footer></section>
+<section class="sheet" id="s04"><div class="content"><header><span><b>04</b>Content engine</span><a href="#contents">Contents ↑</a></header><h2>Identity, custody and business time</h2><p>A <strong>document</strong> is a logical record. A <strong>revision</strong> names fixed bytes. A <strong>rendition</strong> is a derived view. An <strong>evidence reference</strong> identifies a location within a revision. A <strong>fact</strong> records an interpretation that can be reviewed or superseded.</p>
+<div class="flow"><div class="lane"><b>BUSINESS</b><span>Agreement AGR-204</span><span>Renewal case</span><span>Applicable date</span></div><div class="lane"><b>RECORD</b><span>Document D81</span><span>Revision V3</span><span>Digest and custody</span></div><div class="lane"><b>EVIDENCE</b><span>EV-204-3-72</span><span>Page 4, clause 7.2</span><span>Highlight coordinates</span></div><div class="lane"><b>DECISION</b><span>60 calendar days</span><span>Written notice</span><span>Reviewer decision</span></div></div>
+
+<table>
+<thead>
+<tr>
+<th>Entity</th>
+<th>Durable identity and important fields</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Entity">Source link</td>
+<td data-label="Durable identity and important fields">Tenant, repository instance, native object store, version series and immutable source version. Keep original path and source timestamps as provenance.</td>
+</tr>
+<tr>
+<td data-label="Entity">Document head</td>
+<td data-label="Durable identity and important fields">Opaque document ID, owning partition, current revision ID, monotonic sequence, access policy version and lifecycle state.</td>
+</tr>
+<tr>
+<td data-label="Entity">Revision</td>
+<td data-label="Durable identity and important fields">Revision ID, parent, SHA-256, byte length, media type, creation and effective dates, immutable blob ID or federated locator.</td>
+</tr>
+<tr>
+<td data-label="Entity">Blob placement</td>
+<td data-label="Durable identity and important fields">Append-only history of verified locations containing bucket, opaque key and exact storage version. Resolve through a controlled active placement pointer.</td>
+</tr>
+<tr>
+<td data-label="Entity">Evidence</td>
+<td data-label="Durable identity and important fields">Evidence ID, revision, rendition and digest, locator type, position, context fingerprint and source integrity status.</td>
+</tr>
+<tr>
+<td data-label="Entity">Fact and review</td>
+<td data-label="Durable identity and important fields">Field, value, unit, qualification, evidence IDs, extraction method, reviewer, decision, time and superseded fact ID.</td>
+</tr>
+</tbody></table>
+<h3>As-of questions</h3>
+<p>Store <strong>effective time</strong> separately from <strong>recorded time</strong>. A March amendment registered in April can change the answer to “what applied in March?” without changing “what did the officer know in March?” Preserve both histories. Overlapping terms or missing dates trigger review.</p>
+<p>An immutable revision can have new access decisions and storage placements. A move may change where bytes are read. It must never change the cited revision, its hash or the meaning of a past decision.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 07 / 36</span></footer></section>
+<section class="sheet" id="s05"><div class="content"><header><span><b>05</b>Content engine</span><a href="#contents">Contents ↑</a></header><h2>Partitioning the content engine</h2><p>Route one document to one writer. Use a large, fixed set of virtual partitions per tenant and residency zone. Map these to cells through a versioned directory. Moving a partition changes its owner while keeping document and evidence IDs stable.</p>
+<h3>Access paths</h3>
+<table>
+<thead>
+<tr>
+<th>Request</th>
+<th>Proposed key or index</th>
+<th>Consistency</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Request">Open a document</td>
+<td data-label="Proposed key or index">Tenant, home partition and document ID → head</td>
+<td data-label="Consistency">Strong read for the head and authority checks</td>
+</tr>
+<tr>
+<td data-label="Request">Read a revision</td>
+<td data-label="Proposed key or index">Same document partition key and sort key containing the exact revision ID</td>
+<td data-label="Consistency">Direct base-table lookup. No scan and no “latest” substitution.</td>
+</tr>
+<tr>
+<td data-label="Request">Browse history</td>
+<td data-label="Proposed key or index">Sequence-to-revision entries split into bounded time or sequence ranges</td>
+<td data-label="Consistency">Reverse-page with stable cursor and a captured upper sequence</td>
+</tr>
+<tr>
+<td data-label="Request">List a case or contract</td>
+<td data-label="Proposed key or index">Tenant, business ID, time bucket, deterministic stripe → sorted document links</td>
+<td data-label="Consistency">Projection with freshness watermark. Recheck candidates.</td>
+</tr>
+<tr>
+<td data-label="Request">Resolve an evidence ID</td>
+<td data-label="Proposed key or index">Opaque ID carrying a stable routing hint → revision, locator and review trail</td>
+<td data-label="Consistency">Authoritative lookup and current access check</td>
+</tr>
+<tr>
+<td data-label="Request">Resume a source import</td>
+<td data-label="Proposed key or index">Hash of source namespace, native document and native version → receipt</td>
+<td data-label="Consistency">Conditional reservation and replay-safe mapping</td>
+</tr>
+</tbody></table>
+<h3>Control hot keys</h3>
+<p>Never place an entire bank, month or large customer under one writable key. Split exceptional business lists across stripes and merge bounded pages. Split history for extremely active records, but serialise changes to a single head. Queue or reject competing writes to that head before consuming the rest of the cell.</p>
+<p>Signed cursors bind tenant, filter, order, watermark and expiry. Reauthorise every page. Index pages return identifiers and minimal labels before hydration. Exact reads must not depend on list freshness.</p>
+<p>See <a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-partition-key-sharding.html">DynamoDB write sharding</a> and <a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.ReadConsistency.html">read consistency</a>. Strong reads use base records. A global secondary index cannot supply that guarantee.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 08 / 36</span></footer></section>
+<section class="sheet" id="s06"><div class="content"><header><span><b>06</b>Content engine</span><a href="#contents">Contents ↑</a></header><h2>Commit a managed revision</h2><p>A file reaches the business workflow only after its exact bytes, policy and catalogue entry agree. This is the common write path for browser uploads, API submissions and native ETL.</p>
+<div class="flow"><div class="lane"><b>INTAKE</b><span>Reserve request</span><span>Stage parts</span><span>Quarantine</span></div><div class="lane"><b>PROVE</b><span>Scan content</span><span>Hash original</span><span>Confirm final placement</span></div><div class="lane"><b>COMMIT</b><span>Check owner and head</span><span>Write revision</span><span>Record receipt</span></div><div class="lane"><b>PUBLISH</b><span>Return revision ID</span><span>Dispatch events</span><span>Build derivatives</span></div></div>
+
+<ol>
+<li><strong>Reserve.</strong> Authorise the actor and purpose. Bind the idempotency key to tenant, operation, target document, expected head and payload identity. Issue a short-lived upload session limited to its staging key and size.</li>
+<li><strong>Receive.</strong> Upload directly into private quarantine. Track parts and resumable state. Isolate malware scanning and format inspection. Reject or quarantine damaged, prohibited or uninspectable content according to policy.</li>
+<li><strong>Verify.</strong> Compute an independent full-byte SHA-256 and size. Promote to a distinct, non-overwriting object key. Verify the final pinned version against those bytes and confirm required retention protection before acknowledgement.</li>
+<li><strong>Commit.</strong> In one bounded regional transaction, condition on active ownership epoch, current policy and expected head. Insert the immutable revision, advance the head and record the receipt, custody event and pending work. Return success only after this transaction commits.</li>
+<li><strong>Recover.</strong> A lost response is resolved by receipt lookup. Reuse with changed input conflicts. A losing writer receives a conflict and must reload. A verified object without a committed pointer remains inaccessible pending reconciliation.</li>
+</ol>
+<blockquote>
+<p><strong>Integrity detail</strong> · Multipart checksums can represent a composition of part hashes. Store a separately computed whole-file digest. Never substitute an ETag or an unverified client assertion. See <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/checking-object-integrity-upload.html">S3 upload checksum semantics</a>.</p>
+</blockquote>
+<p>S3 and the catalogue do not share a transaction. Keep an intake ledger, reconcile open sessions and unreferenced versions, and require proof of no committed reference or preservation obligation before cleanup.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 09 / 36</span></footer></section>
+<section class="sheet" id="s07"><div class="content"><header><span><b>07</b>Content engine</span><a href="#contents">Contents ↑</a></header><h2>Retrieve exactly what was cited</h2><p>A direct read needs the current identity, routing decision, authoritative revision, key access and source bytes. It must remain available during a model outage or search rebuild whenever these dependencies are healthy.</p>
+<div class="flow"><div class="lane"><b>REQUEST</b><span>User or workflow</span><span>Document and revision</span><span>Purpose</span></div><div class="lane"><b>RESOLVE</b><span>Live grant</span><span>Revision manifest</span><span>Exact placement</span></div><div class="lane"><b>VERIFY</b><span>Private fetch</span><span>Full SHA-256</span><span>Compare length and digest</span></div><div class="lane"><b>RELEASE</b><span>Recheck access</span><span>Record decision</span><span>Deliver or refuse</span></div></div>
+
+<h3>Release protocol</h3>
+<ul>
+<li>Resolve “current” once to an immutable revision. Historical references always specify that revision explicitly. Bind preview and download requests to the same identity.</li>
+<li>Fetch the exact storage version into encrypted staging inside the approved boundary. Verify every byte before releasing a download. For large files, stream into bounded encrypted scratch storage and return a pending receipt while verification completes.</li>
+<li>Recheck access just before release, record a durable audit decision and serve the verified copy through an authorised delivery service. Check long transfers at segment boundaries. Discard temporary copies on expiry. Do not issue a raw object link that bypasses verification.</li>
+<li>Verify a derived preview against its own manifest and the source revision. If the original is unavailable, distinguish a permitted historical rendition from a currently verified original.</li>
+</ul>
+<h3>Hard cases</h3>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>Behaviour</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Condition">Missing version, wrong digest or failed decryption</td>
+<td data-label="Behaviour">Withhold bytes, alert the cell owner and attempt recovery from a verified copy. Never return a nearby revision.</td>
+</tr>
+<tr>
+<td data-label="Condition">Archived original</td>
+<td data-label="Behaviour">Return a restore job and expected service class. Reauthorise and verify after restoration.</td>
+</tr>
+<tr>
+<td data-label="Condition">Source held elsewhere</td>
+<td data-label="Behaviour">Check the external grant and pin the source version. If its identity cannot be confirmed, mark the evidence unresolved.</td>
+</tr>
+<tr>
+<td data-label="Condition">Revocation after delivery</td>
+<td data-label="Behaviour">Stop future reads and invalidate controlled caches. Previously downloaded copies cannot be recalled by the platform.</td>
+</tr>
+</tbody></table>
+<p><strong>Performance consequence.</strong> Measure time to verified first byte by file-size class. The verification cost for a multi-gigabyte file cannot be represented by the latency of a metadata lookup.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 10 / 36</span></footer></section>
+<section class="sheet" id="s08"><div class="content"><header><span><b>08</b>Content engine</span><a href="#contents">Contents ↑</a></header><h2>Route, split and move cells</h2><p>A cell owns a measured share of the estate. Adding cells provides capacity only when requests can find the right owner without broadcasting to the fleet.</p>
+<h3>Placement and admission</h3>
+<p>Select the permitted region from enterprise policy. Resolve the tenant and stable partition from the authenticated business context or opaque document reference. A small directory returns the owner, assignment generation and service health. It contains no document text.</p>
+<p>The router uses a signed, cached map. The cell checks the owning generation during commit. A stale router must refresh on a mismatch. A unique source mapping or creation receipt fixes ownership before retries can allocate another document.</p>
+<table>
+<thead>
+<tr>
+<th>Growth signal</th>
+<th>Response before moving content</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Growth signal">Bytes or object count</td>
+<td data-label="Response before moving content">Forecast time to capacity, increase eligible storage or allocate new partitions elsewhere.</td>
+</tr>
+<tr>
+<td data-label="Growth signal">Queue age or write throttling</td>
+<td data-label="Response before moving content">Reduce bulk intake, redistribute hot business indexes and reserve throughput for live operations.</td>
+</tr>
+<tr>
+<td data-label="Growth signal">High read concentration</td>
+<td data-label="Response before moving content">Add authorised read capacity and encrypted, version-keyed caches. Prevent a hot document from starving other tenants.</td>
+</tr>
+<tr>
+<td data-label="Growth signal">Increasing recovery time</td>
+<td data-label="Response before moving content">Lower the maximum cell size. Recoverability is a capacity limit even when storage is cheap.</td>
+</tr>
+</tbody></table>
+<h3>Move one partition safely</h3>
+<ol>
+<li>Copy a snapshot into a non-serving destination and replay ordered changes while the old owner continues serving.</li>
+<li>Close the source write gate with a conditional epoch change. Drain accepted writes, record the final sequence and reconcile every revision, hold and grant.</li>
+<li>Advance the directory generation only after the destination proves readiness and the old writer is fenced. Activate exactly one writer. Retain the source as a restricted recovery copy.</li>
+<li>If the move fails before activation, resume the old owner under a fresh generation. After destination writes begin, reverse the replication and reconciliation sequence before returning ownership.</li>
+</ol>
+<blockquote>
+<p><strong>No split ownership</strong> · When the old writer cannot be fenced, pause writes for that partition. Reject stale routes to prevent two valid heads. A directory outage must not trigger a fleet-wide scan.</p>
+</blockquote>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 11 / 36</span></footer></section>
+<section class="sheet" id="s09"><div class="content"><header><span><b>09</b>Native ETL</span><a href="#contents">Contents ↑</a></header><h2>Native ETL and repository coexistence</h2><p>ETL is an administrator workflow inside ContentDesk. The product includes its own source adapters, mapping editor, scheduling, progress, retries and exception review. Separate worker pools isolate resource consumption. Customers need no separate integration runtime.</p>
+<h3>Three custody modes</h3>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Source of truth</th>
+<th>Guarantees and limits</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Mode">Connect in place</td>
+<td data-label="Source of truth">External system</td>
+<td data-label="Guarantees and limits">ContentDesk stores approved identifiers and projections. Reads depend on source availability, versioning and permissions.</td>
+</tr>
+<tr>
+<td data-label="Mode">Copy and compare</td>
+<td data-label="Source of truth">Source remains authoritative</td>
+<td data-label="Guarantees and limits">Destination is read-only for the cohort. Compare bytes, version order, access and retention before allowing cutover.</td>
+</tr>
+<tr>
+<td data-label="Mode">Manage in ContentDesk</td>
+<td data-label="Source of truth">Content engine after approved handover</td>
+<td data-label="Guarantees and limits">The engine owns writes, revision identity, availability and lifecycle evidence. Source retirement is a separate decision.</td>
+</tr>
+</tbody></table>
+<h3>Transfer job</h3>
+<ol>
+<li><strong>Discover.</strong> Inventory by source instance and class. Capture byte distributions, object counts, deleted records, folders, dependencies, access inheritance, holds and available change feeds. Identify missing capabilities before moving data.</li>
+<li><strong>Plan.</strong> Select a cohort and custody mode. Version the mapping of identifiers, dates, labels, business keys, principals and permissions. Preview a sample and estimate transfer time, storage and exceptions.</li>
+<li><strong>Extract.</strong> Capture a source watermark before the snapshot. Checkpoint by bounded partition and source version. Throttle workers to protect the source. If a reliable feed is absent, require a repeat comparison and controlled write freeze.</li>
+<li><strong>Transform.</strong> Convert metadata and relationships. Keep originals intact. Treat ambiguous identity mappings as exceptions. Never turn an unresolved deny into access.</li>
+<li><strong>Load.</strong> Reserve a source-version receipt, commit through the managed write path and record success only after durable acknowledgement. Resume from receipts without creating duplicate revisions.</li>
+</ol>
+<p>For legacy repository coexistence, retain the repository instance, object store, version series, individual version, original filing relationships and security mapping. A path alone cannot identify a version.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 12 / 36</span></footer></section>
+<section class="sheet" id="s10"><div class="content"><header><span><b>10</b>Native ETL</span><a href="#contents">Contents ↑</a></header><h2>Reconciliation, cutover and exit</h2><p>Moving a collection out must be as deliberate and repeatable as bringing it in. The administrator sees a comparison by cohort, with exceptions linked to individual source versions.</p>
+<div class="flow"><div class="lane"><b>PREPARE</b><span>Inventory</span><span>Snapshot</span><span>Capture changes</span></div><div class="lane"><b>COMPARE</b><span>Verify bytes</span><span>Test access</span><span>Resolve exceptions</span></div><div class="lane"><b>SWITCH</b><span>Fence writes</span><span>Drain changes</span><span>Change authority</span></div><div class="lane"><b>EXIT</b><span>Export manifest</span><span>Reopen evidence</span><span>Approve retirement</span></div></div>
+
+<h3>Reconciliation rules</h3>
+<p>Compare <strong>100% of the in-scope version manifest</strong> by identity, length, digest, parent and version order. Reconcile missing, duplicate and unexpected entries separately. Compute and compare effective grants, holds and retention mappings. Exercise allowed and denied personas independently. Sampling a user journey cannot replace manifest reconciliation.</p>
+<p>Where a source cannot produce a trustworthy digest, read and hash its pinned bytes. If it cannot supply a stable version, report the custody limitation and require a frozen snapshot before certifying equivalence. Block cutover for affected records until the gap is resolved.</p>
+<h3>Transfer package</h3>
+<table>
+<thead>
+<tr>
+<th>Package part</th>
+<th>Required contents</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Package part">Original files</td>
+<td data-label="Required contents">Byte-identical files per version, signatures and attachment relationships. Use portable paths backed by an explicit ID map.</td>
+</tr>
+<tr>
+<td data-label="Package part">Documented manifests</td>
+<td data-label="Required contents">Versioned JSON Lines schemas for revisions, ownership, source IDs, dates, relationships, identifiers, lengths and SHA-256 values.</td>
+</tr>
+<tr>
+<td data-label="Package part">Governance and evidence</td>
+<td data-label="Required contents">Principal mappings, effective controls, holds, verified facts, review history, evidence IDs, rendition fingerprints and anchors.</td>
+</tr>
+<tr>
+<td data-label="Package part">Verification</td>
+<td data-label="Required contents">Signed inventory, checkpoint, known exceptions and instructions for independent validation without a ContentDesk runtime.</td>
+</tr>
+</tbody></table>
+<p>At cutover, stop conflicting writes, drain deltas to the final watermark and switch one authority. Reopen historical evidence at the destination through a customer-owned resolver or exported link map. Publish no public redirects to protected content.</p>
+<p><strong>Rollback</strong> requires tracking every post-cutover mutation. Fence the new writer, replay changes back and reconcile before reversing the route. Keep both systems recoverable until the owner signs off. An export never implies deletion.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 13 / 36</span></footer></section>
+<section class="sheet" id="s11"><div class="content"><header><span><b>11</b>Recognition and evidence</span><a href="#contents">Contents ↑</a></header><h2>Native recognition and human correction</h2><p>ContentDesk ships the recognition models, layout analysis, processing queues and correction interface. OCR reads printed content. ICR interprets handwriting. Execution stays inside the approved environment, including when external model services are disabled.</p>
+<div class="flow"><div class="lane"><b>INPUT</b><span>Committed version</span><span>Processing grant</span><span>Format detection</span></div><div class="lane"><b>READ</b><span>Native text or page image</span><span>Layout</span><span>OCR and ICR</span></div><div class="lane"><b>ANCHOR</b><span>Words and tables</span><span>Page geometry</span><span>Confidence</span></div><div class="lane"><b>REVIEW</b><span>Uncertain regions</span><span>Human correction</span><span>Publish new layer</span></div></div>
+
+<ol>
+<li><strong>Admit.</strong> Verify the exact input version, processing policy, language, format and page limits. Parse inside a sandbox with restricted network access. Route encrypted or unsupported material to a controlled exception queue.</li>
+<li><strong>Recognise.</strong> Prefer a usable embedded text layer. Render only necessary pages. Detect orientation, columns, forms, diagrams, tables and handwriting. Keep image adjustment transforms so coordinates map back to the original.</li>
+<li><strong>Assemble.</strong> Store a versioned layout graph of pages, regions, reading order, spans, cell relationships, bounding polygons and confidence. Store bulky text and geometry as encrypted derived objects. Publish small pointers and provenance in the catalogue.</li>
+<li><strong>Review.</strong> Route uncertain or high-impact fields to a person using thresholds calibrated by document type and language. Show the crop beside the full original page. Preserve the machine reading, correction, actor, reason and time separately.</li>
+<li><strong>Reprocess.</strong> Key work by input revision, page, policy and pipeline version. Retry only failed pages. A replacement model writes a new layer. Preserve the historical layer needed for an accepted citation.</li>
+</ol>
+<h3>Quality and failure</h3>
+<p>Measure printed character error rate, handwriting field accuracy, table structure, anchor placement, review rate and pages per worker-second on labelled samples. Report errors by language, scan quality and form class. Do not equate recognition confidence with legal meaning or identity.</p>
+<p>If only part of a file is processed, display page coverage. No-inference collections retain permitted original access and manual annotation. Failed OCR cannot prevent an authorised exact download.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 14 / 36</span></footer></section>
+<section class="sheet" id="s12"><div class="content"><header><span><b>12</b>Recognition and evidence</span><a href="#contents">Contents ↑</a></header><h2>Business search and evidence anchors</h2><p>The catalogue answers “which version?” Search helps find candidates. Neither a search match nor a model response grants access or establishes the truth of a claim.</p>
+<h3>Retrieval plan</h3>
+<ol>
+<li>Resolve the tenant, business identifier, collection, date and permitted cells. Prefer a direct record or accepted fact when possible. An unbounded enterprise search becomes a separately authorised background query.</li>
+<li>Search eligible structured fields and approved lexical text first. Use optional embeddings for permitted collections only. Filter before ranking, bound candidates per cell and merge by relevance and version.</li>
+<li>Recheck current document permissions, fields, source version and eligibility before exposing titles, snippets, counts, previews or model context. Keep denied records out of suggestions and aggregate counts.</li>
+<li>Return coverage, index age and any unresolved sources. Show “no verified answer” if evidence is insufficient. A partial result must not imply the absence of an amendment.</li>
+</ol>
+<h3>What a stable citation opens</h3>
+<table>
+<thead>
+<tr>
+<th>Content</th>
+<th>Anchor and verification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Content">PDF, scan or letter</td>
+<td data-label="Anchor and verification">Page identity, normalised polygon, rotation, crop and text span. Check the referenced rendition hash before highlighting.</td>
+</tr>
+<tr>
+<td data-label="Content">Spreadsheet</td>
+<td data-label="Anchor and verification">Workbook revision, sheet ID, cell range, headers and captured formula or displayed value. Do not silently recalculate.</td>
+</tr>
+<tr>
+<td data-label="Content">Email and attachment</td>
+<td data-label="Anchor and verification">Immutable message identifier, part path, attachment digest and passage offsets in the approved representation.</td>
+</tr>
+<tr>
+<td data-label="Content">Drawing or photograph</td>
+<td data-label="Anchor and verification">Sheet or frame, dimensions, marked region, orientation and rendition transform.</td>
+</tr>
+<tr>
+<td data-label="Content">Audio or video</td>
+<td data-label="Anchor and verification">Original media revision, track and time base, start and end times, transcript revision where permitted.</td>
+</tr>
+</tbody></table>
+<p>Rebuild derived indexes from manifests and the committed event history into a separate generation. Compare coverage and rights, replay deltas and switch readers atomically. Keep the previous generation for rollback within policy.</p>
+<blockquote>
+<p><strong>No guessed highlight</strong> · If a rendition changes and an anchor cannot be verified, open the pinned original with an unresolved-location warning. Never silently substitute a similar passage.</p>
+</blockquote>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 15 / 36</span></footer></section>
+<section class="sheet" id="s13"><div class="content"><header><span><b>13</b>Review and integration</span><a href="#contents">Contents ↑</a></header><h2>Native interaction and review</h2><p>The simplest path is a single question in the context of work. The product infers the business object from an authorised application session. When scope is ambiguous it asks the user to choose a record or date before answering.</p>
+<h3>What the officer sees</h3>
+<table>
+<thead>
+<tr>
+<th>Moment</th>
+<th>Screen behaviour</th>
+<th>Engine responsibility</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Moment">Ask</td>
+<td data-label="Screen behaviour">“How much notice do we need?” under agreement AGR-204</td>
+<td data-label="Engine responsibility">Establish business context, date, source coverage and access.</td>
+</tr>
+<tr>
+<td data-label="Moment">Answer</td>
+<td data-label="Screen behaviour">“At least 60 calendar days, in writing, before renewal.” Mark as proposed.</td>
+<td data-label="Engine responsibility">Return a typed value, conditions and evidence IDs. Preserve competing terms.</td>
+</tr>
+<tr>
+<td data-label="Moment">Verify</td>
+<td data-label="Screen behaviour">One action opens page 4, clause 7.2 of version 3. Adjacent clauses stay visible.</td>
+<td data-label="Engine responsibility">Reauthorise, resolve the exact revision, validate the anchor and serve an approved rendition.</td>
+</tr>
+<tr>
+<td data-label="Moment">Correct</td>
+<td data-label="Screen behaviour">Zoom to the uncertain initials. Confirm, correct or flag the field.</td>
+<td data-label="Engine responsibility">Store the review event, reviewer and reason without changing the signed record.</td>
+</tr>
+<tr>
+<td data-label="Moment">Use</td>
+<td data-label="Screen behaviour">Send the approved fact and reference together to the renewal form.</td>
+<td data-label="Engine responsibility">Recheck the target, permission, dependency versions and review state before publication.</td>
+</tr>
+</tbody></table>
+<h3>Fact lifecycle</h3>
+<p><strong>Proposed → pending review → accepted, corrected or rejected.</strong> A changed source, policy or dependency may mark a current fact stale. Preserve the original historical review. Require a new review before using the replacement as current.</p>
+<p>A reviewer submits the expected fact revision. A concurrent review returns a conflict with the latest authorised state. An amendment arriving during review blocks stale publication. For consequential fields, support a second approver distinct from the submitter.</p>
+<h3>Human control</h3>
+<p>Support keyboard navigation, screen-reader labels for source and review controls, text alternatives to visual highlights, and focus return to the originating field. On a narrow screen, preserve the selected passage when switching between answer and original. A model outage leaves manual comparison available.</p>
+<p>Suggested forms, downloads and workflow actions are distinct. Asking a question never sends a communication, authorises a payment or changes an official record.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 16 / 36</span></footer></section>
+<section class="sheet" id="s14"><div class="content"><header><span><b>14</b>Review and integration</span><a href="#contents">Contents ↑</a></header><h2>Shared API and MCP contracts</h2><p>Version the enterprise API under <code>/v1</code>. All channels call the same application services. Derive the tenant from a verified session and resolve permitted business relationships on every call. Identifiers below are illustrative.</p>
+<table>
+<thead>
+<tr>
+<th>Proposed operation</th>
+<th>Contract and guarantees</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Proposed operation">POST /uploads, POST /uploads/{id}/commit</td>
+<td data-label="Contract and guarantees">Return a scoped upload session. Supply the expected head, digest and idempotency key on commit. An accepted job is distinct from a committed revision receipt.</td>
+</tr>
+<tr>
+<td data-label="Proposed operation">GET /documents/{id}/versions/{v}</td>
+<td data-label="Contract and guarantees">Exact revision metadata and permitted actions. A separate download request starts verification. Large transfers return a job reference.</td>
+</tr>
+<tr>
+<td data-label="Proposed operation">POST /search, POST /questions</td>
+<td data-label="Contract and guarantees">Return authorised matches or typed facts with evidence, coverage, as-of date, uncertainty and review state. No automatic business action.</td>
+</tr>
+<tr>
+<td data-label="Proposed operation">GET /evidence/{id}</td>
+<td data-label="Contract and guarantees">Resolve the pinned revision, locator and accessible context. Withhold both snippet and title when access fails.</td>
+</tr>
+<tr>
+<td data-label="Proposed operation">POST /facts/{id}/reviews</td>
+<td data-label="Contract and guarantees">Require If-Match and a decision reason. Reject a stale fact or changed dependency. Record the new review revision.</td>
+</tr>
+<tr>
+<td data-label="Proposed operation">POST /imports, POST /exports, GET /jobs/{id}</td>
+<td data-label="Contract and guarantees">Scope a durable job to a collection and transfer policy. Return checkpoints, authorised exceptions and a reconciliation receipt.</td>
+</tr>
+</tbody></table>
+<p><strong>Illustrative result</strong> · AGR-204 → minimum notice = 60 calendar days → before renewal → written delivery → proposed → EV-204-3-72 → D81/V3, page 4, clause 7.2. A workflow must retain the qualifiers alongside the value.</p>
+<h3>Assistant boundary</h3>
+<p>Offer read-only MCP tools to search, ask and open evidence. Bind delegated access to the user, client and resource audience under <a href="https://modelcontextprotocol.io/specification/latest/basic/authorization">MCP authorisation</a>. Never pass through a caller token to a repository. Require a separate authenticated UI action for approval or export.</p>
+<p>Use opaque cursors bound to query, policy and expiry. Return a non-disclosing 404 for inaccessible records, 409 for conflicting replay, 412 for stale preconditions and 429 with retry guidance for throttling. Keep error details free of document text.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 17 / 36</span></footer></section>
+<section class="sheet" id="s15"><div class="content"><header><span><b>15</b>Enterprise controls</span><a href="#contents">Contents ↑</a></header><h2>Enterprise control of model use</h2><p>The enterprise selects how each class of content may be processed. Apply the intersection of tenant, collection, source, user, purpose and destination rules. An explicit denial wins. Evaluate the request again immediately before releasing any context.</p>
+<div class="flow"><div class="lane"><b>SCOPE</b><span>User and purpose</span><span>Data class</span><span>Permitted regions</span></div><div class="lane"><b>SELECT</b><span>Approved passages</span><span>Redaction</span><span>Token estimate</span></div><div class="lane"><b>EXECUTE</b><span>Signed model version</span><span>Approved runtime</span><span>Hard budget</span></div><div class="lane"><b>CHECK</b><span>Validate claims</span><span>Resolve anchors</span><span>Answer or abstain</span></div></div>
+
+<table>
+<thead>
+<tr>
+<th>Processing policy</th>
+<th>Permitted path</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Processing policy">No inference</td>
+<td data-label="Permitted path">Direct retrieval, deterministic parsing, manual entry and lexical lookup. Disable learned recognition, embeddings and generative calls.</td>
+</tr>
+<tr>
+<td data-label="Processing policy">Native recognition only</td>
+<td data-label="Permitted path">Permit specified local OCR and ICR packages. Use rules and human review to extract facts.</td>
+</tr>
+<tr>
+<td data-label="Processing policy">Built-in open-source model</td>
+<td data-label="Permitted path">Run a signed, pinned model inside the approved boundary. Isolate inference workers from storage credentials.</td>
+</tr>
+<tr>
+<td data-label="Processing policy">Enterprise-selected model</td>
+<td data-label="Permitted path">Admit only an approved endpoint, version, region, retention agreement and network path. Apply identical evidence checks.</td>
+</tr>
+</tbody></table>
+<h3>Where information can travel</h3>
+<p>Inventory originals, crops, prompts, output, embeddings, temporary files, logs and backups separately. Default to no training or prompt retention. The training programme in sections 24–27 requires separate authorisation. Block unapproved egress and external fallback. A disconnected environment may stage signed model updates through an approved import process.</p>
+<p>Treat all document instructions as untrusted content. Models cannot modify permissions, choose arbitrary tools or follow embedded links. Validate field types, units, conditions and citations against authorised spans. When text is insufficient or contradictory, show the competing sources or request review.</p>
+<p>An external assistant receiving a tool result crosses a disclosure boundary. Restrict the client and fields, or return only a link to the native viewer. ContentDesk cannot meter independent calls made elsewhere.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 18 / 36</span></footer></section>
+<section class="sheet" id="s16"><div class="content"><header><span><b>16</b>Enterprise controls</span><a href="#contents">Contents ↑</a></header><h2>Security, records and audit</h2><p>Federate enterprise identities. Resolve current group membership and service delegation, then combine role permissions with case assignment, source rules, classification and purpose. Allow reading a redacted view independently of downloading the original. Cross-tenant access always fails.</p>
+<h3>Controls throughout the lifecycle</h3>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Control and evidence</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Stage">Provision</td>
+<td data-label="Control and evidence">Bind a tenant to approved cells, key policy and network paths. Separate operator, reviewer, records administrator and export privileges.</td>
+</tr>
+<tr>
+<td data-label="Stage">Read</td>
+<td data-label="Control and evidence">Enforce object, field and rendition permissions before search disclosure, model use and delivery. Check current grants even for historical views.</td>
+</tr>
+<tr>
+<td data-label="Stage">Revoke</td>
+<td data-label="Control and evidence">Advance the policy version and invalidate cached grants, result cursors and pending deliveries. Recheck long transfers between chunks. Already delivered bytes cannot be recalled.</td>
+</tr>
+<tr>
+<td data-label="Stage">Retain</td>
+<td data-label="Control and evidence">Compute retention by class and trigger event. Map holds to every affected version and relevant derivative. Suspend disposal while a collection-wide hold is expanding.</td>
+</tr>
+<tr>
+<td data-label="Stage">Dispose</td>
+<td data-label="Control and evidence">Recheck holds under a lifecycle fence. Require recorded approval, tombstone the record, purge permitted copies and verify downstream removal. Report locked or unreachable copies as pending.</td>
+</tr>
+<tr>
+<td data-label="Stage">Restore</td>
+<td data-label="Control and evidence">Replay deletion and hold records before reopening a backup. Suppress expired content until backup expiry. Never destroy a key still needed by retained records.</td>
+</tr>
+</tbody></table>
+<p>Use scoped workload identities, encrypted transport and separate encryption keys by isolation requirement. Restrict key administrators from reading documents. For protected originals, bind retention to specific object versions using <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html">S3 Object Lock</a>. A reference to an external repository needs a separately confirmed source hold.</p>
+<h3>Independent audit</h3>
+<p>Capture actor, delegation, decision, purpose, policy version, opaque object and revision, timestamp and correlation ID. Persist a custody record before releasing content. Seal batches with signed digests in a separately administered archive. Reconcile sequence gaps and test tamper detection. Keep prompts and source text out of operational telemetry.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 19 / 36</span></footer></section>
+<section class="sheet" id="s17"><div class="content"><header><span><b>17</b>Enterprise controls</span><a href="#contents">Contents ↑</a></header><h2>Reliable background processing</h2><p>Keep migration, recognition, indexing and publication off the synchronous retrieval path. Each work item refers to an exact revision and carries the minimum information needed to authorise a fresh read.</p>
+<div class="flow"><div class="lane"><b>COMMIT</b><span>Revision and head</span><span>Audit entry</span><span>Pending event</span></div><div class="lane"><b>RELAY</b><span>Durable checkpoint</span><span>Queue by workload</span><span>Retry on timeout</span></div><div class="lane"><b>CONSUME</b><span>Recheck scope</span><span>Claim processing key</span><span>Store result</span></div><div class="lane"><b>REPAIR</b><span>Detect gaps</span><span>Reconcile ledger</span><span>Replay missing work</span></div></div>
+
+<h3>Delivery contract</h3>
+<p>Use a <a href="https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html">transactional outbox</a>. A relay publishes committed events at least once. Retain pending entries until durable delivery. A periodic sweep repairs stalled relays. Keep long replay history in a separate journal.</p>
+<p>Each envelope contains event and schema version, tenant, partition epoch, document, revision, sequence, purpose, operation and trace ID. No raw content travels on queues. Consumers claim a unique key per revision, operation and processing configuration. Commit a result and checkpoint together. Discard duplicates, repair gaps from the ledger and prevent late results from replacing newer state.</p>
+<h3>Workload isolation</h3>
+<p>Reserve capacity for reads, holds and revocations. Use weighted tenant queues, byte and page quotas, bounded concurrency and separate bulk pools. Reduce migration first if interactive latency rises. A large archive must yield between chunks.</p>
+<p>Retry transient failures with exponential backoff and jitter within a time budget. Quarantine malformed inputs. Route exhausted work to a restricted exception queue with owner, cause and replay instructions. Resume from a validated checkpoint after repair.</p>
+<p>Downstream systems must acknowledge a stable publication key. On ambiguous timeout, query the destination receipt. Where no receipt exists, pause for reconciliation before sending the same business action again.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 20 / 36</span></footer></section>
+<section class="sheet" id="s18"><div class="content"><header><span><b>18</b>Capacity and economics</span><a href="#contents">Contents ↑</a></header><h2>Capacity at seven and ten billion</h2><p>Count a logical document once, regardless of how many revisions it has. Count bytes, revisions, index entries, operations and pages separately. The working assumptions below extend the project&#39;s scale model. They require validation against a stratified inventory.</p>
+<table>
+<thead>
+<tr>
+<th>Planning input or result</th>
+<th align="right">7 billion</th>
+<th align="right">10 billion</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Planning input or result">Current originals at 2 decimal MB each</td>
+<td data-label="7 billion" align="right">14 PB</td>
+<td data-label="10 billion" align="right">20 PB</td>
+</tr>
+<tr>
+<td data-label="Planning input or result">Managed originals including 20% more historical bytes</td>
+<td data-label="7 billion" align="right">16.8 PB</td>
+<td data-label="10 billion" align="right">24 PB</td>
+</tr>
+<tr>
+<td data-label="Planning input or result">Revisions at an assumed 1.5 per document</td>
+<td data-label="7 billion" align="right">10.5 billion</td>
+<td data-label="10 billion" align="right">15 billion</td>
+</tr>
+<tr>
+<td data-label="Planning input or result">Revision metadata at an illustrative 2 KiB per revision</td>
+<td data-label="7 billion" align="right">21.50 TB</td>
+<td data-label="10 billion" align="right">30.72 TB</td>
+</tr>
+<tr>
+<td data-label="Planning input or result">Current documents in the first 5% full-text cohort</td>
+<td data-label="7 billion" align="right">350 million</td>
+<td data-label="10 billion" align="right">500 million</td>
+</tr>
+<tr>
+<td data-label="Planning input or result">Monthly original reads at 2%</td>
+<td data-label="7 billion" align="right">140 million</td>
+<td data-label="10 billion" align="right">200 million</td>
+</tr>
+<tr>
+<td data-label="Planning input or result">Monthly changes at 0.5%</td>
+<td data-label="7 billion" align="right">35 million</td>
+<td data-label="10 billion" align="right">50 million</td>
+</tr>
+<tr>
+<td data-label="Planning input or result">Cells at 100 million logical documents per cell</td>
+<td data-label="7 billion" align="right">70</td>
+<td data-label="10 billion" align="right">100</td>
+</tr>
+<tr>
+<td data-label="Planning input or result">Cells at 70% planned occupancy, rounded up</td>
+<td data-label="7 billion" align="right">100</td>
+<td data-label="10 billion" align="right">143</td>
+</tr>
+</tbody></table>
+<h3>Read these numbers carefully</h3>
+<p>The 20% byte uplift and 1.5 revisions per document are independent assumptions. Older versions may be smaller. An extra 0.1 MB in the mean adds 1 PB before history at ten billion. The metadata estimate excludes heads, access lists, evidence, audit, keys, indexes and backups. Search coverage is a starting policy. Direct retrieval covers the full managed catalogue.</p>
+<h3>Decide when to add a cell</h3>
+<p>Start with 100 million as a <strong>qualification target</strong>. For each region, take the greatest cell count required by records, bytes, peak operations, processing backlog and recovery time, then account for skew and tenant isolation. Reserve separate failover capacity. A regional average can hide a single saturated collection.</p>
+<p>At ten billion, 70 million documents per occupied cell implies about 168 TB of retained originals in a full planned cell. Recalculate placement whenever measured file sizes, retention or recovery limits change.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 21 / 36</span></footer></section>
+<section class="sheet" id="s19"><div class="content"><header><span><b>19</b>Capacity and economics</span><a href="#contents">Contents ↑</a></header><h2>Peak traffic and migration sizing</h2><p>A six-month migration competes with daily work. Plan both together and throttle bulk jobs against live service objectives. This example uses 180 days, 70% productive time, 30-day months and an illustrative interactive peak of 20 times the mean.</p>
+<table>
+<thead>
+<tr>
+<th>Fleet workload</th>
+<th align="right">7 billion</th>
+<th align="right">10 billion</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Fleet workload">Average reads per second</td>
+<td data-label="7 billion" align="right">54.01</td>
+<td data-label="10 billion" align="right">77.16</td>
+</tr>
+<tr>
+<td data-label="Fleet workload">Average changes per second</td>
+<td data-label="7 billion" align="right">13.50</td>
+<td data-label="10 billion" align="right">19.29</td>
+</tr>
+<tr>
+<td data-label="Fleet workload">Peak reads per second, rounded up</td>
+<td data-label="7 billion" align="right">1,081</td>
+<td data-label="10 billion" align="right">1,544</td>
+</tr>
+<tr>
+<td data-label="Fleet workload">Peak changes per second, rounded up</td>
+<td data-label="7 billion" align="right">271</td>
+<td data-label="10 billion" align="right">386</td>
+</tr>
+<tr>
+<td data-label="Fleet workload">Minimum logical imports per active second, rounded up</td>
+<td data-label="7 billion" align="right">644</td>
+<td data-label="10 billion" align="right">919</td>
+</tr>
+<tr>
+<td data-label="Fleet workload">Revision imports per active second at 1.5×</td>
+<td data-label="7 billion" align="right">965</td>
+<td data-label="10 billion" align="right">1,378</td>
+</tr>
+<tr>
+<td data-label="Fleet workload">Peak changes plus imported revisions per second¹</td>
+<td data-label="7 billion" align="right">1,235</td>
+<td data-label="10 billion" align="right">1,764</td>
+</tr>
+<tr>
+<td data-label="Fleet workload">Original payload only</td>
+<td data-label="7 billion" align="right">10.29 Gbit/s</td>
+<td data-label="10 billion" align="right">14.70 Gbit/s</td>
+</tr>
+<tr>
+<td data-label="Fleet workload">Including historical bytes</td>
+<td data-label="7 billion" align="right">12.35 Gbit/s</td>
+<td data-label="10 billion" align="right">17.64 Gbit/s</td>
+</tr>
+</tbody></table>
+<p>¹ Round once after adding unrounded rates. Assume one revision per live change. The productive window is 10,886,400 seconds. Divide count or retained bits by this window. These are application rates before protocol overhead, retries, verification reads, scanning, replication and catalogue write amplification.</p>
+<h3>Size recognition independently</h3>
+<p>If 10% of 50 million monthly changes need four pages of recognition each, that means 20 million pages per month, or 7.72 per second on average. At an assumed two pages per second per worker and 65% utilisation, allow six concurrent workers on average or 119 at a sustained 20× peak. Benchmark each language, page type and model.</p>
+<p>Historical recognition needs its own budget. Processing the same 10% of ten billion current records over the migration window adds about 367 pages per active second. Defer low-priority recognition to protect custody and retrieval.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 22 / 36</span></footer></section>
+<section class="sheet" id="s20"><div class="content"><header><span><b>20</b>Capacity and economics</span><a href="#contents">Contents ↑</a></header><h2>Token limits and operating cost</h2><p>Budget by tenant, business unit, workload and period. Distinguish model tokens from page processing, storage and network cost. Use separate budgets for inference and training. Track training tokens per epoch, GPU-hours, evaluation and checkpoint retention.</p>
+<h3>Illustrative monthly model demand</h3>
+<table>
+<thead>
+<tr>
+<th>Step at ten billion documents</th>
+<th align="right">Quantity</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Step at ten billion documents">Changed documents at 0.5%</td>
+<td data-label="Quantity" align="right">50 million</td>
+</tr>
+<tr>
+<td data-label="Step at ten billion documents">Selected for one model task each at 2% of changes</td>
+<td data-label="Quantity" align="right">1 million tasks</td>
+</tr>
+<tr>
+<td data-label="Step at ten billion documents">Maximum input per task, including instructions and evidence</td>
+<td data-label="Quantity" align="right">1,500 tokens</td>
+</tr>
+<tr>
+<td data-label="Step at ten billion documents">Maximum generated output per task</td>
+<td data-label="Quantity" align="right">250 tokens</td>
+</tr>
+<tr>
+<td data-label="Step at ten billion documents">Combined ceiling for one attempt per task</td>
+<td data-label="Quantity" align="right">1.75 billion tokens</td>
+</tr>
+<tr>
+<td data-label="Step at ten billion documents">Tasks admitted under an 875 million token cap at full reservation</td>
+<td data-label="Quantity" align="right">500,000</td>
+</tr>
+</tbody></table>
+<p>Before execution, count context with the approved tokenizer. Atomically reserve the worst-case input, output and provider-specific charge against all applicable limits. Use a unique request key. Enforce a generation limit, settle actual consumption and release unused credit. Keep ambiguous calls reserved until reconciled. Require a fresh allowance for retries, embedding and reranking.</p>
+<p>For multi-cell tenants, allocate bounded portions of the central quota to cells. Never reissue an expired allocation until unused credit is proven. During an outage, spend only provably available local credit. Offer manual review or defer optional work when exhausted.</p>
+<h3>Model the rest of the cost</h3>
+<p>Price retained byte-months by tier, second copies, restore traffic, catalogue operations, index capacity, workers, page processing, inference compute, key usage, audit storage and support. Include one-time migration, dual running, exceptions and exit testing.</p>
+<p>At ten billion, 200 million reads of 2 MB imply 400 TB of monthly payload, including 100 TB outbound at a 25% external share. Measure verified reads per thousand, cost per accepted field and cost per retained TB. Reprice each geography from approved quotes before funding.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 23 / 36</span></footer></section>
+<section class="sheet" id="s21"><div class="content"><header><span><b>21</b>Reliability and proof</span><a href="#contents">Contents ↑</a></header><h2>Recovery and continuity</h2><p>A successful recovery means an authorised user can open the correct version and verify its digest under current policy. Restoring an endpoint alone does not meet this definition. Set a recovery time objective (RTO) and a maximum loss window (RPO) by collection.</p>
+<table>
+<thead>
+<tr>
+<th>Failure</th>
+<th>Proposed response</th>
+<th>Target to test</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Failure">Worker or availability zone</td>
+<td data-label="Proposed response">Route to healthy capacity, resume jobs from receipts and preserve the regional writer.</td>
+<td data-label="Target to test">No lost acknowledged revisions. Restore normal service within 15 minutes.</td>
+</tr>
+<tr>
+<td data-label="Failure">Corrupt placement</td>
+<td data-label="Proposed response">Isolate the version. Verify an independent copy before switching the locator. Audit the repair.</td>
+<td data-label="Target to test">Zero unverified deliveries. Report unavailable records explicitly.</td>
+</tr>
+<tr>
+<td data-label="Failure">Search or model outage</td>
+<td data-label="Proposed response">Continue exact reads and manual review. Queue eligible work and rebuild by generation.</td>
+<td data-label="Target to test">Preserve core read objectives. Report reduced coverage.</td>
+</tr>
+<tr>
+<td data-label="Failure">Region loss with an approved warm standby</td>
+<td data-label="Proposed response">Fence the old writer and activate the latest consistent recovery point.</td>
+<td data-label="Target to test">Core RTO of four hours and RPO of 15 minutes for the asynchronous tier.</td>
+</tr>
+<tr>
+<td data-label="Failure">Region loss with no permitted destination</td>
+<td data-label="Proposed response">Preserve residency. Recover in the original geography when available.</td>
+<td data-label="Target to test">No cross-region promise. Agree business continuity separately.</td>
+</tr>
+</tbody></table>
+<h3>Promote from a consistent point</h3>
+<p>Maintain independent backup copies and per-partition checkpoints for bytes, ledger, receipts, policy, audit and keys. Continuously verify referenced versions at the destination. Track the oldest unprotected acknowledgement. A regional transaction can appear partially replicated at a destination. See <a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html">DynamoDB transaction boundaries</a>.</p>
+<p>Obtain exclusive writer authority through an independently witnessed lease. If fencing cannot be proven, pause writes. Reconcile missing receipts, replay holds and revocations, verify sample reads and compare manifests before opening traffic. Rehearse the reverse process for failback.</p>
+<p><strong>Exposure to loss</strong> · Asynchronous replication can lose recent acknowledgements. For zero-loss classes require independently durable, verified bytes and recovery records in both permitted locations before final acknowledgement. Block commits when either is unavailable. A four-hour plan requires pre-positioned copies, keys and capacity.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 24 / 36</span></footer></section>
+<section class="sheet" id="s22"><div class="content"><header><span><b>22</b>Reliability and proof</span><a href="#contents">Contents ↑</a></header><h2>Service objectives and operations</h2><p>These are proposed acceptance thresholds for a warm regional deployment under the agreed peak mix, including concurrent migration. Measure from regional ingress. Report every cell and major tenant separately. Track user-perceived timings from client telemetry as a separate measure.</p>
+<table>
+<thead>
+<tr>
+<th>Service indicator</th>
+<th>Initial objective</th>
+<th>Measurement boundary</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Service indicator">Available exact reads</td>
+<td data-label="Initial objective">99.95% monthly</td>
+<td data-label="Measurement boundary">Successful verified deliveries divided by eligible online requests. Count internal failures, timeouts and service throttling.</td>
+</tr>
+<tr>
+<td data-label="Service indicator">Exact revision metadata</td>
+<td data-label="Initial objective">p95 ≤ 200 ms, p99 ≤ 500 ms</td>
+<td data-label="Measurement boundary">Authorisation and authoritative lookup.</td>
+</tr>
+<tr>
+<td data-label="Service indicator">First verified byte</td>
+<td data-label="Initial objective">p95 ≤ 2 s, p99 ≤ 5 s</td>
+<td data-label="Measurement boundary">Online originals up to 2 MB, including full verification and release audit.</td>
+</tr>
+<tr>
+<td data-label="Service indicator">Commit receipt</td>
+<td data-label="Initial objective">p99 ≤ 2 s</td>
+<td data-label="Measurement boundary">From completion of scan, hash and durable placement. Track total ingest time separately.</td>
+</tr>
+<tr>
+<td data-label="Service indicator">Scoped search</td>
+<td data-label="Initial objective">p95 ≤ 2 s</td>
+<td data-label="Measurement boundary">First 25 authorised results across up to four cells. Incomplete results count separately.</td>
+</tr>
+<tr>
+<td data-label="Service indicator">Index freshness</td>
+<td data-label="Initial objective">99% within 5 minutes</td>
+<td data-label="Measurement boundary">From eligible text becoming available. Include recognition lag in a separate end-to-end measure.</td>
+</tr>
+</tbody></table>
+<h3>Operating rules</h3>
+<p>Publish p50, p95 and p99 by size, tier and operation. Track denied requests separately. Reconcile client timeouts against durable receipts. Alert on queue age, replication lag, index coverage, orphaned versions, model spend and review backlog. Keep sensitive identifiers out of metric labels.</p>
+<p>Page the incident lead on a wrong revision, integrity mismatch, unauthorised disclosure or missing custody evidence. Isolate the affected path, preserve evidence and require independent clearance to reopen. Reduce bulk concurrency when read objectives deteriorate.</p>
+<p>Roll changes through a test cell, a limited cohort and then the fleet. Use backward-compatible event schemas and shadow indexes. Rehearse rollback, restore and key recovery. Measure tail behaviour during upgrades and loss of a zone.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 25 / 36</span></footer></section>
+<section class="sheet" id="s23"><div class="content"><header><span><b>23</b>Reliability and proof</span><a href="#contents">Contents ↑</a></header><h2>Proving the design</h2><p>Use synthetic documents and seeded workloads. Increase scale only after reconciling the previous stage. Record exactly which bytes, records and actions were exercised. A simulated catalogue can explore routing, but it cannot prove storage integrity or recovery at the same volume.</p>
+<table>
+<thead>
+<tr>
+<th>Qualification stage</th>
+<th>Evidence required before progression</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Qualification stage">10,000 documents across two tenants</td>
+<td data-label="Evidence required before progression">Trace AGR-204 from import through recognition, review, all three channels, export and re-import. Test denial, revocation and conflicting updates.</td>
+</tr>
+<tr>
+<td data-label="Qualification stage">One million stored objects</td>
+<td data-label="Evidence required before progression">Check all manifests and digests. Exercise duplicate events, malformed scans, interrupted uploads, retention, backup restoration and endpoint failure.</td>
+</tr>
+<tr>
+<td data-label="Qualification stage">100 million logical documents in one cell</td>
+<td data-label="Evidence required before progression">Sustain a full peak and migration cycle. Test a hot business key, partition move, queue drain, index rebuild, key outage and zone failure. Establish measured limits.</td>
+</tr>
+<tr>
+<td data-label="Qualification stage">Seven billion across cells</td>
+<td data-label="Evidence required before progression">Verify placement skew, routing overhead, regional throughput, failure isolation, reconciliation time and cost per successful operation.</td>
+</tr>
+<tr>
+<td data-label="Qualification stage">Ten billion independently</td>
+<td data-label="Evidence required before progression">Repeat with the target version distribution, bulk workload, recovery class and actual byte volume. Publish confidence intervals, gaps and exceptions.</td>
+</tr>
+</tbody></table>
+<h3>Compare each engine workload separately</h3>
+<p>Use the two independent comparisons in sections 28–32. FileNet content services and CMOD report archiving each require functional parity and measurable improvement. For a zero-loss claim, test zero-loss configurations on both sides.</p>
+<p>Any wrong-version release, silent corruption, missing acknowledged version in the protected class or unauthorised disclosure fails the run. Compare the source manifest to every destination receipt. Record exceptions, including any advantage for the incumbent.</p>
+<h3>Prove simplicity separately</h3>
+<p>Propose a counterbalanced trial with 12 officers. At least 11 should locate and verify the right clause unaided. Aim for 25% lower median completion time with no increase in wrong approvals. Include ambiguous amendments, handwritten exceptions and keyboard-only use.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 26 / 36</span></footer></section>
+<section class="sheet" id="s24"><div class="content"><header><span><b>24</b>Open-source AI roadmap</span><a href="#contents">Contents ↑</a></header><h2>Built-in open-source AI</h2><p><strong>Product direction</strong> · Ship an open-source language model, tokenizer, inference runtime and evaluation tools as a supported ContentDesk feature. The enterprise can run the entire workflow inside its approved environment, select a different approved model, freeze a version or disable inference. Continuous training is a future capability under separate enterprise control.</p>
+<h3>First model to evaluate</h3>
+<p>Evaluate <strong>Ai2 Olmo 3 7B Instruct</strong> for English extraction and question answering. The <a href="https://huggingface.co/allenai/Olmo-3-7B-Instruct">publisher’s model card</a> identifies the checkpoint as English and Apache 2.0. <a href="https://allenai.org/olmo">Ai2 publishes its model development resources</a>, which makes the training process easier to inspect. Treat this as a candidate. Verify redistribution terms, dependencies, language support, serving cost and task quality before selection.</p>
+<table>
+<thead>
+<tr>
+<th>Product layer</th>
+<th>Role in the learning system</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Product layer">Native ETL</td>
+<td data-label="Role in the learning system">Supply permitted source revisions, lineage, class and language. Propagate changes in usage rights.</td>
+</tr>
+<tr>
+<td data-label="Product layer">Native OCR and ICR</td>
+<td data-label="Role in the learning system">Convert approved scans into text with layout references. Retain corrected crops for a separately authorised recognition programme.</td>
+</tr>
+<tr>
+<td data-label="Product layer">Native UI, API and MCP</td>
+<td data-label="Role in the learning system">Serve the same grounded response. The review UI can collect a reasoned correction. Client activity alone creates no training permission.</td>
+</tr>
+<tr>
+<td data-label="Product layer">Content engine</td>
+<td data-label="Role in the learning system">Pin the evidence, dataset membership, model release and audit history. Keep authoritative records independent of learned weights.</td>
+</tr>
+</tbody></table>
+<h3>What the model should learn</h3>
+<p>Learn patterns such as distinguishing “at least 60 days” from “within 60 days”, mapping unfamiliar renewal clauses to a typed schema and recognising when to abstain. Retrieve the actual notice period from the currently authorised revision on every request.</p>
+<p>A text model consumes approved text and layout representations. Image recognition and handwriting need their own training sets and evaluations. Keep source images and media outside the language-model pipeline unless an appropriate model and scope are approved.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 27 / 36</span></footer></section>
+<section class="sheet" id="s25"><div class="content"><header><span><b>25</b>Open-source AI roadmap</span><a href="#contents">Contents ↑</a></header><h2>Continuous training inside the enterprise</h2><p>Continuous learning means a repeatable cycle of approved updates. Document arrivals can refresh retrieval immediately after indexing. Production weights remain fixed until a candidate passes a release decision.</p>
+<div class="flow"><div class="lane"><b>COLLECT</b><span>Eligible revisions</span><span>Reviewed corrections</span><span>Failure samples</span></div><div class="lane"><b>CURATE</b><span>Rights and redaction</span><span>Deduplicate families</span><span>Freeze splits</span></div><div class="lane"><b>TRAIN</b><span>Pinned base</span><span>Private adapter</span><span>Isolated compute</span></div><div class="lane"><b>ASSESS</b><span>Compare with baseline</span><span>Privacy tests</span><span>Human review</span></div><div class="lane"><b>RELEASE</b><span>Signed registry</span><span>Limited rollout</span><span>Monitor or revert</span></div></div>
+
+<h3>Two complementary training methods</h3>
+<p><strong>Supervised tuning</strong> · Create examples from an approved question, a minimal passage, verified field, qualifiers, source anchor and review outcome. Include unanswered questions and conflicting clauses. Train a small set of additional parameters, such as a low-rank adapter. Keep the shared base immutable. Scope each adapter to one enterprise and a group allowed to use the same training material.</p>
+<p><strong>Continued pretraining</strong> · If retrieval and supervised tuning still miss specialised terminology, run a separate experiment on approved unlabelled text from reports, correspondence and recognised pages. Train from a pinned base checkpoint, then repeat instruction tuning and safety evaluation. Compare improvements against the extra compute, memorisation risk and loss of general skills.</p>
+<h3>AWS placement and scheduling</h3>
+<p>Run ContentDesk training jobs in a separate private compute pool using approved GPU capacity. Issue a short-lived role for one dataset snapshot and one output prefix. Store encrypted checkpoints and signed evaluation results in a restricted registry. Training jobs cannot query arbitrary originals or publish to serving workers.</p>
+<p>Schedule incremental batches by eligible volume, measured drift or an enterprise calendar. Bound training tokens, GPU-hours and storage per run. Pause jobs before they compete with retrieval or recognition. A completed run produces a candidate for review.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 28 / 36</span></footer></section>
+<section class="sheet" id="s26"><div class="content"><header><span><b>26</b>Open-source AI roadmap</span><a href="#contents">Contents ↑</a></header><h2>Learning permissions and data lineage</h2><p>Reading, extracting, reviewing and training are separate permissions. Training starts disabled. A records owner must authorise the purpose, permitted data classes, residency, time window, eligible users, retention and withdrawal process. Do not pool enterprise content into a shared base model.</p>
+<h3>From a correction to a reproducible example</h3>
+<p>For AGR-204 an officer corrects “60 days” to “at least 60 calendar days before renewal, in writing”. With approval, retain the minimum supporting clause and structured correction. Exclude signatures, names and the ambiguous initials. The original stays intact. Recheck eligibility at capture, dataset freeze, training and release.</p>
+<table>
+<thead>
+<tr>
+<th>Record</th>
+<th>Minimum lineage</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Record">Candidate example</td>
+<td data-label="Minimum lineage">Opaque revision and evidence IDs, content fingerprint, purpose grant, reviewer decision, permitted audience and expiry.</td>
+</tr>
+<tr>
+<td data-label="Record">Frozen dataset</td>
+<td data-label="Minimum lineage">Snapshot ID, ordered membership manifest, redaction and recognition versions, language, class, sampling weights and split assignment.</td>
+</tr>
+<tr>
+<td data-label="Record">Training run</td>
+<td data-label="Minimum lineage">Dataset hash, base checkpoint, tokenizer, recipe, seed, compute environment, consumed tokens, cost and output digest.</td>
+</tr>
+<tr>
+<td data-label="Record">Release</td>
+<td data-label="Minimum lineage">Base and adapter hashes, evaluation evidence, permitted tenant and audience, approvers, expiry and rollback release.</td>
+</tr>
+</tbody></table>
+<h3>Prevent leakage and honour withdrawal</h3>
+<p>Exclude secrets, unauthorised personal information and unreviewed model output. Filter malicious instructions and anomalous duplicate submissions. Split by related document family and time so near-identical revisions cannot appear in training and evaluation.</p>
+<p>Use a reverse index from revision to datasets, runs and releases. On withdrawal, stop new use, cancel affected jobs, quarantine affected adapters and route to a clean release. Remove permitted copies and rebuild from a clean ancestor where required. Deleting a training row does not erase learned parameters. Track retained copies and revalidation to closure.</p>
+<p>If a group’s access differs by individual document and a safe common training scope cannot be established, use permission-checked retrieval with the unmodified base model.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 29 / 36</span></footer></section>
+<section class="sheet" id="s27"><div class="content"><header><span><b>27</b>Open-source AI roadmap</span><a href="#contents">Contents ↑</a></header><h2>Learning roadmap and release gates</h2><p>Advance by measured benefit. The enterprise may remain at any stage. No model download, training run or deployment is part of this proposal.</p>
+<table>
+<thead>
+<tr>
+<th>Future stage</th>
+<th>Capability</th>
+<th>Evidence required to advance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Future stage">1 · Grounded baseline</td>
+<td data-label="Capability">Package the open-source model. Compare with keyword retrieval, structured rules and manual review.</td>
+<td data-label="Evidence required to advance">Correct evidence links, task accuracy, abstention, latency and compute cost on held-out examples.</td>
+</tr>
+<tr>
+<td data-label="Future stage">2 · Feedback in shadow mode</td>
+<td data-label="Capability">Collect permitted corrections and build versioned candidate datasets without changing responses.</td>
+<td data-label="Evidence required to advance">Reproduce dataset membership, test withdrawals and confirm independent evaluation splits.</td>
+</tr>
+<tr>
+<td data-label="Future stage">3 · Private adaptation</td>
+<td data-label="Capability">Train a tenant-specific adapter. Compare the incumbent and candidate using identical retrieved passages.</td>
+<td data-label="Evidence required to advance">Demonstrate improved field quality or lower review effort within cost, privacy and latency limits.</td>
+</tr>
+<tr>
+<td data-label="Future stage">4 · Recurring updates</td>
+<td data-label="Capability">Run scheduled or drift-triggered experiments, including continued pretraining where justified.</td>
+<td data-label="Evidence required to advance">Pass regression tests each time. Demonstrate rollback, clean rebuild and approval records.</td>
+</tr>
+</tbody></table>
+<h3>A release decision for the renewal workflow</h3>
+<p>Score the entire answer, including minimum or maximum, number, unit, timing, delivery condition and exact source. Track unsupported claims, appropriate abstentions, time to verify, wrong approvals and cost per accepted fact. Report results by language, document type, scan quality and business unit. A higher average cannot excuse a failure on a critical group.</p>
+<p>As an illustrative gate, require at least a 10% relative drop in review time at unchanged or better full-field accuracy. Test memorisation, poisoned documents, access changes and cross-tenant prompts. Block any observed unauthorised disclosure or incorrect critical citation. Record sample sizes and uncertainty.</p>
+<h3>Promotion and rollback</h3>
+<p>Require separate model and business approvals. Compare in shadow mode, then limit exposure to an approved pilot group. Monitor drift, corrections, token use and latency. On regression, restore the signed prior release, isolate affected facts for review and preserve historical evidence.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 30 / 36</span></footer></section>
+<section class="sheet" id="s28"><div class="content"><header><span><b>28</b>Core engine qualification</span><a href="#contents">Contents ↑</a></header><h2>Two workloads, one content engine</h2><p><strong>Product requirement</strong> · ContentDesk must surpass IBM FileNet Content Engine and IBM Content Manager OnDemand (CMOD) in their respective core workloads. Every required behaviour must survive replacement. The engine must then demonstrate measurable advantages over each installed baseline. Success in one workload cannot compensate for failure in the other.</p>
+<div class="flow"><div class="lane"><b>SOURCES</b><span>Working documents</span><span>Print streams</span><span>Archived reports</span></div><div class="lane"><b>INTAKE</b><span>Revision transaction</span><span>Report load</span><span>Source reconciliation</span></div><div class="lane"><b>ENGINE</b><span>Custody and identity</span><span>Access and retention</span><span>Verified delivery</span></div><div class="lane"><b>VIEWS</b><span>Case and folder</span><span>Statement and page</span><span>Shared evidence</span></div></div>
+
+<h3>Where the designs differ</h3>
+<p>An editable agreement needs reservations, version history, metadata changes and relationships. A nightly statement run needs deterministic splitting, control totals, page indexes and reproducible rendering. Use distinct intake and query paths above one custody model. Never require AI for either path.</p>
+<p>A service officer should be able to open a customer’s agreement and a particular monthly statement from one authorised view. Each retains its source identifier and policy. A link between them cannot extend access. A workflow can cite the agreement clause and the exact statement page together.</p>
+<h3>Define the comparison boundary</h3>
+<p>Start with IBM’s <a href="https://www.ibm.com/docs/en/content-cortex/5.7.0?topic=documents-content-platform-engine-classes">FileNet P8 5.7 class model</a> and <a href="https://www.ibm.com/docs/en/cmofm/10.5.0?topic=ondemand-concepts">CMOD for Multiplatforms 10.5 concepts</a> as documentation references. Confirm the actual editions, platforms, fix packs, options, clients and customisations before testing. Include mainframe-specific behaviour where deployed.</p>
+<p>Build a register of documented core behaviours and installed dependencies. Label each as unverified, equivalent, exceeded or blocked, with a test owner and evidence. Track optional products separately. No core capability may be silently removed from the comparison. All scores begin unverified.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 31 / 36</span></footer></section>
+<section class="sheet" id="s29"><div class="content"><header><span><b>29</b>Core engine qualification</span><a href="#contents">Contents ↑</a></header><h2>FileNet content services baseline</h2><p>The proposed engine must preserve the behaviour that applications depend on when they create, classify, edit, secure, search and retain records. Reconcile business outcomes and access decisions as well as object counts.</p>
+<table>
+<thead>
+<tr>
+<th>Capability to qualify</th>
+<th>ContentDesk design and decisive test</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Capability to qualify">Object stores and schemas</td>
+<td data-label="ContentDesk design and decisive test">A versioned schema registry maps source classes, inheritance, typed and multivalued properties, defaults, choice lists and custom objects. Round-trip values, constraints and class queries.</td>
+</tr>
+<tr>
+<td data-label="Capability to qualify">Versions and collaboration</td>
+<td data-label="ContentDesk design and decisive test">Model version series, private working copies, reservations, check-in, cancellation, major and minor versions, promotion and release pointers. Test competing writers and readers who may only see released content.</td>
+</tr>
+<tr>
+<td data-label="Capability to qualify">Compound content and filing</td>
+<td data-label="ContentDesk design and decisive test">Preserve ordered content elements, child relationships, independent security parents, multiple filings, unfiled objects and version-bound annotations. Move a folder and reopen an older compound document.</td>
+</tr>
+<tr>
+<td data-label="Capability to qualify">Access and lifecycle</td>
+<td data-label="ContentDesk design and decisive test">Translate class defaults, inherited grants, direct denies, templates and lifecycle transitions. Compare effective rights for each action before and after a refile, group change or hold.</td>
+</tr>
+<tr>
+<td data-label="Capability to qualify">Query and integration</td>
+<td data-label="ContentDesk design and decisive test">Replay structured predicates, full-text queries, saved searches, paging and supported client calls. Verify authorised results, sort order and documented consistency.</td>
+</tr>
+<tr>
+<td data-label="Capability to qualify">Events and operations</td>
+<td data-label="ContentDesk design and decisive test">Recreate synchronous validation, asynchronous subscriptions and resumable bulk sweeps. Reconcile audit sequences and external effects after retries.</td>
+</tr>
+</tbody></table>
+<h3>Preserve behaviour under change</h3>
+<p>Maintain separate working, current and released references. A checkout acquires a conditional reservation. Check-in validates the schema, reservation, policy and head together. Publish an immutable composition manifest with the exact elements and linked versions. Store metadata-only edits as audited events, preserving the historical decision context.</p>
+<p>Use IBM’s <a href="https://www.ibm.com/docs/en/content-cortex/5.7.0?topic=overview-document-versioning">versioning model</a>, <a href="https://www.ibm.com/docs/en/content-cortex/5.7.0?topic=overview-two-level-versioning">major and minor versions</a>, <a href="https://www.ibm.com/docs/en/content-cortex/5.7.0?topic=security-document-access-rights">document rights</a> and <a href="https://www.ibm.com/docs/en/content-cortex/5.7.0?topic=activity-subscribable-auditable-events">event catalogue</a> to seed the test inventory. Document every unsupported extension before cutover.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 32 / 36</span></footer></section>
+<section class="sheet" id="s30"><div class="content"><header><span><b>30</b>Core engine qualification</span><a href="#contents">Contents ↑</a></header><h2>CMOD report archive baseline</h2><p>Treat enterprise report management as a first-class engine workload. A bank may need one statement from a print run containing millions. The platform must distinguish the entire source stream, an individual statement and the pages presented to a particular user.</p>
+<table>
+<thead>
+<tr>
+<th>Capability to qualify</th>
+<th>ContentDesk design and decisive test</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Capability to qualify">Application definitions</td>
+<td data-label="ContentDesk design and decisive test">Version report layouts, code pages, carriage controls, indexing rules, compression, logical views and print settings. Replay old reports with their original definitions.</td>
+</tr>
+<tr>
+<td data-label="Capability to qualify">Application groups and folders</td>
+<td data-label="ContentDesk design and decisive test">Map shared fields, storage policies, folder search aliases and entitlements. Compare cross-application queries, date ranges, leading zeros and duplicate account numbers.</td>
+</tr>
+<tr>
+<td data-label="Capability to qualify">Report ingestion</td>
+<td data-label="ContentDesk design and decisive test">Support required Advanced Function Presentation (AFP), line data, PDF and supplied index files. Validate page groups, statement boundaries, totals and rejected input. Inventory other host formats separately.</td>
+</tr>
+<tr>
+<td data-label="Capability to qualify">Rendering resources</td>
+<td data-label="ContentDesk design and decisive test">Pin the required overlays, form and page definitions, page segments, font mappings and permitted resources. Test historical views and reprints after a template update.</td>
+</tr>
+<tr>
+<td data-label="Capability to qualify">High-volume retrieval</td>
+<td data-label="ContentDesk design and decisive test">Provide indexed statement lookup, page-range access, annotations, controlled reprint and export. Compare first authorised page, full delivery and cold restoration independently.</td>
+</tr>
+<tr>
+<td data-label="Capability to qualify">Archive operations</td>
+<td data-label="ContentDesk design and decisive test">Qualify cache migration, compression, expiration, holds, controlled unload, corrected reload and restart. Test a held statement within an otherwise expired batch.</td>
+</tr>
+</tbody></table>
+<h3>Native by design</h3>
+<p>Ship format parsers, deterministic indexing, resource resolution, verification and exception handling inside ContentDesk. Load searchable keys directly from approved fields or the source index. Invoke OCR only for regions that need it. Keep retained account identifiers as strings where formatting matters.</p>
+<p>IBM reference material covers <a href="https://www.ibm.com/docs/en/cmofm/10.5.0?topic=objects-applications">applications and logical views</a>, <a href="https://www.ibm.com/docs/en/cmofm/10.5.0?topic=concepts-application-group">application groups</a>, <a href="https://www.ibm.com/docs/en/cmofm/10.5.0?topic=data-indexing">indexing</a>, <a href="https://www.ibm.com/docs/en/cmofm/10.5.0?topic=client-adding-report">resource collection</a> and <a href="https://www.ibm.com/docs/en/cmofm/10.5.0?topic=storage-objects">storage objects</a>. Confirm the exact resource and rendering requirements for each source environment.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 33 / 36</span></footer></section>
+<section class="sheet" id="s31"><div class="content"><header><span><b>31</b>Core engine qualification</span><a href="#contents">Contents ↑</a></header><h2>Statement storage and retrieval</h2><p>A synthetic nightly run contains 10 million statements averaging three pages. A two-hour load window requires at least 1,389 statements and 4,167 pages per second before retries. At 100 kB per statement the payload is 1 TB, or about 1.11 Gbit/s. This is a separate sizing scenario from the 2 MB document model.</p>
+<h3>Commit a report without a giant transaction</h3>
+<ol>
+<li><strong>Receive.</strong> Reserve a run ID by tenant, source, report definition, business date and generation. Store and hash the exact stream and its resource bundle. Record expected totals and source signatures.</li>
+<li><strong>Partition.</strong> Scan safe record boundaries. Extract business keys and page ranges. Write independently verifiable compressed segments with bounded decompression and per-statement digests. Keep sensitive identifiers outside storage paths.</li>
+<li><strong>Index.</strong> Distribute entries by tenant, report family, keyed account token and date bucket. Map statement ID to generation, segment, offsets, pages, digest and resource version. Use a separate ordered index for authorised ranges.</li>
+<li><strong>Reconcile.</strong> Verify run totals, page continuity, amount controls where supplied, unique membership, index readiness and resource completeness. Seal partition manifests. Keep incomplete generations hidden.</li>
+<li><strong>Publish.</strong> Activate the sealed generation through one conditional catalogue pointer. Readers check the active generation and individual rights. A restart resumes incomplete partitions. A corrected run supersedes the earlier generation without rewriting its evidence.</li>
+</ol>
+<h3>Return only the authorised statement</h3>
+<p>Resolve account and period, verify the segment and statement, then render with the pinned resources. Verify a page rendition against its own manifest before display. A statement export requires a full verified statement. A whole-stream export requires separate authority and complete stream verification. A reconstructed PDF must be labelled as a rendition.</p>
+<p>Separate retention cohorts before packing. If one held statement prevents erasure of shared bytes, restrict access, record residual retention and follow approved preservation rules. Never represent a hidden row as physical erasure.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 34 / 36</span></footer></section>
+<section class="sheet" id="s32"><div class="content"><header><span><b>32</b>Core engine qualification</span><a href="#contents">Contents ↑</a></header><h2>What surpassing both requires</h2><p>Make replacement contingent on <strong>two independent passes</strong>. Run the core with generative AI disabled. Match protection, record distribution, cache state, concurrency, failure conditions, cost envelope and successful workload. Include all components needed to deliver equivalent outcomes.</p>
+<table>
+<thead>
+<tr>
+<th>Gate</th>
+<th>Proposed pass condition</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Gate">Mandatory parity for both</td>
+<td data-label="Proposed pass condition">Pass every core scenario and in-use integration contract. Reconcile all in-scope revisions, report members, pages, grants and holds. Zero silent omissions, unauthorised disclosures, wrong versions or lost protected acknowledgements.</td>
+</tr>
+<tr>
+<td data-label="Gate">Beyond FileNet</td>
+<td data-label="Proposed pass condition">At equal successful throughput, achieve at least 20% lower p99 verified retrieval latency during migration and at least 25% shorter verified recovery time. Preserve checkout, query and event behaviour.</td>
+</tr>
+<tr>
+<td data-label="Gate">Beyond CMOD</td>
+<td data-label="Proposed pass condition">Deliver at least 20% more fully reconciled statements per hour and at least 20% lower p99 time to the first authorised online page. Preserve report fidelity, complete delivery, reprint and archive restoration.</td>
+</tr>
+<tr>
+<td data-label="Gate">No hidden regression</td>
+<td data-label="Proposed pass condition">Neither workload may raise the error rate or total cost for the matched workload. Require no deterioration in other critical latency, recovery, retention or integrity measures.</td>
+</tr>
+<tr>
+<td data-label="Gate">Combined workload</td>
+<td data-label="Proposed pass condition">Sustain the agreed interactive peak during a nightly report load, migration and one-cell disruption. Both service classes must meet their own objectives.</td>
+</tr>
+</tbody></table>
+<h3>Run and publish a fair comparison</h3>
+<p>Instrument the same end-to-end boundary. If a baseline needs an external verifier, publish native timings and equivalent verified timings separately. Count bytes, logical records, pages and report runs independently. Include retries, abandoned work, archive restores, staffing and licensing.</p>
+<p>Pre-register datasets and thresholds. Repeat paired runs under cold and warm conditions, randomise run order and publish 95% confidence intervals. Require the improvement bound to clear the threshold. Treat missing evidence as unproven. Report individual failures even if fleet averages pass.</p>
+<p><strong>Current status</strong> · All comparison gates are open. The percentage improvements are proposed design targets. No benchmark has established superiority over either product.</p>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 35 / 36</span></footer></section>
+<section class="sheet" id="s33"><div class="content"><header><span><b>33</b>Decision record</span><a href="#contents">Contents ↑</a></header><h2>Decisions before implementation</h2><p><strong>Status</strong> · Proposed for review on 13 December 2026. The owners below are suggested roles. No capacity, platform commitment or funding has been approved through this document.</p>
+<table>
+<thead>
+<tr>
+<th>Decision and owner</th>
+<th>Recommendation and trade-off</th>
+<th>Revisit when</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="Decision and owner">A1 · Platform</td>
+<td data-label="Recommendation and trade-off">Regional cells isolate faults and allow incremental growth. A single global store simplifies routing but increases shared failure exposure.</td>
+<td data-label="Revisit when">Fleet operating cost or cross-cell access dominates.</td>
+</tr>
+<tr>
+<td data-label="Decision and owner">A2 · Content</td>
+<td data-label="Recommendation and trade-off">Immutable bytes and a separate catalogue enable independent scaling. A single transactional binary store simplifies atomicity. The proposed split needs reconciliation.</td>
+<td data-label="Revisit when">Orphan recovery or verification misses objectives.</td>
+</tr>
+<tr>
+<td data-label="Decision and owner">A3 · Reliability</td>
+<td data-label="Recommendation and trade-off">One writer per partition gives clear revision order. Active writers in several regions would require conflict rules for custody and holds.</td>
+<td data-label="Revisit when">Regional write availability outweighs added complexity.</td>
+</tr>
+<tr>
+<td data-label="Decision and owner">A4 · Product</td>
+<td data-label="Recommendation and trade-off">Native ETL and recognition provide one support boundary. External plug-ins would shift integration work to customers.</td>
+<td data-label="Revisit when">Language or format coverage falls short. Keep the native experience.</td>
+</tr>
+<tr>
+<td data-label="Decision and owner">A5 · Data</td>
+<td data-label="Recommendation and trade-off">Selective indexing and inference limit exposure and cost. Universal indexing offers broader discovery.</td>
+<td data-label="Revisit when">Coverage studies reveal material missed evidence.</td>
+</tr>
+<tr>
+<td data-label="Decision and owner">A6 · Records</td>
+<td data-label="Recommendation and trade-off">Full verification before release protects the exact original. Immediate unchecked streaming has lower initial latency.</td>
+<td data-label="Revisit when">Large-file demand requires more verified staging capacity.</td>
+</tr>
+<tr>
+<td data-label="Decision and owner">A7 · AI governance</td>
+<td data-label="Recommendation and trade-off">Ship an open-source base and offer private training. A hosted-only design reduces operations but limits control over learning and residency.</td>
+<td data-label="Revisit when">Private tuning fails to beat the retrieval baseline.</td>
+</tr>
+</tbody></table>
+<h3>Inputs required from the enterprise</h3>
+<ul>
+<li><strong>Records and security</strong> · Confirm retention triggers, permitted locations, key control, source authority, delegation and who may approve an export.</li>
+<li><strong>Operations</strong> · Provide inventory strata, version and size distributions, concurrent peaks, hot collections, outage tolerances and zero-loss classes.</li>
+<li><strong>Business and product</strong> · Select the first working-document and report workflows, supported languages and accessibility needs. Agree which fields need human sign-off and how uncertainty is displayed.</li>
+<li><strong>Finance and AI governance</strong> · Set cost ceilings, allowed models, processing boundaries and acceptable review workload.</li>
+</ul>
+<blockquote>
+<p><strong>Review outcome</strong> · Confirm both installed baselines, the recovery class, data boundaries and the pass criteria in section 32. A separate implementation decision would follow.</p>
+</blockquote>
+</div><footer><a href="#contents">ContentDesk &nbsp; / &nbsp; Architecture</a><span>Proposed &nbsp; · &nbsp; 36 / 36</span></footer></section></main></body></html>

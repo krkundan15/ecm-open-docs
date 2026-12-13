@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ContentDesk · Customer files</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+<aside id="rail">
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><path fill="#43aa9b" d="M2 7a4 4 0 0 1 4-4h10l5 5h9a4 4 0 0 1 4 4v15H2Z"/><path fill="#fff" d="M6 11h23v17H6z"/><path fill="#83e4c8" d="M2 17a3 3 0 0 1 3-3h27a3 3 0 0 1 3 3l-2 12a4 4 0 0 1-4 3H6a4 4 0 0 1-4-4Z"/></svg>ContentDesk</div>
+  <div class="eyebrow">Workspace</div>
+  <button class="nav current" id="files"><img src="/icons/folder-open.svg" alt="">Customer files</button>
+  <button class="nav" id="activity"><img src="/icons/history.svg" alt="">Recent activity</button>
+  <hr>
+  <div class="eyebrow">Customers</div>
+  <label class="find"><img src="/icons/search.svg" alt=""><input type="search" id="lookup" placeholder="Name or customer ID" aria-label="Find customer by name or ID"></label>
+  <nav id="customers"></nav>
+  <div class="spacer"></div>
+  <button id="storage" class="nav"><img src="/icons/database.svg" alt=""><span id="mode">Connecting…</span><i></i></button>
+  <div class="profile"><span class="avatar">JM</span><div>Jamie Morgan<small>Case officer</small></div></div>
+</aside>
+<button id="shade" aria-label="Close navigation" hidden></button>
+<main>
+  <header><button id="menu" aria-label="Customers and navigation"><img src="/icons/menu.svg" alt=""></button>
+    <span>Workspace</span><img src="/icons/chevron-right.svg" alt=""><strong id="crumb">Customer files</strong>
+    <span class="spacer"></span><span class="demo">Synthetic data</span><button id="help" aria-label="Help"><img src="/icons/circle-help.svg" alt=""></button>
+  </header>
+  <div class="page">
+    <div class="hero"><div id="identity"></div><button class="primary" id="upload"><img src="/icons/upload.svg" alt="">Upload document</button></div>
+    <section class="layout">
+      <section class="card library">
+        <div class="heading"><h2 id="heading">Documents</h2><span id="count"></span></div>
+        <div class="filters">
+          <label class="find"><img src="/icons/search.svg" alt=""><input type="search" id="query" placeholder="Search documents" aria-label="Search documents"></label>
+          <select aria-label="Document category" id="category"><option value="">All categories</option></select>
+        </div>
+        <div id="rows" aria-live="polite">Loading documents…</div>
+      </section>
+      <section id="details" class="card" aria-label="Document details"></section>
+    </section>
+  </div>
+</main>
+<dialog id="modal"></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

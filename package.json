@@ -1,0 +1,27 @@
+{
+  "name": "contentdesk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node apps/api/start.js",
+    "dev": "node --watch apps/api/start.js",
+    "test": "node --test",
+    "aws:check": "node scripts/aws.js check",
+    "aws:smoke": "node scripts/smoke.js",
+    "aws:deploy": "node scripts/aws.js deploy",
+    "start:aws": "node apps/api/start.js --aws",
+    "scale": "node scripts/scale.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "3.1189.0",
+    "@aws-sdk/client-s3": "3.1189.0",
+    "@aws-sdk/credential-providers": "3.1189.0",
+    "@aws-sdk/lib-dynamodb": "3.1189.0",
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "lucide-static": "1.90.0"
+  }
+}
