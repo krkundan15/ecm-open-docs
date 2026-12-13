@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
-<title>ContentDesk · Enterprise product vision</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>ContentDesk · Product vision, architecture and roadmap</title>
 <style>
 :root{--night:#092f32;--paper:#f8f7f1;--muted:#536361;--rule:#cdd5cd;--mint:#a3efd5;--teal:#096756;--gold:#ffd57d}
 *{box-sizing:border-box}
@@ -141,17 +141,69 @@ h1{font-size:44px}
 h2{font-size:29px}
 .panel{padding:16px}
 }
+/* Product page navigation and publication library */
+.hero{padding:36px 0 40px}
+.hero .art{max-height:330px}
+.hero h1{font-size:clamp(44px,4.9vw,68px)}
+header nav{gap:24px}
+.actions,.files,.resources{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px}
+.actions{margin-top:24px}
+.actions a{font-size:15px;font-weight:600}
+.actions .play{margin:0}
+.invite{background:#d9f3e9;color:var(--night)}
+.invite>div{max-width:1250px;padding:24px 48px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.invite h3{font:normal clamp(24px,2.2vw,33px)/1.15 Georgia,serif;letter-spacing:-.025em}
+.invite p{max-width:810px;font-size:15px;line-height:1.48}
+.invite a,.guide{color:white;background:var(--teal);font-size:15px;display:inline-block;font-weight:600;padding:12px 17px;text-decoration:none;border-radius:6px;white-space:nowrap}
+.invite a:hover,.guide:hover{background:var(--night)}
+#demo{padding-block:44px}
+.films,.guides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.films h2,.guides h2{font-size:clamp(31px,3vw,43px);margin:6px 0 19px}
+.films .eyebrow{display:flex;justify-content:space-between;align-items:baseline}
+.files,.resources{font-size:14px;font-weight:600;color:var(--teal);margin:16px 0 0;gap:8px 19px}
+.films video{border:1px solid #082f32}
+.files a.guide:hover{background:#082f32;color:white}.files a:hover,.resources a:hover,.phase:hover,.chapters a:hover{color:#054443;background:#d9f3e9}
+.guides{gap:50px;padding-block:50px;border-bottom:1px solid var(--rule)}
+.guides article{min-width:0}
+.guides p{color:var(--muted);font-size:16px;margin-bottom:20px}
+.guides .files{margin-top:0;margin-bottom:26px}
+.phase,.chapters a,details{border-top:1px solid var(--rule)}
+.phase,.chapters a{display:flex;align-items:center;gap:14px;padding:12px 0;text-decoration:none;font-size:15px;font-weight:600}
+.phase span,.chapters a span{font:14px Consolas,monospace;color:var(--teal)}
+.phase small{margin-left:auto;color:var(--muted);font-size:13px;font-weight:500;white-space:nowrap}
+summary{cursor:pointer;padding:14px 0;font-weight:600;font-size:16px}
+summary:hover{color:var(--teal)}
+.chapters a{font-weight:400;padding:9px 12px;background:#eef3ef}
+.resources{margin-top:22px}
+.guides :target{scroll-margin-top:22px}
+@media(max-width:920px){header nav{gap:15px}.invite>div{padding-inline:26px}.guides,.films{gap:24px}.phase{gap:7px}.actions{gap:14px}}
+@media(max-width:740px){
+header{flex-wrap:wrap;align-content:center;gap:10px;height:auto;padding-block:15px}
+header nav{width:100%;display:flex;gap:9px 15px;flex-wrap:wrap}
+header nav a:first-child,header nav a:nth-child(2){display:inline}
+.hero{padding:24px 0 16px;gap:18px}
+.hero p{font-size:16px}
+.hero .art{max-height:160px}
+.actions{gap:12px 20px;margin-top:18px}.actions a{font-size:14px}.actions .play{padding:11px 13px;text-align:center;flex-basis:100%}
+.stats{grid-template-columns:1fr 1.42fr 1fr}.stats .num{font-size:clamp(17px,5vw,22px)}
+.invite>div{display:block;padding:22px 20px}.invite a{margin-top:16px;font-size:14px}
+.films,.guides{grid-template-columns:1fr;gap:36px}
+.guides,.films,#demo{padding-block:32px}
+.files{gap:12px 16px}
+.phase{flex-wrap:wrap;font-size:14px}.phase small{font-size:12px}
+}
+@media print{.films video,.actions,header nav{display:none}.invite>div{padding:20px}.guides{display:block}.guides article{break-inside:avoid}}
 </style></head>
 <body>
 <div class="top">
 <header><div class="brand"><svg width="31" height="30" viewBox="0 0 36 36" aria-hidden="true"><path fill="#44ac99" d="M2 7a4 4 0 0 1 4-4h10l5 5h9a4 4 0 0 1 4 4v15H2Z"/><path fill="white" d="M6 11h23v17H6z"/><path fill="#93e9cb" d="M2 17a3 3 0 0 1 3-3h27a3 3 0 0 1 3 3l-2 12a4 4 0 0 1-4 3H6a4 4 0 0 1-4-4Z"/></svg>ContentDesk</div>
-<nav><a href="#pillars">Four pillars</a><a href="#work">Workflow</a><a href="#boundary">Policy</a><a href="#usage">Budget</a></nav></header>
+<nav aria-label="Explore ContentDesk"><a href="#demo">Videos</a><a href="#roadmap">Roadmap</a><a href="#architecture">Architecture</a><a href="#pillars">Pillars</a><a href="#work">Workflow</a><a href="#boundary">AI policy</a><a href="#usage">Budget</a></nav></header>
 <div class="intro">
 <div class="hero"><div>
 <div class="eyebrow">Enterprise product vision &nbsp; / &nbsp; Proposal</div>
 <h1>Ask a question.<br><em>See the evidence.</em></h1>
 <p>Get the business information you need from billions of files without leaving your workflow. Open the exact passage in the original document with one click.</p>
-<a class="play" href="#demo">▶ &nbsp; Watch the vision &nbsp; · &nbsp; 1 min 59 sec</a>
+<div class="actions"><a class="play" href="#demo">▶ &nbsp; Watch both presentations</a><a href="#roadmap">Roadmap ↓</a><a href="#architecture">Architecture ↓</a></div>
 </div>
 <svg class="art" role="img" aria-label="A verified version is selected from layers of enterprise records" viewBox="0 0 510 370">
 <defs>
@@ -173,16 +225,60 @@ h2{font-size:29px}
 </svg></div>
 <div class="stats"><div><span class="num">7–10B</span><small>Logical files targeted</small></div><div><span class="num">16.8–24 PB</span><small>At 2 MB per file plus 20% for versions</small></div><div><span class="num">0 tokens</span><small>For filing and exact retrieval</small></div></div>
 </div></div>
+<aside class="invite" id="collaborate" aria-labelledby="invite-title"><div>
+<div><h3 id="invite-title">Help shape the ContentDesk core engine</h3>
+<p>I’m looking for engineers with experience managing unstructured data at enterprise scale who share my commitment to open-source development. Join me in designing a secure engine that protects access, verifies document integrity and preserves an audit trail across billions of files.</p></div>
+<a href="https://github.com/krkundan15/ecm-open-docs/issues/new?title=ContentDesk%20collaboration">Introduce yourself on GitHub ↗</a>
+</div></aside>
 <main id="brief">
-<section id="demo" class="film">
-<div>
-<div class="eyebrow">Narrated concept demo</div>
-<h2>From a signed page to a verified answer.</h2>
-<p class="lede">Follow one renewal agreement as it enters the product, becomes searchable and supplies a fact that a reviewer can check.</p>
-<p class="note"><a href="ContentDesk-Vision.mp4">Open MP4 with voiceover and English captions</a></p>
-</div>
-<video controls playsinline preload="metadata" aria-label="ContentDesk narrated product vision" src="ContentDesk-Vision.mp4">Open ContentDesk-Vision.mp4 alongside this file.</video>
+<section id="demo" class="films" aria-label="Narrated presentations">
+<article>
+<div class="eyebrow">Business presentation <span>1:59</span></div>
+<h2>Product vision</h2>
+<video controls playsinline preload="metadata" poster="ContentDesk-Vision.jpg" aria-label="ContentDesk Vision presentation" src="ContentDesk-Vision.mp4"><track kind="captions" src="ContentDesk-Vision.vtt" srclang="en" label="English">Open ContentDesk-Vision.mp4 alongside this file.</video>
+<div class="files"><a href="ContentDesk-Vision.mp4" download>Download MP4</a><a href="ContentDesk-Vision.srt" download>Captions</a><a href="vision.md">Vision brief</a></div>
+</article>
+<article>
+<div class="eyebrow">Technical presentation <span>3:29</span></div>
+<h2>Core architecture</h2>
+<video controls playsinline preload="metadata" poster="ContentDesk-Architecture.jpg" aria-label="ContentDesk Architecture presentation" src="ContentDesk-Architecture.mp4"><track kind="captions" src="ContentDesk-Architecture.vtt" srclang="en" label="English">Open ContentDesk-Architecture.mp4 alongside this file.</video>
+<div class="files"><a href="ContentDesk-Architecture.mp4" download>Download MP4</a><a href="ContentDesk-Architecture.srt" download>Captions</a><a href="ContentDesk-Architecture-Slides.pdf">Presentation slides</a></div>
+</article>
 </section>
+<div class="guides">
+<article id="roadmap">
+<div class="eyebrow">Proposed plan &nbsp; / &nbsp; 9 phases</div>
+<h2>Product roadmap</h2>
+<p>Start with reliable storage and retrieval. Follow the first 90 days through to independent trials at seven and ten billion documents. Months run from project approval.</p>
+<div class="files"><a class="guide" href="ContentDesk-Roadmap.html">Open roadmap →</a><a href="ContentDesk-Roadmap.pdf">PDF · 15 pages</a><a href="ContentDesk-Roadmap.md">Markdown</a></div>
+<a class="phase" href="ContentDesk-Roadmap.html#p1"><span>01</span>Prove the content engine<small>Months 1–3</small></a>
+<a class="phase" href="ContentDesk-Roadmap.html#p2"><span>02</span>Manage documents and statements<small>Months 4–6</small></a>
+<a class="phase" href="ContentDesk-Roadmap.html#p3"><span>03</span>Move records in both directions<small>Months 7–9</small></a>
+<a class="phase" href="ContentDesk-Roadmap.html#p4"><span>04</span>Read print and handwriting<small>Months 10–12</small></a>
+<a class="phase" href="ContentDesk-Roadmap.html#p5"><span>05</span>Verify answers in the workflow<small>Months 13–15</small></a>
+<a class="phase" href="ContentDesk-Roadmap.html#p6"><span>06</span>Pilot one million objects<small>Months 16–18</small></a>
+<a class="phase" href="ContentDesk-Roadmap.html#p7"><span>07</span>Test capacity and recovery<small>Months 19–24</small></a>
+<a class="phase" href="ContentDesk-Roadmap.html#p8"><span>08</span>Compare both enterprise workloads<small>Months 25–30</small></a>
+<a class="phase" href="ContentDesk-Roadmap.html#p9"><span>09</span>Qualify 7B and 10B separately<small>Months 31+</small></a>
+<div class="resources"><a href="ContentDesk-Roadmap.html#pillars">Pillar dependencies</a><a href="ContentDesk-Roadmap.html#learning">Model learning</a><a href="ContentDesk-Roadmap.html#people">Resourcing</a><a href="ContentDesk-Roadmap.html#controls">Release decisions</a></div>
+</article>
+<article id="architecture">
+<div class="eyebrow">Design proposal &nbsp; / &nbsp; 33 chapters</div>
+<h2>Product architecture</h2>
+<p>Trace a signed agreement and a monthly statement through the proposed platform. Expand a topic to open any chapter of the architecture guide.</p>
+<div class="files"><a class="guide" href="ContentDesk-Architecture.html">Open architecture →</a><a href="ContentDesk-Architecture.pdf">PDF · 36 pages</a><a href="ContentDesk-Architecture.md">Markdown</a></div>
+<details><summary>Product and AWS deployment</summary><div class="chapters"><a href="ContentDesk-Architecture.html#s01"><span>01</span>The architecture decision</a><a href="ContentDesk-Architecture.html#s02"><span>02</span>How the pieces fit</a><a href="ContentDesk-Architecture.html#s03"><span>03</span>AWS deployment boundaries</a></div></details>
+<details><summary>Content engine and exact retrieval</summary><div class="chapters"><a href="ContentDesk-Architecture.html#s04"><span>04</span>Identity, custody and business time</a><a href="ContentDesk-Architecture.html#s05"><span>05</span>Partitioning the content engine</a><a href="ContentDesk-Architecture.html#s06"><span>06</span>Commit a managed revision</a><a href="ContentDesk-Architecture.html#s07"><span>07</span>Retrieve exactly what was cited</a><a href="ContentDesk-Architecture.html#s08"><span>08</span>Route, split and move cells</a></div></details>
+<details><summary>Native ETL, migration and exit</summary><div class="chapters"><a href="ContentDesk-Architecture.html#s09"><span>09</span>Native ETL and repository coexistence</a><a href="ContentDesk-Architecture.html#s10"><span>10</span>Reconciliation, cutover and exit</a></div></details>
+<details><summary>Recognition, evidence, UI, API and MCP</summary><div class="chapters"><a href="ContentDesk-Architecture.html#s11"><span>11</span>Native recognition and human correction</a><a href="ContentDesk-Architecture.html#s12"><span>12</span>Business search and evidence anchors</a><a href="ContentDesk-Architecture.html#s13"><span>13</span>Native interaction and review</a><a href="ContentDesk-Architecture.html#s14"><span>14</span>Shared API and MCP contracts</a></div></details>
+<details><summary>Security, permissions and audit</summary><div class="chapters"><a href="ContentDesk-Architecture.html#s15"><span>15</span>Enterprise control of model use</a><a href="ContentDesk-Architecture.html#s16"><span>16</span>Security, records and audit</a><a href="ContentDesk-Architecture.html#s17"><span>17</span>Reliable background processing</a></div></details>
+<details><summary>Capacity, migration and cost</summary><div class="chapters"><a href="ContentDesk-Architecture.html#s18"><span>18</span>Capacity at seven and ten billion</a><a href="ContentDesk-Architecture.html#s19"><span>19</span>Peak traffic and migration sizing</a><a href="ContentDesk-Architecture.html#s20"><span>20</span>Token limits and operating cost</a></div></details>
+<details><summary>Recovery, operations and testing</summary><div class="chapters"><a href="ContentDesk-Architecture.html#s21"><span>21</span>Recovery and continuity</a><a href="ContentDesk-Architecture.html#s22"><span>22</span>Service objectives and operations</a><a href="ContentDesk-Architecture.html#s23"><span>23</span>Proving the design</a></div></details>
+<details><summary>Open-source AI and continuous training</summary><div class="chapters"><a href="ContentDesk-Architecture.html#s24"><span>24</span>Built-in open-source AI</a><a href="ContentDesk-Architecture.html#s25"><span>25</span>Continuous training inside the enterprise</a><a href="ContentDesk-Architecture.html#s26"><span>26</span>Learning permissions and data lineage</a><a href="ContentDesk-Architecture.html#s27"><span>27</span>Learning roadmap and release gates</a></div></details>
+<details><summary>Document and report benchmarks</summary><div class="chapters"><a href="ContentDesk-Architecture.html#s28"><span>28</span>Two workloads, one content engine</a><a href="ContentDesk-Architecture.html#s29"><span>29</span>FileNet content services baseline</a><a href="ContentDesk-Architecture.html#s30"><span>30</span>CMOD report archive baseline</a><a href="ContentDesk-Architecture.html#s31"><span>31</span>Statement storage and retrieval</a><a href="ContentDesk-Architecture.html#s32"><span>32</span>What surpassing both requires</a><a href="ContentDesk-Architecture.html#s33"><span>33</span>Decisions before implementation</a></div></details>
+<div class="resources"><a href="ContentDesk-Pillars.svg">Pillar diagram</a><a href="ContentDesk-Architecture-Slides.pdf">16 slides</a><a href="architecture.md">Existing prototype</a><a href="scale.md">Scale assumptions</a></div>
+</article>
+</div>
 <section id="pillars">
 <div class="eyebrow">The product vision</div>
 <h2>Four business outcomes, one product.</h2>
@@ -360,8 +456,14 @@ h2{font-size:29px}
 <p class="note"><strong>Both workloads must pass.</strong> The core must surpass IBM FileNet Content Engine for document retrieval and recovery, and IBM Content Manager OnDemand for statement loading and first-page retrieval. Preserve access, integrity, history and rendering in both. See the <a href="ContentDesk-Architecture.html#s32">proposed acceptance tests</a>.</p>
 </section>
 </main>
-<footer><strong>ContentDesk · Product vision · 13 December 2026</strong><br>The current prototype supports synthetic filing, versions and verified retrieval. Enterprise controls, improved performance and billion-file capacity remain proposals to test.</footer>
+<footer><strong>ContentDesk · Product vision · 13 December 2026</strong> &nbsp; · &nbsp; <a href="https://github.com/krkundan15/ecm-open-docs">GitHub repository</a><br>The current prototype supports synthetic filing, versions and verified retrieval. Enterprise controls, improved performance and billion-file capacity remain proposals to test.</footer>
 <script>
+const videos = [...document.querySelectorAll('video')]
+for (const video of videos) {
+  video.addEventListener('play', () => {
+    for (const other of videos) if (other !== video) other.pause()
+  })
+}
 const byId = id => document.getElementById(id)
 const surfaces = [
   ['ContentDesk · Contract review','The reviewer can confirm, correct or flag the extracted field alongside the signed terms.',''],
