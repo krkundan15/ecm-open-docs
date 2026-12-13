@@ -1,4 +1,6 @@
-# ContentDesk
+# [ContentDesk](https://krkundan15.github.io/ecm-open-docs/vision.html)
+
+**[Explore the interactive product vision →](https://krkundan15.github.io/ecm-open-docs/vision.html)** &nbsp; · &nbsp; [Roadmap](https://krkundan15.github.io/ecm-open-docs/vision.html#roadmap) &nbsp; · &nbsp; [Architecture](https://krkundan15.github.io/ecm-open-docs/vision.html#architecture) &nbsp; · &nbsp; [Collaborate](https://krkundan15.github.io/ecm-open-docs/vision.html#collaborate)
 
 Watch how ContentDesk connects a business answer to the original document, then explore the engine behind it. **Unmute either video for narration.**
 
@@ -15,13 +17,13 @@ Watch how ContentDesk connects a business answer to the original document, then 
 >
 > [Introduce yourself on GitHub](https://github.com/krkundan15/ecm-open-docs/issues/new?title=ContentDesk%20collaboration) and share the area you’d like to contribute to.
 
-**Proposed development roadmap** · [Phases and milestones](docs/ContentDesk-Roadmap.html) · [Markdown](docs/ContentDesk-Roadmap.md) · [Printable PDF](docs/ContentDesk-Roadmap.pdf)
+**Proposed development roadmap** · [Phases and milestones](https://krkundan15.github.io/ecm-open-docs/ContentDesk-Roadmap.html) · [Markdown](docs/ContentDesk-Roadmap.md) · [Printable PDF](docs/ContentDesk-Roadmap.pdf)
 
-[Open the local presentation library](ContentDesk.html) · [Presentation slides](docs/ContentDesk-Architecture-Slides.pdf) · [Business and technology pillars](docs/ContentDesk-Pillars.svg)
+[Presentations](https://krkundan15.github.io/ecm-open-docs/vision.html#demo) · [Presentation slides](docs/ContentDesk-Architecture-Slides.pdf) · [Business and technology pillars](docs/ContentDesk-Pillars.svg)
 
-[Product vision](docs/vision.md) · [Interactive brief](docs/vision.html)
+[Product vision](docs/vision.md) · [Interactive brief](https://krkundan15.github.io/ecm-open-docs/vision.html)
 
-**Proposed enterprise architecture** · [Illustrated guide](docs/ContentDesk-Architecture.html) · [Markdown](docs/ContentDesk-Architecture.md) · [Printable PDF](docs/ContentDesk-Architecture.pdf)
+**Proposed enterprise architecture** · [Illustrated guide](https://krkundan15.github.io/ecm-open-docs/ContentDesk-Architecture.html) · [Markdown](docs/ContentDesk-Architecture.md) · [Printable PDF](docs/ContentDesk-Architecture.pdf)
 
 A case officer can find a customer, file a document and retrieve an exact revision without navigating folders. This repository implements the first workflow from the [shared product conversation](https://chatgpt.com/share/6b1db986-bed8-83ec-99ee-276acabfb025?no_universal_links=1). It includes a browser interface, a Node.js API, local and AWS storage, and repeatable tests.
 
