@@ -1,0 +1,2799 @@
+{
+  "modelSet": "14c58d00c7e298d14373726807f4aec3247400e48eb72a2e3c052294a92c109e",
+  "engine": "ContentDesk scan 1",
+  "pilot": false,
+  "records": [
+    {
+      "mode": "cursive",
+      "page": 1,
+      "variant": "joined pen",
+      "quality": "tilted",
+      "rows": [
+        "approve the amount",
+        "update the refund",
+        "cancel the request",
+        "",
+        "extend the notice",
+        "verify the order"
+      ],
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "90993e4498df9e3f8c5a1723ede68720633afa6ff23c2b7ecf211ae66ccd7229",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "approve the amount",
+          "readings": {
+            "PP-OCRv6": "approve the amount",
+            "TrOCR base": "appressive the amusement"
+          },
+          "box": [
+            65,
+            7,
+            564,
+            111
+          ],
+          "agreement": false
+        },
+        {
+          "value": "update the refund",
+          "readings": {
+            "PP-OCRv6": "update the refund",
+            "TrOCR base": "upedate the refined"
+          },
+          "box": [
+            27,
+            117,
+            529,
+            119
+          ],
+          "agreement": false
+        },
+        {
+          "value": "caneel the request",
+          "readings": {
+            "PP-OCRv6": "caneel the request",
+            "TrOCR base": "cameel the request"
+          },
+          "box": [
+            99,
+            252,
+            508,
+            104
+          ],
+          "agreement": false
+        },
+        {
+          "value": "extend the notiee",
+          "readings": {
+            "PP-OCRv6": "extend the notiee",
+            "TrOCR base": "extend the notice"
+          },
+          "box": [
+            45,
+            484,
+            482,
+            88
+          ],
+          "agreement": false
+        },
+        {
+          "value": "verify the order",
+          "readings": {
+            "PP-OCRv6": "verify the order",
+            "TrOCR base": "overify the order"
+          },
+          "box": [
+            104,
+            604,
+            455,
+            112
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 2,
+      "variant": "joined pen",
+      "quality": "faded",
+      "rows": [
+        "please confirm deposit",
+        "credit the transfer",
+        "",
+        "review the invoice",
+        "check the renewal",
+        "hold the payment"
+      ],
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "57d0ee889f1e05b4ae64ab09abb47fa65dfe6470defd071516472116a78658e5",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "please confirm deposit",
+          "readings": {
+            "PP-OCRv6": "please confirm deposit",
+            "TrOCR base": "spressive certifications sleepers it"
+          },
+          "box": [
+            8,
+            0,
+            644,
+            125
+          ],
+          "agreement": false
+        },
+        {
+          "value": "credit the transfer",
+          "readings": {
+            "PP-OCRv6": "credit the transfer",
+            "TrOCR base": "cuddett the transfer"
+          },
+          "box": [
+            48,
+            108,
+            525,
+            120
+          ],
+          "agreement": false
+        },
+        {
+          "value": "review the invoiee",
+          "readings": {
+            "PP-OCRv6": "review the invoiee",
+            "TrOCR base": "review three inmates"
+          },
+          "box": [
+            66,
+            374,
+            499,
+            80
+          ],
+          "agreement": false
+        },
+        {
+          "value": "cheek the renewal",
+          "readings": {
+            "PP-OCRv6": "cheek the renewal",
+            "TrOCR base": "check the reserves"
+          },
+          "box": [
+            42,
+            483,
+            516,
+            91
+          ],
+          "agreement": false
+        },
+        {
+          "value": "hold the payment",
+          "readings": {
+            "PP-OCRv6": "hold the payment",
+            "TrOCR base": "labeled three passengers event ."
+          },
+          "box": [
+            106,
+            604,
+            510,
+            113
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 3,
+      "variant": "joined pen",
+      "quality": "tilted",
+      "rows": [
+        "return the balance",
+        "",
+        "send the amount",
+        "approve the refund",
+        "update the request",
+        "cancel the notice"
+      ],
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "cf06990e84b0c35c8e381b18283cdc703aae5a529e7683e1d12a118520afbe1b",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "return the balanee",
+          "readings": {
+            "PP-OCRv6": "return the balanee",
+            "TrOCR base": "return the balance"
+          },
+          "box": [
+            44,
+            10,
+            514,
+            86
+          ],
+          "agreement": false
+        },
+        {
+          "value": "send the amount",
+          "readings": {
+            "PP-OCRv6": "send the amount",
+            "TrOCR base": "send the amount"
+          },
+          "box": [
+            82,
+            249,
+            464,
+            82
+          ],
+          "agreement": true
+        },
+        {
+          "value": "approve the refund",
+          "readings": {
+            "PP-OCRv6": "approve the refund",
+            "TrOCR base": "appearance the refumed"
+          },
+          "box": [
+            70,
+            366,
+            558,
+            113
+          ],
+          "agreement": false
+        },
+        {
+          "value": "update the request",
+          "readings": {
+            "PP-OCRv6": "update the request",
+            "TrOCR base": "update the request"
+          },
+          "box": [
+            70,
+            485,
+            541,
+            111
+          ],
+          "agreement": true
+        },
+        {
+          "value": "caneel the notiee",
+          "readings": {
+            "PP-OCRv6": "caneel the notiee",
+            "TrOCR base": "cameel the notice"
+          },
+          "box": [
+            96,
+            599,
+            486,
+            94
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 4,
+      "variant": "joined pen",
+      "quality": "faded",
+      "rows": [
+        "",
+        "extend the order",
+        "verify the deposit",
+        "please confirm transfer",
+        "credit the invoice",
+        "review the renewal"
+      ],
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "1a6279fbd5e2526df2ed2cd6e0b0045d963d755b247f92eb5741f264fd712a56",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "extend the order",
+          "readings": {
+            "PP-OCRv6": "extend the order",
+            "TrOCR base": "extressed the order"
+          },
+          "box": [
+            38,
+            131,
+            474,
+            86
+          ],
+          "agreement": false
+        },
+        {
+          "value": "verify the deposit",
+          "readings": {
+            "PP-OCRv6": "verify the deposit",
+            "TrOCR base": "swerrilla three deepnessist ."
+          },
+          "box": [
+            35,
+            240,
+            508,
+            123
+          ],
+          "agreement": false
+        },
+        {
+          "value": "please confirm transfer",
+          "readings": {
+            "PP-OCRv6": "please confirm transfer",
+            "TrOCR base": "palearase ceasefire transfer ."
+          },
+          "box": [
+            61,
+            360,
+            675,
+            124
+          ],
+          "agreement": false
+        },
+        {
+          "value": "credit the invoiee",
+          "readings": {
+            "PP-OCRv6": "credit the invoiee",
+            "TrOCR base": "creadit the injustice"
+          },
+          "box": [
+            47,
+            489,
+            477,
+            93
+          ],
+          "agreement": false
+        },
+        {
+          "value": "neview the nenewal",
+          "readings": {
+            "PP-OCRv6": "neview the nenewal",
+            "TrOCR base": "review . When the rehearsal"
+          },
+          "box": [
+            33,
+            591,
+            547,
+            104
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 5,
+      "variant": "Pristina",
+      "quality": "tilted",
+      "rows": [
+        "check the payment",
+        "hold the balance",
+        "return the amount",
+        "send the refund",
+        "approve the request",
+        ""
+      ],
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "55cfc7eb58efdddcea0a208e8b9f695c664e737a43985550cda9f08a6350d8cd",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "check the payment",
+          "readings": {
+            "PP-OCRv6": "check the payment",
+            "TrOCR base": "check the payment"
+          },
+          "box": [
+            99,
+            14,
+            376,
+            112
+          ],
+          "agreement": true
+        },
+        {
+          "value": "hold the balance",
+          "readings": {
+            "PP-OCRv6": "hold the balance",
+            "TrOCR base": "hold the balance"
+          },
+          "box": [
+            40,
+            138,
+            317,
+            79
+          ],
+          "agreement": true
+        },
+        {
+          "value": "return the amount",
+          "readings": {
+            "PP-OCRv6": "return the amount",
+            "TrOCR base": "return the amount"
+          },
+          "box": [
+            69,
+            263,
+            359,
+            75
+          ],
+          "agreement": true
+        },
+        {
+          "value": "send the refund",
+          "readings": {
+            "PP-OCRv6": "send the refund",
+            "TrOCR base": "send the refund"
+          },
+          "box": [
+            27,
+            378,
+            321,
+            94
+          ],
+          "agreement": true
+        },
+        {
+          "value": "approve the request",
+          "readings": {
+            "PP-OCRv6": "approve the request",
+            "TrOCR base": "approgressive the request"
+          },
+          "box": [
+            56,
+            498,
+            386,
+            111
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 6,
+      "variant": "Mistral",
+      "quality": "faded",
+      "rows": [
+        "update the notice",
+        "cancel the order",
+        "extend the deposit",
+        "verify the transfer",
+        "",
+        "please confirm invoice"
+      ],
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "60f14eeb63fb208729c7a218346d6156a447e77532c05925bca64bd920375243",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "update the notice",
+          "readings": {
+            "PP-OCRv6": "update the notice",
+            "TrOCR base": "expelled with the existence"
+          },
+          "box": [
+            85,
+            22,
+            337,
+            82
+          ],
+          "agreement": false
+        },
+        {
+          "value": "cancel the order",
+          "readings": {
+            "PP-OCRv6": "cancel the order",
+            "TrOCR base": "commercial the workers ."
+          },
+          "box": [
+            57,
+            146,
+            311,
+            62
+          ],
+          "agreement": false
+        },
+        {
+          "value": "extend the deposit",
+          "readings": {
+            "PP-OCRv6": "extend the deposit",
+            "TrOCR base": "extreme and the deepness"
+          },
+          "box": [
+            87,
+            269,
+            353,
+            82
+          ],
+          "agreement": false
+        },
+        {
+          "value": "verify the transfer",
+          "readings": {
+            "PP-OCRv6": "verify the transfer",
+            "TrOCR base": "exertifying the business offer"
+          },
+          "box": [
+            100,
+            380,
+            363,
+            87
+          ],
+          "agreement": false
+        },
+        {
+          "value": "please confirm invoice",
+          "readings": {
+            "PP-OCRv6": "please confirm invoice",
+            "TrOCR base": "gulence and a specific sense in America"
+          },
+          "box": [
+            100,
+            624,
+            440,
+            82
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 7,
+      "variant": "French Script MT",
+      "quality": "tilted",
+      "rows": [
+        "credit the renewal",
+        "review the payment",
+        "check the balance",
+        "",
+        "hold the amount",
+        "return the refund"
+      ],
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "21a537fd95bc863aac3e4c169747b0eb56c90928a6b43191310b509ed8d9e1c5",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "credit the renewal",
+          "readings": {
+            "PP-OCRv6": "credit the renewal",
+            "TrOCR base": "credil the renewal"
+          },
+          "box": [
+            49,
+            33,
+            300,
+            53
+          ],
+          "agreement": false
+        },
+        {
+          "value": "review the payment",
+          "readings": {
+            "PP-OCRv6": "review the payment",
+            "TrOCR base": "review the payment"
+          },
+          "box": [
+            44,
+            153,
+            330,
+            79
+          ],
+          "agreement": true
+        },
+        {
+          "value": "check the balance",
+          "readings": {
+            "PP-OCRv6": "check the balance",
+            "TrOCR base": "check the balance"
+          },
+          "box": [
+            98,
+            273,
+            301,
+            53
+          ],
+          "agreement": true
+        },
+        {
+          "value": "hold the amount",
+          "readings": {
+            "PP-OCRv6": "hold the amount",
+            "TrOCR base": "hold the amount"
+          },
+          "box": [
+            36,
+            514,
+            281,
+            53
+          ],
+          "agreement": true
+        },
+        {
+          "value": "return the refund",
+          "readings": {
+            "PP-OCRv6": "return the refund",
+            "TrOCR base": "return the refund"
+          },
+          "box": [
+            32,
+            629,
+            294,
+            75
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 8,
+      "variant": "Rage Italic",
+      "quality": "faded",
+      "rows": [
+        "send the request",
+        "approve the notice",
+        "",
+        "update the order",
+        "cancel the deposit",
+        "extend the transfer"
+      ],
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "fceca7191beca737eb29e337dd7e4178bb9fe1a3ed257a315dbec04453470089",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "send the request",
+          "readings": {
+            "PP-OCRv6": "send the request",
+            "TrOCR base": "seendittles to be"
+          },
+          "box": [
+            93,
+            24,
+            364,
+            81
+          ],
+          "agreement": false
+        },
+        {
+          "value": "approve the notice",
+          "readings": {
+            "PP-OCRv6": "approve the notice",
+            "TrOCR base": "suppearance the existence"
+          },
+          "box": [
+            56,
+            144,
+            399,
+            81
+          ],
+          "agreement": false
+        },
+        {
+          "value": "update the order",
+          "readings": {
+            "PP-OCRv6": "update the order",
+            "TrOCR base": "expediate the order"
+          },
+          "box": [
+            35,
+            390,
+            361,
+            75
+          ],
+          "agreement": false
+        },
+        {
+          "value": "cancel the deposit",
+          "readings": {
+            "PP-OCRv6": "cancel the deposit",
+            "TrOCR base": "commercial three degrees ."
+          },
+          "box": [
+            49,
+            501,
+            394,
+            79
+          ],
+          "agreement": false
+        },
+        {
+          "value": "extend the transfer",
+          "readings": {
+            "PP-OCRv6": "extend the transfer",
+            "TrOCR base": "sentenced the transfer"
+          },
+          "box": [
+            67,
+            615,
+            409,
+            85
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 1,
+      "variant": "free pen",
+      "quality": "tilted",
+      "rows": [
+        "002278",
+        "033868",
+        "079336",
+        "",
+        "138682",
+        "211906"
+      ],
+      "pdf": "12584b64cf97e4c9e3796090b7e39d9abb0a5469b11c965717181a5a0f83aab7",
+      "png": "853384fcdc761b4c79679cc7381bcfc12de174b5bab8fd0b7a8aad80ad789b6e",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "002278",
+          "readings": {
+            "PP-OCRv6": "002278",
+            "MNIST CNN": "002278"
+          },
+          "box": [
+            65,
+            25,
+            245,
+            76
+          ],
+          "agreement": true
+        },
+        {
+          "value": "033868",
+          "readings": {
+            "PP-OCRv6": "033868",
+            "MNIST CNN": ""
+          },
+          "box": [
+            112,
+            141,
+            237,
+            73
+          ],
+          "agreement": false
+        },
+        {
+          "value": "079336",
+          "readings": {
+            "PP-OCRv6": "079336",
+            "MNIST CNN": "079336"
+          },
+          "box": [
+            16,
+            258,
+            252,
+            79
+          ],
+          "agreement": true
+        },
+        {
+          "value": "138682",
+          "readings": {
+            "PP-OCRv6": "138682",
+            "MNIST CNN": "138682"
+          },
+          "box": [
+            21,
+            499,
+            242,
+            74
+          ],
+          "agreement": true
+        },
+        {
+          "value": "211906",
+          "readings": {
+            "PP-OCRv6": "211906",
+            "MNIST CNN": ""
+          },
+          "box": [
+            92,
+            624,
+            228,
+            72
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 2,
+      "variant": "free pen",
+      "quality": "faded",
+      "rows": [
+        "299008",
+        "399988",
+        "",
+        "514846",
+        "643582",
+        "786196"
+      ],
+      "pdf": "12584b64cf97e4c9e3796090b7e39d9abb0a5469b11c965717181a5a0f83aab7",
+      "png": "57d17f876d30fe3afc24e6f97b9709122fa199c2887a0de5d6dbd480d61b3868",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "299008",
+          "readings": {
+            "PP-OCRv6": "299008",
+            "MNIST CNN": "299008"
+          },
+          "box": [
+            40,
+            22,
+            236,
+            74
+          ],
+          "agreement": true
+        },
+        {
+          "value": "399988",
+          "readings": {
+            "PP-OCRv6": "399988",
+            "MNIST CNN": ""
+          },
+          "box": [
+            100,
+            143,
+            226,
+            72
+          ],
+          "agreement": false
+        },
+        {
+          "value": "514846",
+          "readings": {
+            "PP-OCRv6": "514846",
+            "MNIST CNN": "514846"
+          },
+          "box": [
+            50,
+            383,
+            240,
+            69
+          ],
+          "agreement": true
+        },
+        {
+          "value": "643582",
+          "readings": {
+            "PP-OCRv6": "643582",
+            "MNIST CNN": "643582"
+          },
+          "box": [
+            106,
+            502,
+            236,
+            74
+          ],
+          "agreement": true
+        },
+        {
+          "value": "786196",
+          "readings": {
+            "PP-OCRv6": "786196",
+            "MNIST CNN": "786196"
+          },
+          "box": [
+            60,
+            623,
+            223,
+            79
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 3,
+      "variant": "free pen",
+      "quality": "tilted",
+      "rows": [
+        "942688",
+        "",
+        "113058",
+        "297306",
+        "495432",
+        "707436"
+      ],
+      "pdf": "12584b64cf97e4c9e3796090b7e39d9abb0a5469b11c965717181a5a0f83aab7",
+      "png": "5e01b2d4fbfd261fe82b63f2464cdf56f02bc1f1ef5407c96a1fdc6249ed2826",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "942688",
+          "readings": {
+            "PP-OCRv6": "942688",
+            "MNIST CNN": "94288"
+          },
+          "box": [
+            84,
+            27,
+            222,
+            69
+          ],
+          "agreement": false
+        },
+        {
+          "value": "113058",
+          "readings": {
+            "PP-OCRv6": "113058",
+            "MNIST CNN": ""
+          },
+          "box": [
+            96,
+            265,
+            235,
+            67
+          ],
+          "agreement": false
+        },
+        {
+          "value": "297306",
+          "readings": {
+            "PP-OCRv6": "297306",
+            "MNIST CNN": "297306"
+          },
+          "box": [
+            77,
+            377,
+            229,
+            80
+          ],
+          "agreement": true
+        },
+        {
+          "value": "495432",
+          "readings": {
+            "PP-OCRv6": "495432",
+            "MNIST CNN": "48432"
+          },
+          "box": [
+            28,
+            498,
+            245,
+            76
+          ],
+          "agreement": false
+        },
+        {
+          "value": "707436",
+          "readings": {
+            "PP-OCRv6": "707436",
+            "MNIST CNN": "707436"
+          },
+          "box": [
+            60,
+            623,
+            218,
+            72
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 4,
+      "variant": "free pen",
+      "quality": "faded",
+      "rows": [
+        "",
+        "933318",
+        "173078",
+        "426716",
+        "694232",
+        "275626"
+      ],
+      "pdf": "12584b64cf97e4c9e3796090b7e39d9abb0a5469b11c965717181a5a0f83aab7",
+      "png": "dee833ecde2236ee15e5dd58b2bea37c3865beb994ccc81d9f32d510f969459e",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "933318",
+          "readings": {
+            "PP-OCRv6": "933318",
+            "MNIST CNN": "933318"
+          },
+          "box": [
+            102,
+            145,
+            235,
+            76
+          ],
+          "agreement": true
+        },
+        {
+          "value": "173078",
+          "readings": {
+            "PP-OCRv6": "173078",
+            "MNIST CNN": "173078"
+          },
+          "box": [
+            68,
+            267,
+            234,
+            75
+          ],
+          "agreement": true
+        },
+        {
+          "value": "426716",
+          "readings": {
+            "PP-OCRv6": "426716",
+            "MNIST CNN": "426716"
+          },
+          "box": [
+            82,
+            381,
+            233,
+            82
+          ],
+          "agreement": true
+        },
+        {
+          "value": "",
+          "readings": {
+            "PP-OCRv6": "6 9423 2",
+            "MNIST CNN": ""
+          },
+          "box": [
+            32,
+            498,
+            238,
+            79
+          ],
+          "agreement": false
+        },
+        {
+          "value": "275626",
+          "readings": {
+            "PP-OCRv6": "275626",
+            "MNIST CNN": ""
+          },
+          "box": [
+            51,
+            624,
+            240,
+            72
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 5,
+      "variant": "free pen",
+      "quality": "tilted",
+      "rows": [
+        "570898",
+        "880048",
+        "203076",
+        "539982",
+        "890766",
+        ""
+      ],
+      "pdf": "12584b64cf97e4c9e3796090b7e39d9abb0a5469b11c965717181a5a0f83aab7",
+      "png": "93c0ec9f49d7bae5eea55a5d21552a4ade018025e1c98e734c22e84bfccdbae5",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "570898",
+          "readings": {
+            "PP-OCRv6": "570898",
+            "MNIST CNN": ""
+          },
+          "box": [
+            101,
+            23,
+            227,
+            69
+          ],
+          "agreement": false
+        },
+        {
+          "value": "880048",
+          "readings": {
+            "PP-OCRv6": "880048",
+            "MNIST CNN": "88000"
+          },
+          "box": [
+            44,
+            144,
+            226,
+            73
+          ],
+          "agreement": false
+        },
+        {
+          "value": "203076",
+          "readings": {
+            "PP-OCRv6": "203076",
+            "MNIST CNN": ""
+          },
+          "box": [
+            56,
+            265,
+            239,
+            75
+          ],
+          "agreement": false
+        },
+        {
+          "value": "539982",
+          "readings": {
+            "PP-OCRv6": "539982",
+            "MNIST CNN": "539982"
+          },
+          "box": [
+            95,
+            379,
+            255,
+            79
+          ],
+          "agreement": true
+        },
+        {
+          "value": "890766",
+          "readings": {
+            "PP-OCRv6": "890766",
+            "MNIST CNN": ""
+          },
+          "box": [
+            97,
+            503,
+            233,
+            69
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 6,
+      "variant": "free pen",
+      "quality": "faded",
+      "rows": [
+        "255428",
+        "633968",
+        "326386",
+        "732682",
+        "",
+        "152856"
+      ],
+      "pdf": "12584b64cf97e4c9e3796090b7e39d9abb0a5469b11c965717181a5a0f83aab7",
+      "png": "3d0dc1a3bc7e58e58bb66b6963ebfd174ce5498125e8cf53527bad526348fc56",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "255428",
+          "readings": {
+            "PP-OCRv6": "255428",
+            "MNIST CNN": ""
+          },
+          "box": [
+            97,
+            23,
+            237,
+            80
+          ],
+          "agreement": false
+        },
+        {
+          "value": "633968",
+          "readings": {
+            "PP-OCRv6": "633968",
+            "MNIST CNN": "63368"
+          },
+          "box": [
+            18,
+            141,
+            230,
+            75
+          ],
+          "agreement": false
+        },
+        {
+          "value": "326386",
+          "readings": {
+            "PP-OCRv6": "326386",
+            "MNIST CNN": "36386"
+          },
+          "box": [
+            101,
+            262,
+            231,
+            76
+          ],
+          "agreement": false
+        },
+        {
+          "value": "",
+          "readings": {
+            "PP-OCRv6": "73 26 82",
+            "MNIST CNN": ""
+          },
+          "box": [
+            34,
+            379,
+            244,
+            73
+          ],
+          "agreement": false
+        },
+        {
+          "value": "152856",
+          "readings": {
+            "PP-OCRv6": "152856",
+            "MNIST CNN": "15286"
+          },
+          "box": [
+            107,
+            617,
+            244,
+            81
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 7,
+      "variant": "free pen",
+      "quality": "tilted",
+      "rows": [
+        "586908",
+        "034838",
+        "496646",
+        "",
+        "272332",
+        "761896"
+      ],
+      "pdf": "12584b64cf97e4c9e3796090b7e39d9abb0a5469b11c965717181a5a0f83aab7",
+      "png": "2e7fef4520165be26f64bbed66e87e46296b4a259a6ab677099128a549d17f82",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "586908",
+          "readings": {
+            "PP-OCRv6": "586908",
+            "MNIST CNN": "586908"
+          },
+          "box": [
+            92,
+            23,
+            236,
+            73
+          ],
+          "agreement": true
+        },
+        {
+          "value": "034838",
+          "readings": {
+            "PP-OCRv6": "034838",
+            "MNIST CNN": "034838"
+          },
+          "box": [
+            66,
+            145,
+            239,
+            75
+          ],
+          "agreement": true
+        },
+        {
+          "value": "496646",
+          "readings": {
+            "PP-OCRv6": "496646",
+            "MNIST CNN": "496646"
+          },
+          "box": [
+            96,
+            265,
+            241,
+            76
+          ],
+          "agreement": true
+        },
+        {
+          "value": "272332",
+          "readings": {
+            "PP-OCRv6": "272332",
+            "MNIST CNN": "27202"
+          },
+          "box": [
+            18,
+            501,
+            246,
+            80
+          ],
+          "agreement": false
+        },
+        {
+          "value": "761896",
+          "readings": {
+            "PP-OCRv6": "761896",
+            "MNIST CNN": "761896"
+          },
+          "box": [
+            52,
+            624,
+            235,
+            68
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 8,
+      "variant": "free pen",
+      "quality": "faded",
+      "rows": [
+        "265338",
+        "782658",
+        "",
+        "313856",
+        "158932",
+        "717886"
+      ],
+      "pdf": "12584b64cf97e4c9e3796090b7e39d9abb0a5469b11c965717181a5a0f83aab7",
+      "png": "720f7653e3a027f960cd382aba991cf67c9c604fc6d28cb8c624708a4dca3177",
+      "height": 720,
+      "columns": 1,
+      "width": 960,
+      "fields": [
+        {
+          "value": "265338",
+          "readings": {
+            "PP-OCRv6": "265338",
+            "MNIST CNN": ""
+          },
+          "box": [
+            76,
+            15,
+            243,
+            80
+          ],
+          "agreement": false
+        },
+        {
+          "value": "782658",
+          "readings": {
+            "PP-OCRv6": "782658",
+            "MNIST CNN": ""
+          },
+          "box": [
+            24,
+            141,
+            232,
+            74
+          ],
+          "agreement": false
+        },
+        {
+          "value": "313856",
+          "readings": {
+            "PP-OCRv6": "313856",
+            "MNIST CNN": ""
+          },
+          "box": [
+            72,
+            384,
+            231,
+            79
+          ],
+          "agreement": false
+        },
+        {
+          "value": "",
+          "readings": {
+            "PP-OCRv6": "158 932",
+            "MNIST CNN": ""
+          },
+          "box": [
+            60,
+            503,
+            228,
+            72
+          ],
+          "agreement": false
+        },
+        {
+          "value": "717886",
+          "readings": {
+            "PP-OCRv6": "71 7886",
+            "MNIST CNN": "717886"
+          },
+          "box": [
+            26,
+            618,
+            239,
+            79
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 1,
+      "variant": "table",
+      "quality": "tilted",
+      "rows": [
+        "Charge 000 (incl. GST)",
+        "AUD 00083.00",
+        "Charge 001 (incl. GST)",
+        "AUD 01253.13",
+        "Charge 002 (incl. GST)",
+        "AUD 02937.26",
+        "",
+        "",
+        "Charge 003 (incl. GST)",
+        "AUD 05135.39",
+        "Charge 004 (incl. GST)",
+        "AUD 07847.52"
+      ],
+      "pdf": "229ab8615b75c0ebb92aeb608f8b9123f101a3a83e979b137a013135f43eba50",
+      "png": "4650802e72ec958379753eaf468dc605bc8026fe6a8b7ba7f022b3f13bc9b86b",
+      "height": 720,
+      "columns": 2,
+      "width": 960,
+      "fields": [
+        {
+          "value": "Charge 000 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 000 (incl. GST)",
+            "Tesseract": "Charge 000 (incl. GST)"
+          },
+          "box": [
+            22,
+            49,
+            310,
+            47
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 00083.00",
+          "readings": {
+            "PP-OCRv6": "AUD 00083.00",
+            "Tesseract": "AUD 00083.00"
+          },
+          "box": [
+            524,
+            60,
+            199,
+            39
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 01253.13",
+          "readings": {
+            "PP-OCRv6": "AUD 01253.13",
+            "Tesseract": "AUD 01253.13"
+          },
+          "box": [
+            524,
+            162,
+            198,
+            37
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 001 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 001 (incl. GST)",
+            "Tesseract": "Charge 001 (incl. GST)"
+          },
+          "box": [
+            23,
+            165,
+            308,
+            44
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 02937.26",
+          "readings": {
+            "PP-OCRv6": "AUD 02937.26",
+            "Tesseract": "AUD 02937.26"
+          },
+          "box": [
+            525,
+            286,
+            197,
+            35
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 002 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 002 (incl. GST)",
+            "Tesseract": "Charge 002 (incl. GST)"
+          },
+          "box": [
+            24,
+            288,
+            306,
+            40
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 003 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 003 (incl. GST)",
+            "Tesseract": "Charge 003 (incl. GST)"
+          },
+          "box": [
+            24,
+            530,
+            307,
+            42
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 05135.39",
+          "readings": {
+            "PP-OCRv6": "AUD 05135.39",
+            "Tesseract": "AUD 05135.39"
+          },
+          "box": [
+            525,
+            536,
+            197,
+            36
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 07847.52",
+          "readings": {
+            "PP-OCRv6": "AUD 07847.52",
+            "Tesseract": "AUD 07847.52"
+          },
+          "box": [
+            523,
+            635,
+            201,
+            40
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 004 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 004 (incl. GST)",
+            "Tesseract": "Charge 004 (incl. GST)"
+          },
+          "box": [
+            22,
+            641,
+            311,
+            50
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 2,
+      "variant": "table",
+      "quality": "faded",
+      "rows": [
+        "Charge 005 (incl. GST)",
+        "AUD 11073.65",
+        "Charge 006 (incl. GST)",
+        "AUD 14813.78",
+        "",
+        "",
+        "Charge 007 (incl. GST)",
+        "AUD 19067.91",
+        "Charge 008 (incl. GST)",
+        "AUD 23835.04",
+        "Charge 009 (incl. GST)",
+        "AUD 29117.17"
+      ],
+      "pdf": "229ab8615b75c0ebb92aeb608f8b9123f101a3a83e979b137a013135f43eba50",
+      "png": "cfd44ba615e8802862e2fa89e705ecafe7974e21259a90b90feaad54450d7199",
+      "height": 720,
+      "columns": 2,
+      "width": 960,
+      "fields": [
+        {
+          "value": "Charge 005 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 005 (incl. GST)",
+            "Tesseract": "Charge 005 (incl. GST)"
+          },
+          "box": [
+            21,
+            44,
+            288,
+            47
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 11073.65",
+          "readings": {
+            "PP-OCRv6": "AUD 11073.65",
+            "Tesseract": "AUD 11073.65"
+          },
+          "box": [
+            521,
+            44,
+            194,
+            42
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 006 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 006 (incl. GST)",
+            "Tesseract": "Charge 006 (incl. GST)"
+          },
+          "box": [
+            20,
+            166,
+            290,
+            50
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 14813.78",
+          "readings": {
+            "PP-OCRv6": "AUD 14813.78",
+            "Tesseract": "AUD 14813.78"
+          },
+          "box": [
+            522,
+            175,
+            194,
+            43
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 007 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 007 (incl. GST)",
+            "Tesseract": "Charge 007 (incl. GST)"
+          },
+          "box": [
+            20,
+            405,
+            290,
+            52
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 19067.91",
+          "readings": {
+            "PP-OCRv6": "AUD 19067.91",
+            "Tesseract": "AUD 19067.91"
+          },
+          "box": [
+            521,
+            416,
+            194,
+            44
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 23835.04",
+          "readings": {
+            "PP-OCRv6": "AUD 23835.04",
+            "Tesseract": "AUD 23835.04"
+          },
+          "box": [
+            519,
+            504,
+            198,
+            50
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 008 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 008 (incl. GST)",
+            "Tesseract": "Charge 008 (incl. GST)"
+          },
+          "box": [
+            18,
+            514,
+            294,
+            59
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 29117.17",
+          "readings": {
+            "PP-OCRv6": "AUD 29117.17",
+            "Tesseract": "AUD 29117.17"
+          },
+          "box": [
+            520,
+            629,
+            195,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 009 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 009 (incl. GST)",
+            "Tesseract": "Charge 009 (incl. GST)"
+          },
+          "box": [
+            18,
+            636,
+            294,
+            57
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 3,
+      "variant": "table",
+      "quality": "tilted",
+      "rows": [
+        "Charge 010 (incl. GST)",
+        "AUD 34913.30",
+        "",
+        "",
+        "Charge 011 (incl. GST)",
+        "AUD 41223.43",
+        "Charge 012 (incl. GST)",
+        "AUD 48047.56",
+        "Charge 013 (incl. GST)",
+        "AUD 55385.69",
+        "Charge 014 (incl. GST)",
+        "AUD 63237.82"
+      ],
+      "pdf": "229ab8615b75c0ebb92aeb608f8b9123f101a3a83e979b137a013135f43eba50",
+      "png": "09b1d59882acf045105a0c9e768d85d8d448febbd90034a57b4bb46bd7d66dae",
+      "height": 720,
+      "columns": 2,
+      "width": 960,
+      "fields": [
+        {
+          "value": "AUD 34913.30",
+          "readings": {
+            "PP-OCRv6": "AUD 34913.30",
+            "Tesseract": "AUD 34913.30"
+          },
+          "box": [
+            523,
+            37,
+            179,
+            38
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 010 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 010 (incl. GST)",
+            "Tesseract": "Charge 010 (incl. GST)"
+          },
+          "box": [
+            23,
+            44,
+            267,
+            44
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 41223.43",
+          "readings": {
+            "PP-OCRv6": "AUD 41223.43",
+            "Tesseract": "AUD 41223.43"
+          },
+          "box": [
+            523,
+            276,
+            179,
+            38
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 011 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 011 (incl. GST)",
+            "Tesseract": "Charge 011 (incl. GST)"
+          },
+          "box": [
+            22,
+            283,
+            268,
+            46
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 48047.56",
+          "readings": {
+            "PP-OCRv6": "AUD 48047.56",
+            "Tesseract": "AUD 48047.56"
+          },
+          "box": [
+            524,
+            407,
+            178,
+            34
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 012 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 012 (incl. GST)",
+            "Tesseract": "Charge 012 (incl. GST)"
+          },
+          "box": [
+            24,
+            409,
+            265,
+            39
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 55385.69",
+          "readings": {
+            "PP-OCRv6": "AUD 55385.69",
+            "Tesseract": "AUD 55385.69"
+          },
+          "box": [
+            524,
+            516,
+            178,
+            39
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 013 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 013 (incl. GST)",
+            "Tesseract": "Charge 013 (incl. GST)"
+          },
+          "box": [
+            22,
+            524,
+            268,
+            45
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 63237.82",
+          "readings": {
+            "PP-OCRv6": "AUD 63237.82",
+            "Tesseract": "AUD 63237.82"
+          },
+          "box": [
+            525,
+            642,
+            176,
+            35
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 014 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 014 (incl. GST)",
+            "Tesseract": "Charge 014 (incl. GST)"
+          },
+          "box": [
+            23,
+            646,
+            267,
+            43
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 4,
+      "variant": "table",
+      "quality": "faded",
+      "rows": [
+        "",
+        "",
+        "Charge 015 (incl. GST)",
+        "AUD 71603.95",
+        "Charge 016 (incl. GST)",
+        "AUD 80483.08",
+        "Charge 017 (incl. GST)",
+        "AUD 89877.21",
+        "Charge 018 (incl. GST)",
+        "AUD 99785.34",
+        "Charge 019 (incl. GST)",
+        "AUD 10207.47"
+      ],
+      "pdf": "229ab8615b75c0ebb92aeb608f8b9123f101a3a83e979b137a013135f43eba50",
+      "png": "d48dcdad269108d174969bf4b67e7117692eeaeac6f1568fa0db9149a4bf21e6",
+      "height": 720,
+      "columns": 2,
+      "width": 960,
+      "fields": [
+        {
+          "value": "Charge 015 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 015 (incl. GST)",
+            "Tesseract": "Charge 015 (incl. GST)"
+          },
+          "box": [
+            20,
+            159,
+            305,
+            52
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 71603.95",
+          "readings": {
+            "PP-OCRv6": "AUD 71603.95",
+            "Tesseract": "AUD 71603.95"
+          },
+          "box": [
+            519,
+            159,
+            205,
+            50
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 016 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 016 (incl. GST)",
+            "Tesseract": "Charge 016 (incl. GST)"
+          },
+          "box": [
+            20,
+            281,
+            305,
+            51
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 80483.08",
+          "readings": {
+            "PP-OCRv6": "AUD 80483.08",
+            "Tesseract": "AUD 80483.08"
+          },
+          "box": [
+            520,
+            282,
+            214,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 017 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 017 (incl. GST)",
+            "Tesseract": "Charge 017 (incl. GST)"
+          },
+          "box": [
+            21,
+            405,
+            302,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 89877.21",
+          "readings": {
+            "PP-OCRv6": "AUD 89877.21",
+            "Tesseract": "AUD 89877.21"
+          },
+          "box": [
+            518,
+            410,
+            206,
+            53
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 018 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 018 (incl. GST)",
+            "Tesseract": "Charge 018 (incl. GST)"
+          },
+          "box": [
+            20,
+            524,
+            306,
+            51
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 99785.34",
+          "readings": {
+            "PP-OCRv6": "AUD 99785.34",
+            "Tesseract": "AUD 99785.34"
+          },
+          "box": [
+            518,
+            531,
+            210,
+            56
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 10207.47",
+          "readings": {
+            "PP-OCRv6": "AUD 10207.47",
+            "Tesseract": "AUD 10207.47"
+          },
+          "box": [
+            519,
+            635,
+            205,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 019 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 019 (incl. GST)",
+            "Tesseract": "Charge 019 (incl. GST)"
+          },
+          "box": [
+            19,
+            637,
+            307,
+            55
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 5,
+      "variant": "table",
+      "quality": "tilted",
+      "rows": [
+        "Charge 020 (incl. GST)",
+        "AUD 21143.60",
+        "Charge 021 (incl. GST)",
+        "AUD 32593.73",
+        "Charge 022 (incl. GST)",
+        "AUD 44557.86",
+        "Charge 023 (incl. GST)",
+        "AUD 57035.99",
+        "Charge 024 (incl. GST)",
+        "AUD 70027.12",
+        "",
+        ""
+      ],
+      "pdf": "229ab8615b75c0ebb92aeb608f8b9123f101a3a83e979b137a013135f43eba50",
+      "png": "ba02194d94ae279b59a78afdea0a4a4177554e712ca4b1ca664c4155e7d785b9",
+      "height": 720,
+      "columns": 2,
+      "width": 960,
+      "fields": [
+        {
+          "value": "AUD 21143.60",
+          "readings": {
+            "PP-OCRv6": "AUD 21143.60",
+            "Tesseract": "AUD 21143.60"
+          },
+          "box": [
+            522,
+            27,
+            200,
+            43
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 020 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 020 (incl. GST)",
+            "Tesseract": "Charge 020 (incl. GST)"
+          },
+          "box": [
+            20,
+            37,
+            314,
+            54
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 32593.73",
+          "readings": {
+            "PP-OCRv6": "AUD 32593.73",
+            "Tesseract": "AUD 32593.73"
+          },
+          "box": [
+            524,
+            162,
+            199,
+            38
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 021 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 021 (incl. GST)",
+            "Tesseract": "Charge 021 (incl. GST)"
+          },
+          "box": [
+            23,
+            165,
+            308,
+            44
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 44557.86",
+          "readings": {
+            "PP-OCRv6": "AUD 44557.86",
+            "Tesseract": "AUD 44557.86"
+          },
+          "box": [
+            522,
+            267,
+            202,
+            43
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 022 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 022 (incl. GST)",
+            "Tesseract": "Charge 022 (incl. GST)"
+          },
+          "box": [
+            21,
+            278,
+            313,
+            53
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 023 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 023 (incl. GST)",
+            "Tesseract": "Charge 023 (incl. GST)"
+          },
+          "box": [
+            21,
+            407,
+            313,
+            53
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 57035.99",
+          "readings": {
+            "PP-OCRv6": "AUD 57035.99",
+            "Tesseract": "AUD 57035.99"
+          },
+          "box": [
+            523,
+            424,
+            201,
+            42
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 70027.12",
+          "readings": {
+            "PP-OCRv6": "AUD 70027.12",
+            "Tesseract": "AUD 70027.12"
+          },
+          "box": [
+            524,
+            521,
+            199,
+            38
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 024 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 024 (incl. GST)",
+            "Tesseract": "Charge 024 (incl. GST)"
+          },
+          "box": [
+            23,
+            525,
+            308,
+            44
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 6,
+      "variant": "table",
+      "quality": "faded",
+      "rows": [
+        "Charge 025 (incl. GST)",
+        "AUD 83533.25",
+        "Charge 026 (incl. GST)",
+        "AUD 97553.38",
+        "Charge 027 (incl. GST)",
+        "AUD 12087.51",
+        "Charge 028 (incl. GST)",
+        "AUD 27135.64",
+        "",
+        "",
+        "Charge 029 (incl. GST)",
+        "AUD 42697.77"
+      ],
+      "pdf": "229ab8615b75c0ebb92aeb608f8b9123f101a3a83e979b137a013135f43eba50",
+      "png": "02dccb10ee206d239fc4151bbe4c4bf07d368787c1c1252daecd3be8f7d92c65",
+      "height": 720,
+      "columns": 2,
+      "width": 960,
+      "fields": [
+        {
+          "value": "AUD 83533.25",
+          "readings": {
+            "PP-OCRv6": "AUD 83533.25",
+            "Tesseract": "AUD 83533.25"
+          },
+          "box": [
+            519,
+            26,
+            197,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 025 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 025 (incl. GST)",
+            "Tesseract": "Charge 025 (incl. GST)"
+          },
+          "box": [
+            18,
+            34,
+            294,
+            59
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 97553.38",
+          "readings": {
+            "PP-OCRv6": "AUD 97553.38",
+            "Tesseract": "AUD 97553.38"
+          },
+          "box": [
+            519,
+            146,
+            198,
+            47
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 026 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 026 (incl. GST)",
+            "Tesseract": "Charge 026 (incl. GST )"
+          },
+          "box": [
+            17,
+            154,
+            295,
+            59
+          ],
+          "agreement": false
+        },
+        {
+          "value": "Charge 027 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 027 (incl. GST)",
+            "Tesseract": "Charge 027 (incl. GST)"
+          },
+          "box": [
+            21,
+            286,
+            288,
+            49
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 12087.51",
+          "readings": {
+            "PP-OCRv6": "AUD 12087.51",
+            "Tesseract": "AUD 12087.51"
+          },
+          "box": [
+            521,
+            295,
+            192,
+            42
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 028 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 028 (incl. GST)",
+            "Tesseract": "Charge 028 (incl. GST)"
+          },
+          "box": [
+            18,
+            405,
+            294,
+            57
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 27135.64",
+          "readings": {
+            "PP-OCRv6": "AUD 27135.64",
+            "Tesseract": "AUD 27135.64"
+          },
+          "box": [
+            519,
+            422,
+            198,
+            47
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 42697.77",
+          "readings": {
+            "PP-OCRv6": "AUD 42697.77",
+            "Tesseract": "AUD 42697.77"
+          },
+          "box": [
+            521,
+            636,
+            194,
+            45
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 029 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 029 (incl. GST)",
+            "Tesseract": "Charge 029 (incl. GST)"
+          },
+          "box": [
+            19,
+            639,
+            292,
+            54
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 7,
+      "variant": "table",
+      "quality": "tilted",
+      "rows": [
+        "Charge 030 (incl. GST)",
+        "AUD 58773.90",
+        "Charge 031 (incl. GST)",
+        "AUD 75363.03",
+        "Charge 032 (incl. GST)",
+        "AUD 92467.16",
+        "",
+        "",
+        "Charge 033 (incl. GST)",
+        "AUD 10085.29",
+        "Charge 034 (incl. GST)",
+        "AUD 28217.42"
+      ],
+      "pdf": "229ab8615b75c0ebb92aeb608f8b9123f101a3a83e979b137a013135f43eba50",
+      "png": "c1e77d4b79cfdac2abec5e7c5930e8ed9217861fd05fcef4b5d984d10beb5f7a",
+      "height": 720,
+      "columns": 2,
+      "width": 960,
+      "fields": [
+        {
+          "value": "Charge 030 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 030 (incl. GST)",
+            "Tesseract": "Charge 030 (incl. GST)"
+          },
+          "box": [
+            24,
+            51,
+            265,
+            39
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 58773.90",
+          "readings": {
+            "PP-OCRv6": "AUD 58773.90",
+            "Tesseract": "AUD 58773.90"
+          },
+          "box": [
+            526,
+            57,
+            175,
+            32
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 75363.03",
+          "readings": {
+            "PP-OCRv6": "AUD 75363.03",
+            "Tesseract": "AUD 75363.03"
+          },
+          "box": [
+            524,
+            154,
+            178,
+            36
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 031 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 031 (incl. GST)",
+            "Tesseract": "Charge 031 (incl. GST)"
+          },
+          "box": [
+            21,
+            162,
+            270,
+            47
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 032 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 032 (incl. GST)",
+            "Tesseract": "Charge 032 (incl. GST)"
+          },
+          "box": [
+            24,
+            292,
+            265,
+            39
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 92467.16",
+          "readings": {
+            "PP-OCRv6": "AUD 92467.16",
+            "Tesseract": "AUD 92467.16"
+          },
+          "box": [
+            524,
+            299,
+            178,
+            33
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 10085.29",
+          "readings": {
+            "PP-OCRv6": "AUD 10085.29",
+            "Tesseract": "AUD 10085.29"
+          },
+          "box": [
+            525,
+            530,
+            176,
+            33
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 033 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 033 (incl. GST)",
+            "Tesseract": "Charge 033 (incl. GST)"
+          },
+          "box": [
+            25,
+            531,
+            263,
+            36
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 034 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 034 (incl. GST)",
+            "Tesseract": "Charge 034 (incl. GST)"
+          },
+          "box": [
+            22,
+            650,
+            270,
+            47
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 28217.42",
+          "readings": {
+            "PP-OCRv6": "AUD 28217.42",
+            "Tesseract": "AUD 28217.42"
+          },
+          "box": [
+            523,
+            667,
+            180,
+            40
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 8,
+      "variant": "table",
+      "quality": "faded",
+      "rows": [
+        "Charge 035 (incl. GST)",
+        "AUD 46863.55",
+        "Charge 036 (incl. GST)",
+        "AUD 66023.68",
+        "",
+        "",
+        "Charge 037 (incl. GST)",
+        "AUD 85697.81",
+        "Charge 038 (incl. GST)",
+        "AUD 05885.94",
+        "Charge 039 (incl. GST)",
+        "AUD 26587.07"
+      ],
+      "pdf": "229ab8615b75c0ebb92aeb608f8b9123f101a3a83e979b137a013135f43eba50",
+      "png": "f3103171419d005aba525c18460c3ace8e6c337cf47ed6723e2adaaf69a1d985",
+      "height": 720,
+      "columns": 2,
+      "width": 960,
+      "fields": [
+        {
+          "value": "Charge 035 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 035 (incl. GST)",
+            "Tesseract": "Charge 035 (incl. GST)"
+          },
+          "box": [
+            19,
+            43,
+            310,
+            54
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 46863.55",
+          "readings": {
+            "PP-OCRv6": "AUD 46863.55",
+            "Tesseract": "AUD 46863.55"
+          },
+          "box": [
+            516,
+            54,
+            214,
+            57
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 036 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 036 (incl. GST)",
+            "Tesseract": "Charge 036 (incl. GST)"
+          },
+          "box": [
+            21,
+            163,
+            308,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 66023.68",
+          "readings": {
+            "PP-OCRv6": "AUD 66023.68",
+            "Tesseract": "AUD 66023.68"
+          },
+          "box": [
+            519,
+            166,
+            212,
+            47
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 85697.81",
+          "readings": {
+            "PP-OCRv6": "AUD 85697.81",
+            "Tesseract": "AUD 85697.81"
+          },
+          "box": [
+            519,
+            398,
+            205,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 037 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 037 (incl. GST)",
+            "Tesseract": "Charge 037 (incl. GST)"
+          },
+          "box": [
+            20,
+            399,
+            308,
+            52
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 038 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 038 (incl. GST)",
+            "Tesseract": "Charge 038 (incl. GST)"
+          },
+          "box": [
+            21,
+            523,
+            308,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 05885.94",
+          "readings": {
+            "PP-OCRv6": "AUD 05885.94",
+            "Tesseract": "AUD 05885.94"
+          },
+          "box": [
+            519,
+            526,
+            212,
+            50
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 26587.07",
+          "readings": {
+            "PP-OCRv6": "AUD 26587.07",
+            "Tesseract": "AUD 26587.07"
+          },
+          "box": [
+            519,
+            626,
+            207,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Charge 039 (incl. GST)",
+          "readings": {
+            "PP-OCRv6": "Charge 039 (incl. GST)",
+            "Tesseract": "Charge 039 (incl. GST)"
+          },
+          "box": [
+            16,
+            628,
+            318,
+            67
+          ],
+          "agreement": true
+        }
+      ]
+    }
+  ]
+}

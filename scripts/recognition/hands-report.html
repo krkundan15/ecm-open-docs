@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ContentDesk · Cursive across eight styles</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#163235;font:16px/1.52 system-ui,sans-serif}
+main,header div{width:min(1130px,92%);margin:auto}header{background:#113337;color:white}
+a{color:#006352;text-underline-offset:4px;font-weight:650}header a{color:#b4f0de}
+header div,.row,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+header div{padding:19px 0}main{padding:44px 0}h1,h2,h3,p{margin:0 0 12px}p{max-width:88ch}
+h1{font:normal clamp(38px,5.6vw,70px)/1.1 Georgia,serif;letter-spacing:-.045em}
+h2{font-size:26px;letter-spacing:-.035em}h3{font-size:18px}
+.kicker{font:650 12px/1.6 monospace;letter-spacing:.12em;text-transform:uppercase;color:#076a54}
+small,.muted{color:#52696a;font-size:14px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:25px 0}
+.cards div,article{background:white;border:1px solid #cadbd5;border-radius:12px;padding:20px}
+.cards b{display:block;font:normal clamp(36px,4.2vw,54px)/1.2 Georgia,serif;letter-spacing:-.04em;color:#00624d}
+.cards span{display:block;margin-top:6px;font-size:14px}.cards div:first-child{background:#113c3c;color:white;border-color:#113c3c}
+.cards div:first-child b,.cards div:first-child small{color:#c0f8e6}
+section{border-top:1px solid #c8d9d3;margin-top:30px;padding-top:24px}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{padding:11px 10px;border-bottom:1px solid #cfddd8;text-align:right}th:first-child{text-align:left}
+thead,tfoot{background:#e2eee8}tfoot{font-weight:650}th small{margin-left:8px;font-size:12px}
+button,select{font:inherit;padding:10px;border:1px solid #aac0ba;border-radius:8px;background:white;cursor:pointer;color:#123e38;max-width:100%}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #aa5c05;outline-offset:2px}
+button{text-align:left;font-weight:620}button small{display:block;font-weight:400;font-size:13px}
+th button{border:0;background:transparent;padding:0;text-decoration:underline;text-underline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(250px,.82fr) minmax(0,1.9fr);gap:16px;align-items:start}
+#list{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;max-height:510px;overflow:auto;padding:4px}
+button[aria-pressed=true]{background:#e3f3ec;box-shadow:inset 4px 0 #00624d}
+nav{justify-content:flex-start;margin:16px 0}select{font-size:15px}
+article img{width:100%;height:148px;object-fit:contain;border-block:1px dashed #c5d6d1;margin:18px 0;background:white}
+dl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px 16px;margin:0 0 16px}
+dt{color:#52696a;font-size:14px}dd{margin:0;font-weight:620}dd,button,aside{overflow-wrap:anywhere}
+#state{color:#774300;background:#fff1d3;padding:5px 10px;border-radius:16px;font-size:13px;font-weight:700}
+#state.good{color:#066047;background:#d7f4e7}mark{background:#ffebbb;color:#663c00;padding:1px}
+article a{font-size:14px}aside{border-left:3px solid #986320;background:#fff3dc;padding:16px;margin:18px 0}
+footer{border-top:1px solid #cadbd5;margin-top:36px;font-size:14px;padding-top:8px}
+[hidden]{display:none!important}
+@media(max-width:800px){.cards,.grid{grid-template-columns:minmax(0,1fr);gap:10px}.cards div{padding:13px 16px}.cards b{font-size:34px}
+main{padding-top:26px}#list{max-height:195px}article{padding:14px}article img{height:95px}dl{grid-template-columns:82px minmax(0,1fr);font-size:14px;gap:10px}nav{gap:7px}header div{font-size:14px}}
+@media print{header,nav,#list{display:none}.grid{display:block}article{break-inside:avoid}table{font-size:11px}th,td{padding:6px}}
+</style></head>
+<body>
+<header><div><strong>ContentDesk &nbsp; / &nbsp; Scan 4</strong><a href="../../../docs/native-recognition/hands/README.md">Method and limitations</a></div></header>
+<main>
+<div class="kicker">Handwriting recognition · Local CPU benchmark</div>
+<h1>Cursive across eight styles</h1>
+<p id="intro"></p>
+<nav><a id="other"></a><a href="#ink">Inspect handwriting</a></nav>
+<div class="cards" id="cards"></div>
+<aside id="separate"></aside>
+<section><h2>Where the reader improved</h2>
+<p id="breakdown"></p>
+<div class="scroll"><table>
+<thead><tr><th>Writing style</th><th>Scan 3</th><th>Scan 4</th><th>Exact</th><th>Names</th><th>c → e</th><th>e → c</th><th>Fixed</th><th>Regressed</th></tr></thead>
+<tbody id="rows"></tbody><tfoot id="total"></tfoot></table></div>
+<p class="muted" id="notes"></p></section>
+<section id="ink"><h2>Read the original handwriting</h2>
+<p>Filter by style, names or outcome. Highlighting shows letters that differ from the reference when the strings have the same length.</p>
+<nav aria-label="Filter cases">
+<select id="style" aria-label="Writing style"><option value="">All styles</option></select>
+<select id="kind" aria-label="Content"><option value="">Phrases and names</option><option value="names">Names</option><option value="phrases">Phrases</option></select>
+<select id="outcome" aria-label="Result"><option value="">All outcomes</option><option>Fixed</option><option>Unresolved</option><option>Regressed</option><option>Correct</option></select>
+<small id="count" aria-live="polite"></small></nav>
+<div class="grid"><div id="list"></div>
+<article id="detail"><div class="row"><span id="state"></span><a id="link">Source PDF</a></div>
+<img id="crop" alt="Selected handwriting from the original page">
+<dl><dt>Reference</dt><dd id="truth"></dd><dt>Scan 3</dt><dd id="from"></dd><dt>Scan 4</dt><dd id="to"></dd>
+<dt>PP-OCRv6</dt><dd id="raw"></dd><dt>TrOCR base</dt><dd id="second"></dd></dl><p class="muted" id="explain"></p></article></div>
+</section>
+<section><h2>What changed</h2>
+<p>The reader compares the line with four learned stroke profiles. It uses the closest fit to examine individual letters at several heights. This lets it reconsider a spelling even when the two neural readers agree. Additional checks cover r mistaken for n or m, and o mistaken for a.</p>
+<p id="limit"></p>
+<p id="replay"></p><p><strong>Human review remains required.</strong> All pages were generated from synthetic pen paths or script fonts. No human writer was evaluated.</p></section>
+<footer><nav><a id="evidence">Paired evidence</a><a id="pages">Test pages</a>
+<a href="../../../docs/native-recognition/strokes/index.html">Scan 3 benchmark</a></nav></footer>
+</main>
+<script>
+const data=@@data@@
+const $=id=>document.getElementById(id)
+const pct=x=>(x*100).toFixed(2).replace(/\.?0+$/,'')+'%'
+const pair=(a,b)=>a+' → '+b
+const rate=s=>s.correct+'/'+s.present
+const {all,names,phrases,novel,pen,fonts,old,examples}=data
+$('intro').textContent=(data.first?'First test before the repeated-letter change':'Final test after the repeated-letter change')+' · '+all.after.present+' new lines. Half are standalone names. One wrong letter fails the line.'
+$('other').href=data.first?'index.html':'first.html'
+$('other').textContent=data.first?'See the final 160 lines':'See the first 240 lines'
+$('evidence').href=data.first?'first-test.json':'paired.json'
+$('pages').href='../../../examples/recognition/'+data.pdf
+$('breakdown').textContent='Each style has '+(all.after.present/16)+' phrases and the same number of names. Styles marked unseen were absent from earlier experiments. Select a style to inspect its results. The two letter columns count substitutions before and after the change.'
+function card(title,value,note){
+ const div=document.createElement('div')
+ for(const [tag,text] of [['small',title],['b',value],['span',note]]){
+  const el=document.createElement(tag);el.textContent=text;div.append(el)
+ }
+ $('cards').append(div)
+}
+card('Exact lines · Scan 4',pct(all.after.recall),pair(rate(all.before),rate(all.after))+' exact')
+card('Standalone names',pct(names.after.recall),pair(rate(names.before),rate(names.after))+' exact')
+card('c/e substitutions',pair(all.before.ce+all.before.ec,all.after.ce+all.after.ec),'Across '+all.c+' c letters and '+all.e+' e letters')
+$('separate').textContent='On entirely new styles, exact readings went from '+rate(novel.before)+' to '+rate(novel.after)+'. Across all styles, synthetic pen strokes scored '+rate(pen.after)+' and font samples scored '+rate(fonts.after)+'. Each group uses different text.'
+function addRow(s,total=false){
+ const tr=document.createElement('tr'),th=document.createElement('th')
+ if(total)th.textContent='All styles'
+ else {
+  const b=document.createElement('button');b.textContent=s.style
+  b.onclick=()=>{$('style').value=s.style;$('outcome').value='';$('kind').value='';filter();$('ink').scrollIntoView()}
+  th.append(b)
+  const tag=document.createElement('small')
+  tag.textContent=(s.family==='font'?'font':'pen')+(s.novel?' · unseen style':'')
+  th.append(tag);$('style').add(new Option(s.style,s.style))
+ }
+ tr.append(th)
+ const n=examples.filter(e=>e.kind==='names'&&(total||e.style===s.style))
+ const correct=n.filter(e=>e.status==='Fixed'||e.status==='Correct').length
+ for(const v of [rate(s.before),rate(s.after),pct(s.after.recall),correct+'/'+n.length,pair(s.before.ce,s.after.ce),pair(s.before.ec,s.after.ec),s.fixed,s.regressed]){
+  const td=document.createElement('td');td.textContent=v;tr.append(td)
+ }
+ $(total?'total':'rows').append(tr)
+}
+data.groups.forEach(s=>addRow(s));addRow(all,true)
+$('notes').textContent='Phrases scored '+pair(rate(phrases.before),rate(phrases.after))+'. Character error rate was '+pair(pct(all.before.cer),pct(all.after.cer))+'. Scan 4 missed '+all.after.missed+' lines, returned '+all.after.extra+' extra readings and filled '+all.after.invented+' of '+(all.after.count-all.after.present)+' blank slots.'
+$('replay').textContent='On the previous 120 lines the score changed from '+rate(old.before)+' to '+rate(old.after)+'. That replay helped guide development and is excluded from this test.'
+$('limit').textContent=data.first?'The first test exposed errors in repeated letters. This run informed the subsequent change and is kept separate from the final test.':'Reading e as c increased from '+all.before.ec+' to '+all.after.ec+' errors. The review form leaves the verified text empty when the suggestion changes a possible name’s initial. Select Regressed above to inspect a previously correct reading that became wrong.'
+function show(e,b){
+ for(const el of $('list').children)el.setAttribute('aria-pressed',String(el===b))
+ $('link').textContent=e.style+' · '+e.variant+' · Page '+e.page+' / row '+(e.row+1)
+ $('link').href=$('pages').href+'#page='+e.page
+ $('state').textContent=e.status
+ $('state').className=['Correct','Fixed'].includes(e.status)?'good':''
+ $('crop').src='data:image/png;base64,'+e.png
+ for(const key of ['truth','from','to','raw','second']){
+  const text=e[key]||'No reading',el=$(key)
+  el.replaceChildren()
+  if(text.length!==e.truth.length)el.textContent=text
+  else for(const [i,c] of [...text].entries()){
+   if(c===e.truth[i])el.append(c)
+   else {const m=document.createElement('mark');m.textContent=c;el.append(m)}
+  }
+ }
+ $('explain').textContent=e.edits.length?'Suggested changes · '+e.edits.map(x=>pair(x.from,x.to)).join(' · '):'The letter check left the previous reading unchanged.'
+}
+function filter(){
+ const cases=examples.filter(e=>(!$('style').value||$('style').value===e.style)&&(!$('kind').value||$('kind').value===e.kind)&&(!$('outcome').value||$('outcome').value===e.status))
+ $('list').replaceChildren();$('detail').hidden=!cases.length
+ $('count').textContent=cases.length+' of '+examples.length+' examples'
+ for(const e of cases){
+  const b=document.createElement('button'),tag=document.createElement('small')
+  b.textContent=e.truth||'Blank';tag.textContent=e.style+' · '+e.status;b.append(tag);b.onclick=()=>show(e,b);$('list').append(b)
+ }
+ $('list').scrollTop=0
+ if(cases.length)show(cases[0],$('list').firstChild)
+}
+for(const id of ['style','kind','outcome'])$(id).onchange=filter
+filter()
+</script></body></html>

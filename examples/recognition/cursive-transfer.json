@@ -1,0 +1,485 @@
+{
+  "sha256": "6ae5e434e33a9992de2a0da057bb2911b3456e87edba748e56b37daa58b390c9",
+  "pages": [
+    {
+      "page": 1,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "check last invoice",
+        "",
+        "monthly debit",
+        "copy this page",
+        "check the amount",
+        "payment overdue"
+      ]
+    },
+    {
+      "page": 2,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "change the terms",
+        "collect the file",
+        "",
+        "payment due",
+        "credit processed",
+        "customer service"
+      ]
+    },
+    {
+      "page": 3,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "christian curtis",
+        "evelyn hawkins",
+        "duncan black",
+        "",
+        "lacey foxley",
+        "ian klein"
+      ]
+    },
+    {
+      "page": 4,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "lucille",
+        "marc shea",
+        "stanley castro",
+        "bruce baker",
+        "",
+        "james hoyt"
+      ]
+    },
+    {
+      "page": 5,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "debit received",
+        "please issue forms",
+        "direct deposit",
+        "case pending",
+        "agree to terms",
+        ""
+      ]
+    },
+    {
+      "page": 6,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "",
+        "service request",
+        "send one copy",
+        "monthly bill",
+        "collection date",
+        "change the payee"
+      ]
+    },
+    {
+      "page": 7,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "lucca coleman",
+        "",
+        "dane nelson",
+        "casey curtis",
+        "jessica mack",
+        "genevieve cohen"
+      ]
+    },
+    {
+      "page": 8,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "cedrick",
+        "richard young",
+        "",
+        "lauren fox",
+        "corey gordon",
+        "earl fisher"
+      ]
+    },
+    {
+      "page": 9,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "accept the credit",
+        "payment approved",
+        "cheque number",
+        "",
+        "receive a cheque",
+        "order submitted"
+      ]
+    },
+    {
+      "page": 10,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "reconcile charges",
+        "correct the form",
+        "post my letter",
+        "check all entries",
+        "",
+        "cancellation fee"
+      ]
+    },
+    {
+      "page": 11,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "marcella moore",
+        "linda shea",
+        "terry castro",
+        "grace warren",
+        "stella ashford",
+        ""
+      ]
+    },
+    {
+      "page": 12,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "",
+        "francesca",
+        "candice york",
+        "wendy prince",
+        "laurence stone",
+        "percy green"
+      ]
+    },
+    {
+      "page": 13,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "change the branch",
+        "",
+        "review due date",
+        "policy change",
+        "account charge",
+        "due tomorrow"
+      ]
+    },
+    {
+      "page": 14,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "client approval",
+        "account balance",
+        "",
+        "fee reversed",
+        "process new claim",
+        "collect the order"
+      ]
+    },
+    {
+      "page": 15,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "candice reeves",
+        "lee young",
+        "frances baker",
+        "",
+        "connell hoyt",
+        "mark clarke"
+      ]
+    },
+    {
+      "page": 16,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "luciana",
+        "nicole scott",
+        "opal evans",
+        "megan davis",
+        "",
+        "sienna sands"
+      ]
+    },
+    {
+      "page": 17,
+      "style": "Loose slant",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "account access",
+        "fee refunded",
+        "current balance",
+        "accept the draft",
+        "update my name",
+        ""
+      ]
+    },
+    {
+      "page": 18,
+      "style": "Loose slant",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "",
+        "check the date",
+        "case completed",
+        "deposit returned",
+        "accept delivery",
+        "please cancel"
+      ]
+    },
+    {
+      "page": 19,
+      "style": "Loose slant",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "carter reed",
+        "",
+        "helen fox",
+        "candace gordon",
+        "casper fisher",
+        "andrew green"
+      ]
+    },
+    {
+      "page": 20,
+      "style": "Loose slant",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "celeste",
+        "carol ross",
+        "",
+        "teresa pace",
+        "cristina finch",
+        "clyde cole"
+      ]
+    },
+    {
+      "page": 21,
+      "style": "Oval hand",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "confirm this cost",
+        "sign the receipt",
+        "close the case",
+        "",
+        "office closed",
+        "rent paid"
+      ]
+    },
+    {
+      "page": 22,
+      "style": "Oval hand",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "amount accepted",
+        "activate access",
+        "transfer funds",
+        "access fee",
+        "",
+        "verify the code"
+      ]
+    },
+    {
+      "page": 23,
+      "style": "Oval hand",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "clare york",
+        "leah prince",
+        "cody stone",
+        "brice davis",
+        "melissa sands",
+        ""
+      ]
+    },
+    {
+      "page": 24,
+      "style": "Oval hand",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "",
+        "claudine",
+        "clemens chen",
+        "helena morse",
+        "caroline grant",
+        "edwin price"
+      ]
+    },
+    {
+      "page": 25,
+      "style": "Fine loops",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "cancel this order",
+        "",
+        "rent overdue",
+        "card collected",
+        "late notice sent",
+        "address updated"
+      ]
+    },
+    {
+      "page": 26,
+      "style": "Fine loops",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "process a return",
+        "contract issued",
+        "",
+        "review needed",
+        "final acceptance",
+        "account confirmed"
+      ]
+    },
+    {
+      "page": 27,
+      "style": "Fine loops",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "alec scott",
+        "terrence evans",
+        "fletcher pace",
+        "",
+        "cleo finch",
+        "mabel cole"
+      ]
+    },
+    {
+      "page": 28,
+      "style": "Fine loops",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "clarabelle",
+        "nancy hawkins",
+        "eliza black",
+        "chris foxley",
+        "",
+        "cece klein"
+      ]
+    },
+    {
+      "page": 29,
+      "style": "Lucida Calligraphy",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "check my account",
+        "renewal pending",
+        "charge confirmed",
+        "branch change",
+        "verify the debit",
+        ""
+      ]
+    },
+    {
+      "page": 30,
+      "style": "Lucida Calligraphy",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "",
+        "confirm the credit",
+        "cancel renewal",
+        "last reminder",
+        "issue credit",
+        "receipt confirmed"
+      ]
+    },
+    {
+      "page": 31,
+      "style": "Lucida Calligraphy",
+      "family": "font",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "Cecily Ross",
+        "",
+        "Timothy Chen",
+        "Monica Morse",
+        "Scott Grant",
+        "Owen Price"
+      ]
+    },
+    {
+      "page": 32,
+      "style": "Lucida Calligraphy",
+      "family": "font",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "Lacey",
+        "Vincent Nelson",
+        "",
+        "Ernie Curtis",
+        "Zane Mack",
+        "Clare Warren"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ContentDesk · Renewal review</title><link rel="stylesheet" href="/desk.css"><script type="module" src="/renewals.js"></script></head>
+<body class="renewal"><header><div><strong>ContentDesk</strong><a href="/">Customer workspace</a></div></header>
+<main><div class="kicker">Renewal review · CUST1001 · Synthetic pilot</div>
+<h1>Verify the notice period</h1>
+<form class="tools" id="search">
+<label for="question">Ask about <span id="agreement">AGR-204</span></label>
+<input id="question" value="How much notice do we need?" maxlength="180" required>
+<button class="primary" id="ask">Ask ContentDesk</button>
+</form>
+<div id="error" role="alert" class="alert"></div>
+<div class="grid">
+<section class="card"><div class="row"><h2>Renewal notice</h2><span id="state" class="pill">Ready</span></div>
+<p id="guide">Ask a question, check the original clause, then decide whether to confirm the answer.</p>
+<div id="answer" class="answer" aria-live="polite"></div>
+<button id="open" hidden>Open evidence</button>
+<details id="details" hidden><summary>Evidence ID and original SHA-256</summary><code id="identity"></code></details>
+<div id="approval" hidden>
+<form id="confirm">
+<label class="check"><input type="checkbox" id="initials" required>I checked the uncertain initials and surrounding terms.</label>
+<label>Review reason<input id="reason" minlength="5" maxlength="240" required></label>
+<button class="primary">Confirm answer</button>
+</form>
+<button class="primary" id="publish" hidden>Publish to local outbox</button>
+</div>
+</section>
+<section class="card" id="evidence"><div class="row"><h2 tabindex="-1" id="heading">Original agreement</h2><span class="pill" id="version">Awaiting selection</span></div>
+<p id="hint">Open the evidence to compare the proposed value with the wording on the page.</p>
+<div id="page" class="passage" hidden></div>
+<div class="alert warn" id="warning"></div>
+</section>
+</div>
+<details id="batch"><summary>Review a list of agreements</summary>
+<label>Agreement IDs, separated by commas<input id="ids" maxlength="1800" value="AGR-204"></label>
+<button id="load">Check list</button><div id="cases" aria-live="polite"></div></details>
+</main></body></html>

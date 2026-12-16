@@ -1,0 +1,42 @@
+[
+  {
+    "file": "eng.traineddata",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/4.1.0/eng.traineddata",
+    "sha256": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba"
+  },
+  {
+    "file": "inference.yml",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv6_medium_rec_onnx/resolve/50c7eacafc52fa7bcf4194e8cd08e46f8558504b/inference.yml",
+    "sha256": "991b700facf5b50a7de193468207d5f4255b538dde0d312ae3b7c7a9b6873129"
+  },
+  {
+    "file": "inference.onnx",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv6_medium_rec_onnx/resolve/50c7eacafc52fa7bcf4194e8cd08e46f8558504b/inference.onnx",
+    "sha256": "9c09abf0957f7968c7586464b7397b84ad2387a0497a351af40e9acc71b673ba"
+  },
+  {
+    "file": "config.json",
+    "url": "https://huggingface.co/Xenova/trocr-small-handwritten/resolve/9ef961fec33b56615026fbe77b9da68d6237cddb/config.json",
+    "sha256": "ab388d889bdead2a554fc77ae4899caabdb279318e660b457afd29394e8ee43d"
+  },
+  {
+    "file": "preprocessor_config.json",
+    "url": "https://huggingface.co/Xenova/trocr-small-handwritten/resolve/9ef961fec33b56615026fbe77b9da68d6237cddb/preprocessor_config.json",
+    "sha256": "70da3434c33eedb3b56caf4067851741dfeed02f67576dcc3c6407c2533bfaf0"
+  },
+  {
+    "file": "tokenizer.json",
+    "url": "https://huggingface.co/Xenova/trocr-small-handwritten/resolve/9ef961fec33b56615026fbe77b9da68d6237cddb/tokenizer.json",
+    "sha256": "68bcb5468c854362a615f3d2ff6a5e4091a85f4c8198993ed9a30afe0b143737"
+  },
+  {
+    "file": "encoder_model_quantized.onnx",
+    "url": "https://huggingface.co/Xenova/trocr-small-handwritten/resolve/9ef961fec33b56615026fbe77b9da68d6237cddb/onnx/encoder_model_quantized.onnx",
+    "sha256": "2f29edbd925f8a49c9c7d1349895f960cf09d2efdc76fe23f957048d476e0d03"
+  },
+  {
+    "file": "decoder_model_quantized.onnx",
+    "url": "https://huggingface.co/Xenova/trocr-small-handwritten/resolve/9ef961fec33b56615026fbe77b9da68d6237cddb/onnx/decoder_model_quantized.onnx",
+    "sha256": "40166e4f975b3cecd24bb422db80eb06912777c8e8a56ab44f6bd771ec5df553"
+  }
+]

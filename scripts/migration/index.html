@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src file:; style-src file:; base-uri 'none'; form-action 'none'">
+<title>ContentDesk · Migration rehearsal</title>
+<link rel="stylesheet" href="desk.css"><script defer src="client.js"></script>
+</head>
+<body>
+<header><div><strong><svg width="30" height="28" viewBox="0 0 36 34" aria-hidden="true"><path fill="#46b99f" d="M2 4h10l5 5h16v21H2z"/><path fill="white" d="M6 12h23v15H6z"/><path fill="#9cf4d5" d="M6 17h30l-4 13H2z"/></svg> ContentDesk</strong><span>Local · Synthetic data</span></div></header>
+<main>
+<div class="kicker">Phase 3 &nbsp; / &nbsp; Migration rehearsal</div>
+<h1>Move records and prove the return path</h1>
+<div class="flow">
+  <section id="source"><span>Source repository</span><strong>Bank archive</strong><small>Authoritative for writes</small></section>
+  <div class="bridge"><span id="route"></span><progress id="progress" aria-label="Copy progress" value="0" max="10"></progress><small id="checkpoint"></small></div>
+  <section id="destination"><span>Destination</span><strong>ContentDesk copy</strong><small id="target">Read-only staging</small></section>
+</div>
+<div class="grid">
+  <article aria-live="polite">
+    <div class="kicker" id="stage"></div><h2 id="task">Opening the source…</h2><p id="description"></p>
+    <div id="editor"><div>Operations <b>Officers</b></div><div>Accounts <b>Statements</b></div>
+    <label>Legal <select id="legal"><option value="">Select a role</option><option>Counsel</option></select></label></div>
+    <div id="details"></div>
+    <div id="error" role="alert"></div>
+    <button id="next" hidden></button>
+  </article>
+  <aside><h2>Transfer inventory</h2>
+  <dl id="inventory"></dl>
+  <details><summary>Source watermark</summary><code id="watermark"></code></details>
+  </aside>
+</div>
+<footer>All records are synthetic. This exercise leaves enterprise release gates open.</footer>
+</main>
+</body></html>

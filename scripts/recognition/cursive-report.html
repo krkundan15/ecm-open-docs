@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-AU">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ContentDesk · Connected cursive benchmark</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#123536;font:16px/1.55 system-ui,sans-serif}
+main,header div{width:min(1120px,92%);margin:auto}header{background:#123438;color:white}header div,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header div{padding:18px 0}
+a{color:#075e4b;font-weight:620;text-underline-offset:4px}header a{color:#acf1d2}
+main{padding:40px 0}h1,h2,h3,p{margin:0 0 10px}h1{font:normal clamp(38px,5vw,66px)/1.1 Georgia,serif;letter-spacing:-.048em}
+h2{font-size:25px;letter-spacing:-.028em}h3{font-size:17px}p{max-width:84ch}
+.tag{font:bold 12px/1.5 monospace;letter-spacing:1.1px;color:#07634e;text-transform:uppercase;margin-bottom:10px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:42px;padding:24px 0;align-items:center}
+.metric{display:flex;gap:16px;align-items:center;font:normal clamp(42px,6.2vw,80px)/1.2 Georgia,serif;letter-spacing:-.05em}
+.metric span{color:#627377}.metric b{font-weight:normal;color:#05654d}.metric i{font:normal 36px system-ui;color:#71928b}
+small,.muted{color:#536c6c;font-size:14px}
+aside{background:#fff3dc;border-left:4px solid #c27412;padding:16px}
+section{margin-top:26px;border-top:1px solid #c7d7d1;padding-top:24px}.scroll{overflow:auto;margin:10px 0 14px}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+th,td{padding:12px 9px;border-bottom:1px solid #d4dfdb}th:first-child{text-align:left}
+thead th{font-size:13px;background:#dfece5}tbody tr:nth-child(4) th,tbody tr:nth-child(4) td{border-top:2px solid #80a199}
+.grid{display:grid;grid-template-columns:minmax(250px, .85fr) minmax(0,1.9fr);gap:16px;align-items:start}
+#list{display:grid;gap:6px;max-height:470px;overflow:auto;padding:3px;grid-template-columns:minmax(0,1fr)}
+button,select{border:1px solid #a4bdb7;background:white;color:#11463f;border-radius:8px;padding:10px;cursor:pointer;font:inherit;max-width:100%}
+button{text-align:left;font-weight:630}button small{display:block;font-weight:450;font-size:12px}
+button[aria-pressed=true]{background:#e4f5ed;box-shadow:inset 4px 0 #07624d;border-color:#07624d}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #c27412;outline-offset:2px}
+article{background:white;border-radius:14px;border:1px solid #d4dfdb;padding:24px}
+article div,a,button,dd{overflow-wrap:anywhere}article a{font-size:14px}
+img{display:block;max-width:100%;width:100%;height:140px;object-fit:contain;border-block:1px dashed #c7d7d1;margin:16px auto}
+dl{display:grid;grid-template-columns:130px minmax(0,1fr);gap:10px 14px}dt{font-size:14px;color:#526767}dd{margin:0;font-weight:650}
+#new{color:#08664e}#outcome{color:#844009;background:#fff0d5;border-radius:20px;font-weight:700;font-size:13px;padding:4px 12px}
+#outcome.good{color:#00674e;background:#d7f5ea}nav{justify-content:flex-start;margin:12px 0;font-size:14px}
+[hidden]{display:none!important}footer{margin:36px 0 0;font-size:14px}
+@media(max-width:780px){.grid,.hero{grid-template-columns:minmax(0,1fr);gap:12px}main{padding-top:24px}#list{max-height:175px}article{padding:15px}img{height:100px}dl{grid-template-columns:95px minmax(0,1fr);font-size:14px}header div{font-size:14px}}
+@media print{header,nav,#list{display:none}main{width:100%;padding:0}.grid{display:block}article{break-inside:avoid}table{font-size:10px}td,th,thead th{font-size:11px;padding:5px}}
+</style></head>
+<body>
+<header><div><strong>ContentDesk &nbsp; / &nbsp; Recognition</strong><a href="../../../docs/native-recognition/cursive/README.md">Methods and sources</a></div></header>
+<main>
+<div class="tag">@@engine@@ &nbsp; · &nbsp; Synthetic English &nbsp; · &nbsp; 48 PDF pages</div>
+<h1>Reading connected cursive</h1>
+<div class="hero">
+<div><small>Exact lines on the original 20 examples</small>
+<div class="metric"><span>@@before@@</span><i>→</i><b>@@after@@</b></div>
+<p>Character errors &nbsp; <b>@@edits@@</b> &nbsp; across 357 characters</p></div>
+<aside>The original lines informed development. The final business phrases and final name checks were held back until the spelling and name rules were fixed. All pen samples use the same synthetic stroke generator. Accuracy on human handwriting is still unknown.</aside>
+</div>
+<section><h2>Before and after</h2>
+<p>Each cell counts whole lines that match exactly. The middle column shows what the dictionary would suggest before the name safeguard. One wrong letter fails the line.</p>
+<div class="scroll"><table>
+<thead><tr><th>Test group</th><th>Previous reader</th><th>Before safeguard</th><th>New reader</th><th>Exact rate</th><th>Net gain</th><th>Character error</th></tr></thead>
+<tbody>@@summary@@</tbody></table></div>
+<p class="muted">The reader produced @@invented@@ invented values in @@blank@@ blank slots. Blanks are excluded from line accuracy. The last row checks script fonts separately.</p>
+</section>
+<section><h2>Inspect the ink</h2>
+<p>Choose a line to see its actual pixels, reference text and readings. The list includes every error, change and withheld spelling suggestion.</p>
+<nav aria-label="Filter examples">
+<select id="filter" aria-label="Test group"><option value="all">All groups</option></select>
+<select id="kind" aria-label="Outcome"><option value="all">All outcomes</option><option>Fixed</option><option>Unresolved</option><option>Protected</option><option>Regressed</option></select>
+<span class="muted" id="total" aria-live="polite"></span></nav>
+<div class="grid"><div id="list"></div>
+<article id="example"><div class="row"><span id="outcome"></span><a id="link">Original PDF</a></div>
+<img id="crop" alt="Selected handwriting from the PDF">
+<dl><dt>Reference</dt><dd id="truth"></dd><dt>Previous</dt><dd id="old"></dd><dt>New</dt><dd id="new"></dd><dt>TrOCR check</dt><dd id="raw"></dd></dl>
+<p id="explain" class="muted"></p></article></div>
+</section>
+<section><h2>What changed in ContentDesk</h2>
+<p>The reader compares the original line with a wider view. For unfamiliar lowercase English words, it scores nearby spellings against both images. A possible recipient name needs additional support from TrOCR. Raw readings and the original page stay visible to the reviewer.</p>
+<p><strong>Check every suggestion.</strong> The reader can preserve a plausible but wrong word. For example, “cheek” and “check” are both English words, and only one fits the original instruction.</p>
+</section>
+<footer><nav><a href="paired.json">Paired readings</a><a href="../../../docs/native-recognition/index.html">Earlier benchmark</a><a href="../../../examples/recognition/cursive-final.pdf">Final test pages</a></nav></footer>
+</main>
+<script>
+const cases=@@cases@@
+const $=id=>document.getElementById(id)
+for(const [key,name] of new Map(cases.map(c=>[c.key,c.name])))$('filter').add(new Option(name,key))
+function display(c,b) {
+  for(const btn of $('list').children)btn.setAttribute('aria-pressed',String(btn===b))
+  $('outcome').textContent=c.status
+  $('outcome').className=c.to===c.truth?'good':''
+  $('link').textContent=c.name+' · Page '+c.page+' / row '+c.row
+  $('link').href='../../../examples/recognition/'+c.file+'.pdf#page='+c.page
+  $('crop').src='data:image/png;base64,'+c.png
+  for(const [id,text] of Object.entries({truth:c.truth,old:c.from,new:c.to,raw:c.raw}))$(id).textContent=text||'No reading'
+  $('explain').textContent=c.held?'The safeguard withheld “'+c.held+'” because a name could be involved.':
+    c.to===c.truth?'The new suggestion matches the reference. Human review still applies.':'Check the original and enter the verified text manually.'
+}
+function list(){
+  const rows=cases.filter(c=>($('filter').value==='all'||c.key===$('filter').value)&&($('kind').value==='all'||$('kind').value===c.status))
+  $('total').textContent=rows.length+' of '+cases.length+' examples'
+  $('list').replaceChildren()
+  $('example').hidden=!rows.length
+  for(const c of rows) {
+    const b=document.createElement('button'),s=document.createElement('small')
+    s.textContent=c.status+' · Page '+c.page+' / row '+c.row
+    b.append(c.truth||'Blank',s)
+    b.onclick=()=>display(c,b)
+    $('list').append(b)
+  }
+  $('list').scrollTop=0
+  if(rows.length)display(rows[0],$('list').firstChild)
+}
+$('filter').onchange=$('kind').onchange=list
+list()
+</script></body></html>

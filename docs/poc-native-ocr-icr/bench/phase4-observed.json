@@ -1,0 +1,438 @@
+[
+  {
+    "cohort": 0,
+    "dataset": "4f193eaeeb7e47849887dc0fcd241f921fefb79dadf87b0b5c845798f6f87279",
+    "results": [
+      {
+        "kind": "notice",
+        "language": "en-AU",
+        "n": 100,
+        "correct": 100,
+        "missed": 0,
+        "invented": 0,
+        "corrections": 0,
+        "mandatory": 0,
+        "exact": 1,
+        "interval95": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "missRate": 0,
+        "correctionRate": 0,
+        "disposition": "Local target met"
+      },
+      {
+        "kind": "amount",
+        "language": "en-AU",
+        "n": 100,
+        "correct": 100,
+        "missed": 0,
+        "invented": 0,
+        "corrections": 0,
+        "mandatory": 0,
+        "exact": 1,
+        "interval95": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "missRate": 0,
+        "correctionRate": 0,
+        "disposition": "Local target met"
+      },
+      {
+        "kind": "absent",
+        "language": "en-AU",
+        "n": 100,
+        "correct": 100,
+        "missed": 0,
+        "invented": 0,
+        "corrections": 0,
+        "mandatory": 0,
+        "exact": 1,
+        "interval95": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "missRate": 0,
+        "correctionRate": 0,
+        "disposition": "Local target met"
+      },
+      {
+        "kind": "degraded",
+        "language": "en-AU",
+        "n": 100,
+        "correct": 88,
+        "missed": 0,
+        "invented": 0,
+        "corrections": 12,
+        "mandatory": 0,
+        "exact": 0.88,
+        "interval95": [
+          0.8018773199709163,
+          0.9300066263473222
+        ],
+        "missRate": 0,
+        "correctionRate": 0.12,
+        "disposition": "Manual only"
+      },
+      {
+        "kind": "handwriting",
+        "language": "en-AU",
+        "n": 100,
+        "correct": 100,
+        "missed": 0,
+        "invented": 0,
+        "corrections": 0,
+        "mandatory": 100,
+        "exact": 1,
+        "interval95": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "missRate": 0,
+        "correctionRate": 0,
+        "disposition": "Human confirmation"
+      }
+    ],
+    "errors": [
+      {
+        "family": "degraded-holdout-0-0",
+        "sha256": "3dc2c8dc71847731742e894230bf469d66f79713a19c5b1bb2b216af3823c13d",
+        "expected": "10 DAYS BEFORE RENEWAL",
+        "reading": "?0 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "20 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-0-10",
+        "sha256": "732724932015f09449da160581c662c87f1c4ee200f82a73d3517e8d43260d2b",
+        "expected": "91 DAYS BEFORE RENEWAL",
+        "reading": "?1 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "11 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-0-20",
+        "sha256": "7516ac3ae54a6d69bd58e1f0b2149a06d81fe07cb671842dbf36136434dba750",
+        "expected": "83 DAYS BEFORE RENEWAL",
+        "reading": "?3 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "13 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-0-30",
+        "sha256": "77d275b7362459a05cd1e4f72b538e3e2d24bfedc689cb9d3dd936ad1d0c6e31",
+        "expected": "75 DAYS BEFORE RENEWAL",
+        "reading": "?5 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "15 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-0-40",
+        "sha256": "6c6713b916a3a0cd023a1918fe57c503fee11f58f3286063d6e71480b02d84bc",
+        "expected": "67 DAYS BEFORE RENEWAL",
+        "reading": "?7 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "17 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-0-50",
+        "sha256": "73b3a12fac3b1dfeb798e88c4fed08c31d331c9c4e43a26b11450c2f7d7e5aea",
+        "expected": "59 DAYS BEFORE RENEWAL",
+        "reading": "?9 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "19 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-0-60",
+        "sha256": "e8ac4c6ac3dd737411e50a1476549a05c431ad2503dcb3a7b94528d1940b4005",
+        "expected": "51 DAYS BEFORE RENEWAL",
+        "reading": "?1 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "11 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-0-70",
+        "sha256": "cc679bdd3d97b0be30e83cc8644868800cd13f69e5c5c69931794ba355deeafd",
+        "expected": "43 DAYS BEFORE RENEWAL",
+        "reading": "?3 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "13 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-0-80",
+        "sha256": "7ab51030d8509cd6a6dce569278fc459b27fa03c47e69bd8e8637928f8e743db",
+        "expected": "35 DAYS BEFORE RENEWAL",
+        "reading": "?5 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "15 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-0-84",
+        "sha256": "3ceeed4e1075270125520b1d9bc9132b56f3f72ceea6f1d1666e71649ea53c28",
+        "expected": "14 DAYS BEFORE RENEWAL",
+        "reading": "14 DAYS BEF?RE RENEWAL",
+        "filledCell": false,
+        "alternativeWithIdenticalPixels": null,
+        "noDamageExact": false,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-0-87",
+        "sha256": "99696bb069594a73deb917092650664419cb7b341201281640d82ef6088db1ff",
+        "expected": "65 DAYS BEFORE RENEWAL",
+        "reading": "65 ?AYS BEFORE RENEWAL",
+        "filledCell": false,
+        "alternativeWithIdenticalPixels": null,
+        "noDamageExact": false,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-0-90",
+        "sha256": "264ce81bc8e526ed9db56b65b8dca78eb34286357bc3eb35cbd4334ed9c706b7",
+        "expected": "27 DAYS BEFORE RENEWAL",
+        "reading": "?7 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "17 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      }
+    ]
+  },
+  {
+    "cohort": 1,
+    "dataset": "097a10fbf3561121af9352f4cac68b9f8c5a51d7e442654a5cfc7b8c57f4bba1",
+    "results": [
+      {
+        "kind": "notice",
+        "language": "en-AU",
+        "n": 100,
+        "correct": 100,
+        "missed": 0,
+        "invented": 0,
+        "corrections": 0,
+        "mandatory": 0,
+        "exact": 1,
+        "interval95": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "missRate": 0,
+        "correctionRate": 0,
+        "disposition": "Local target met"
+      },
+      {
+        "kind": "amount",
+        "language": "en-AU",
+        "n": 100,
+        "correct": 100,
+        "missed": 0,
+        "invented": 0,
+        "corrections": 0,
+        "mandatory": 0,
+        "exact": 1,
+        "interval95": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "missRate": 0,
+        "correctionRate": 0,
+        "disposition": "Local target met"
+      },
+      {
+        "kind": "absent",
+        "language": "en-AU",
+        "n": 100,
+        "correct": 100,
+        "missed": 0,
+        "invented": 0,
+        "corrections": 0,
+        "mandatory": 0,
+        "exact": 1,
+        "interval95": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "missRate": 0,
+        "correctionRate": 0,
+        "disposition": "Local target met"
+      },
+      {
+        "kind": "degraded",
+        "language": "en-AU",
+        "n": 100,
+        "correct": 88,
+        "missed": 0,
+        "invented": 0,
+        "corrections": 12,
+        "mandatory": 0,
+        "exact": 0.88,
+        "interval95": [
+          0.8018773199709163,
+          0.9300066263473222
+        ],
+        "missRate": 0,
+        "correctionRate": 0.12,
+        "disposition": "Manual only"
+      },
+      {
+        "kind": "handwriting",
+        "language": "en-AU",
+        "n": 100,
+        "correct": 100,
+        "missed": 0,
+        "invented": 0,
+        "corrections": 0,
+        "mandatory": 100,
+        "exact": 1,
+        "interval95": [
+          0.9630051925239981,
+          0.9999999999999999
+        ],
+        "missRate": 0,
+        "correctionRate": 0,
+        "disposition": "Human confirmation"
+      }
+    ],
+    "errors": [
+      {
+        "family": "degraded-holdout-1-0",
+        "sha256": "879318d7a660acb0530904c7f2c7869ae70d59b51ea978eb6e0362a7a553bbfa",
+        "expected": "27 DAYS BEFORE RENEWAL",
+        "reading": "?7 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "17 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-1-10",
+        "sha256": "9e9422d08e1e3b5f920e4f50aa8b4bb18dd1f8f1b734f09866878389d8a55933",
+        "expected": "19 DAYS BEFORE RENEWAL",
+        "reading": "?9 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "29 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-1-20",
+        "sha256": "b07f422c756ee865c04ecd5afae4a1434ad933847dce0a48814b1d43e2209501",
+        "expected": "11 DAYS BEFORE RENEWAL",
+        "reading": "?1 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "21 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-1-30",
+        "sha256": "ec08e10c2b390617468aa89b608923d76d9dddc3fbbd9d4370e3d65f755afb56",
+        "expected": "92 DAYS BEFORE RENEWAL",
+        "reading": "?2 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "12 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-1-40",
+        "sha256": "f375eb4e005b2c33787b32f8e929a7dd554f8ca6b6bff9d2804250df8134fdff",
+        "expected": "84 DAYS BEFORE RENEWAL",
+        "reading": "?4 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "14 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-1-50",
+        "sha256": "f604aac23690aff7fbf0ebe607881ace9ed6d05277482230f4ed543ea242efdd",
+        "expected": "76 DAYS BEFORE RENEWAL",
+        "reading": "?6 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "16 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-1-60",
+        "sha256": "f558b3097aa2d88ae3ea5def3c92750521e0871af08c83a138e5f4f802738f67",
+        "expected": "68 DAYS BEFORE RENEWAL",
+        "reading": "?8 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "18 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-1-70",
+        "sha256": "dc8898d8ee44f764865c5e767e4855b8563ebf8df97fbbf36e4f45e379b6b7e8",
+        "expected": "60 DAYS BEFORE RENEWAL",
+        "reading": "?0 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "10 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-1-80",
+        "sha256": "736c01ea0e5723347a0affdb6e0f6fd646546219159641446fb536cc15473b4c",
+        "expected": "52 DAYS BEFORE RENEWAL",
+        "reading": "?2 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "12 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-1-84",
+        "sha256": "3bcc67cbbc16156eaec96cfb98ffc88d173fbdd8774e96b881b55e772b9eec35",
+        "expected": "31 DAYS BEFORE RENEWAL",
+        "reading": "31 DAYS BEF?RE RENEWAL",
+        "filledCell": false,
+        "alternativeWithIdenticalPixels": null,
+        "noDamageExact": false,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-1-87",
+        "sha256": "cd1d8008f8aa4fcc0febb275912015f01f019d87fc95e69a5a858b7d2518293d",
+        "expected": "82 DAYS BEFORE RENEWAL",
+        "reading": "82 ?AYS BEFORE RENEWAL",
+        "filledCell": false,
+        "alternativeWithIdenticalPixels": null,
+        "noDamageExact": false,
+        "cleanExact": true
+      },
+      {
+        "family": "degraded-holdout-1-90",
+        "sha256": "30f4d700947bcba8a615b348ce045cf7702d09f11ecdc97a8c6a2d7416aa7099",
+        "expected": "44 DAYS BEFORE RENEWAL",
+        "reading": "?4 DAYS BEFORE RENEWAL",
+        "filledCell": true,
+        "alternativeWithIdenticalPixels": "14 DAYS BEFORE RENEWAL",
+        "noDamageExact": true,
+        "cleanExact": true
+      }
+    ]
+  }
+]

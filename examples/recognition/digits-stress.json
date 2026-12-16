@@ -1,0 +1,117 @@
+{
+  "sha256": "12584b64cf97e4c9e3796090b7e39d9abb0a5469b11c965717181a5a0f83aab7",
+  "pages": [
+    {
+      "page": 1,
+      "variant": "free pen",
+      "quality": "tilted",
+      "rows": [
+        "002278",
+        "033868",
+        "079336",
+        "",
+        "138682",
+        "211906"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 2,
+      "variant": "free pen",
+      "quality": "faded",
+      "rows": [
+        "299008",
+        "399988",
+        "",
+        "514846",
+        "643582",
+        "786196"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 3,
+      "variant": "free pen",
+      "quality": "tilted",
+      "rows": [
+        "942688",
+        "",
+        "113058",
+        "297306",
+        "495432",
+        "707436"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 4,
+      "variant": "free pen",
+      "quality": "faded",
+      "rows": [
+        "",
+        "933318",
+        "173078",
+        "426716",
+        "694232",
+        "275626"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 5,
+      "variant": "free pen",
+      "quality": "tilted",
+      "rows": [
+        "570898",
+        "880048",
+        "203076",
+        "539982",
+        "890766",
+        ""
+      ],
+      "columns": 1
+    },
+    {
+      "page": 6,
+      "variant": "free pen",
+      "quality": "faded",
+      "rows": [
+        "255428",
+        "633968",
+        "326386",
+        "732682",
+        "",
+        "152856"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 7,
+      "variant": "free pen",
+      "quality": "tilted",
+      "rows": [
+        "586908",
+        "034838",
+        "496646",
+        "",
+        "272332",
+        "761896"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 8,
+      "variant": "free pen",
+      "quality": "faded",
+      "rows": [
+        "265338",
+        "782658",
+        "",
+        "313856",
+        "158932",
+        "717886"
+      ],
+      "columns": 1
+    }
+  ]
+}

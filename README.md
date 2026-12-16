@@ -31,14 +31,42 @@ A case officer can find a customer, file a document and retrieve an exact revisi
 
 ## Start here
 
+**Phase 10 · Private model controls** · [Operating guide and results](docs/phase-10.md) · [Playwright review](ReviewPhase10.cmd). Review 17 checks individually, including a source withdrawal and an unsafe candidate. Model training and promotion stay disabled.
+
+**Phase 9 · Independent scale campaigns** · [Operating guide and results](docs/phase-9.md) · [Playwright review](ReviewPhase9.cmd). Open `ReviewPhase9.cmd` for 18 individually approved checks. Separate local samples use a million and 1.25 million synthetic documents. The seven- and ten-billion scenarios remain projections.
+
+**Phase 8 · Replacement readiness** · [Guide and evidence](docs/phase-8.md) · [Playwright review](ReviewPhase8.cmd). Open `ReviewPhase8.cmd` to approve 15 checks individually. Local self-comparisons exercise the measurement method and a reversible cutover. No incumbent systems were measured.
+
+**Phase 7 · Cell capacity** · [Operating guide and local results](docs/phase-7.md) · [Phase 7 Playwright launcher](ReviewPhase7.cmd). Open `ReviewPhase7.cmd` for 16 individual approvals covering search, live partition moves, recovery and degraded scans. The million-revision backup exercise requires 1.1 GB free on the temporary drive.
+
+**Local OCR and handwriting review** · [Try a scanned document](docs/native-recognition/README.md) · [Compare eight handwriting styles and names](docs/native-recognition/hands/index.html) · [Original OCR benchmark](docs/native-recognition/index.html). Upload a [synthetic sample PDF](examples/recognition/cursive-transfer.pdf) and choose **Read scan · OCR / ICR** in Document details. Setup is separate from the base workspace. All suggestions require review.
+
+**Phase 6 · Enterprise operations** · [Local results and operating guide](docs/phase-6.md) · [Phase 6 Playwright launcher](ReviewPhase6.cmd). Open `ReviewPhase6.cmd` to review 18 checks individually. The million-revision drill uses temporary local storage. The guide separates single-scan results by damage type and form layout.
+
+**Phase 5 · Renewal pilot** · [Walkthrough, results and remaining gates](docs/phase-5.md) · [Phase 5 Playwright launcher](ReviewPhase5.cmd). Double-click `ReviewPhase5.cmd` for 15 individually approved cases. Use `ContentDesk.cmd` and select **Renewal review** under CUST1001 for the live synthetic pilot. The [Phase 4 recapture results](docs/phase-4.md#second-capture-results) distinguish the original image from a second scan.
+
+**Phase 4 · Evidence review and administration** · [Operator guide and results](docs/phase-4.md) · [Phase 4 Playwright launcher](ReviewPhase4.cmd). Double-click `ReviewPhase4.cmd` locally for 16 individual approvals. For hands-on use, run `ContentDesk.cmd`, open the [local workspace](http://127.0.0.1:4173/) and select **Evidence review** for CUST1001 or **Admin login**. The local terminal displays the temporary administrator code. Degraded scans and handwriting require manual review.
+
+**Phase 3 · Reversible migration** · [Walk through the rehearsal](docs/phase-3.md) · [Phase 3 Playwright launcher](ReviewPhase3.cmd). Double-click `ReviewPhase3.cmd` locally for the 12 approval steps. Use `pnpm run demo:phase3` to drive the migration yourself. The synthetic rehearsal leaves Gates 1–3 open.
+
+**[Open the Playwright test review](ReviewTests.cmd)** by double-clicking `ReviewTests.cmd` locally on the prepared Windows machine, or run `pnpm run review:tests` with Node 24, Playwright and Chrome. Preview any test in the queue. **Approve & run test** runs one case. Inspect the browser captures or service output, then **Accept & continue** to unlock the next approval. A failure or **Reject & hold** requires a passing retry.
+
+Reloading the review keeps your place. Closing it ends the session. A new launch starts from the first test. Decision logs are saved locally under `.local/reviews/` after the first approval. The review uses synthetic data, excludes live AWS operations and leaves release decisions unchanged.
+
+**Phase 2 local development** · [Review working agreements and statement reprints](docs/verification.html#P2.1) · [Run the synthetic examples](docs/phase-2.md) · [Close the four open Phase 1 requirements](docs/phase-1-closeout.md)
+
+**[Start the Phase 1 verification walkthrough](docs/verification.html)** · [Step-by-step test guide](docs/phase-1.md) · [Acceptance criteria for all nine phases](docs/acceptance.md)
+
+Open this folder in VS Code with Markdown Preview Enhanced for live document previews. Open the HTML walkthrough in a browser to step through the saved results.
+
 From this folder on the prepared Windows machine, choose one command. Keep the terminal open. If a server is already running, use its link.
 
 | Mode | Command | Open |
 | --- | --- | --- |
 | Local SQLite | `.\ContentDesk.cmd` | [Local workspace](http://127.0.0.1:4173) |
-| Private AWS storage | `.\ContentDesk.cmd --aws` | [Sydney workspace](http://127.0.0.1:4174) |
+| Approved, billable AWS test only | [Prepare the temporary Sydney stack](docs/aws.md) before using `.\ContentDesk.cmd --aws` | [Sydney workspace](http://127.0.0.1:4174) |
 
-The two stores are independent. On another machine install Node.js 24 and pnpm 11, then run `pnpm install --frozen-lockfile`. Use `pnpm start` or `pnpm run start:aws`. AWS mode also needs an authenticated AWS CLI v2 profile and the storage stack. [Operations and costs](docs/aws.md) covers startup, verification, stopping and retirement.
+The two stores are independent. On another machine install Node.js 24 and pnpm 11, then run `pnpm install --frozen-lockfile`. Use `pnpm start` for local work. The optional `pnpm run start:aws` requires an authenticated AWS CLI v2 profile and a confirmed target account. It creates a temporary stack and attempts to remove all its test data on exit. Follow [Operations and costs](docs/aws.md) to verify retirement.
 
 ## Two-minute demo
 
@@ -63,9 +91,14 @@ The two stores are independent. On another machine install Node.js 24 and pnpm 1
 
 ## Verify
 
+If PowerShell cannot find pnpm on the prepared Windows machine, run `.\scripts\pnpm.cmd run verify:phase1` from the project root. You can use `.\scripts\pnpm.cmd` in place of `pnpm` for any command below. The launcher uses the bundled Codex runtime for that command only.
+
 - `pnpm test` runs the offline suite. `node --test` is equivalent.
+- `pnpm run qualify:local` exercises the [Phase 1 custody and recovery drill](docs/phase-1.md). It generates 10,000 synthetic documents in isolated SQLite storage and checks 15,000 restored revisions. It never connects to AWS.
 - `pnpm run scale` prints three illustrative scenarios.
 - `pnpm run aws:check` checks the signed-in identity and validates the template with AWS.
-- `pnpm run aws:smoke` **writes two small synthetic revisions** to the configured development stack and reads them back. Run it only in the intended account.
+- `pnpm run verify:phase1` refreshes the [guided report](docs/verification.html) with Phase 1 tests, restore drill and two browser layouts.
+- `pnpm run verify:phase2` refreshes the same report with both phases. Use `pnpm run demo:phase2` for the two isolated service examples. Neither command connects to AWS.
+- `pnpm run aws:cycle` **creates billable test storage**, writes and verifies two synthetic revisions and tears down its own stack. Use only for an approved test window. `pnpm run aws:destroy` previews residual storage. See the [runbook](docs/aws.md).
 
 No model API, access key in the repo, hosted website or public bucket is required. The prototype has not been qualified for regulated records or billion-document workloads.

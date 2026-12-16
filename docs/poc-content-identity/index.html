@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Can a file identify itself? - ContentDesk research</title>
+<style>
+:root{--ink:#0a3434;--night:#062f30;--green:#006653;--muted:#465e5b;--paper:#faf9f3;--mint:#a1f1cf;--pale:#e1f3e8;--rule:#c6d2c9;--gold:#ffcf66;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.56 "Segoe UI",sans-serif}
+html{scroll-padding-top:24px}
+main{overflow:clip}
+h1,h2,h3,p,figure,pre,dl,dd,ul,ol{margin:0}
+h1,h2,.serif{font:400 clamp(40px,4.6vw,68px)/1.04 Georgia,serif;letter-spacing:-.048em;text-wrap:balance}
+h2{font-size:clamp(35px,3.65vw,54px);max-width:24em}
+h3{font-size:21px;letter-spacing:-.02em;line-height:1.22;margin:0 0 .45em}
+h3+p{margin:0}
+strong,b{font-weight:650}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{color:#994010}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #c7651b;outline-offset:4px}
+code,pre,.label,.num,.micro{font-family:var(--mono);font-size:.92em}
+code{overflow-wrap:anywhere}
+.label,.num,.micro{font-size:13px;line-height:1.45;font-weight:bold;letter-spacing:.08em;text-transform:uppercase}
+.label,.num{color:var(--green)}
+.label{display:flex;align-items:center;gap:13px;margin-bottom:14px}
+.label:before{content:"";width:29px;background:currentColor;height:2px}
+.wrap{width:min(1140px,89%);margin:auto}
+.page{padding:76px 0;border-bottom:1px solid var(--rule)}
+.tint{background:#eef3eb}
+nav,header,.hero,.row,.brand,.actions,.checks,.picks,.sampletop,.path,.links{display:flex;align-items:center}
+nav,header,.sampletop,.links{justify-content:space-between}
+header{height:77px;border-bottom:1px solid #ffffff40}
+.brand{font-size:23px;letter-spacing:-1px;font-weight:650;gap:11px}
+.brand svg{width:29px;height:33px}
+nav{gap:28px;font-size:15px}
+nav a,.actions a,.links a{color:inherit;text-decoration:none}
+nav a:hover,.links a:hover,.actions a:hover{color:var(--gold)}
+.dark{background:var(--night);color:var(--paper)}
+.dark .label,.dark .num{color:var(--mint)}
+.hero{gap:6%;padding:66px 0 74px}
+.hero>div{flex:1 1 48%}
+h1{font-size:clamp(54px,6.05vw,86px);max-width:8.4em}
+h1 em{color:var(--mint);font-weight:400}
+.hero p{color:#dcece4;max-width:29em;margin-top:22px;font-size:19px;line-height:1.52}
+.actions{gap:24px;margin-top:30px;flex-wrap:wrap;font-size:16px;font-weight:600}
+.actions .cta{display:inline-block;background:var(--gold);border-radius:6px;color:var(--ink);padding:13px 21px}
+.actions .cta:hover{background:#ffe0a1;color:var(--ink)}
+.figure{flex:1 1 46%;max-width:530px}
+.figure svg{display:block;width:100%;height:auto}
+.intro{padding:46px 0 56px}
+.grid2,.grid3,.identity,.decision,.workbench,.refs{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.grid3{grid-template-columns:repeat(3,1fr)}
+.intro .grid3{margin-top:26px}
+.intro h2{font-size:clamp(32px,3vw,46px)}
+.grid3>article{border-top:1px solid #839f92;padding-top:16px}
+.grid3 .num{display:block;margin-bottom:9px}
+.lead{font-size:20px;line-height:1.48;color:#344f4b;max-width:48em;margin:16px 0 28px}
+.grid2,.grid3{margin-top:28px}
+.note{margin-top:26px;background:var(--pale);padding:20px 24px;border-left:4px solid var(--green)}
+.warn{background:#fff1d1;border-color:#c3820b}
+.small,figcaption{font-size:15px;color:var(--muted);line-height:1.52}
+.small{margin-top:16px}
+.grid2 article p+p{margin-top:12px}
+.ref{font:600 .78em var(--mono);vertical-align:super;white-space:nowrap;text-decoration:none;padding:0 .12em}
+.ref:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:16px;line-height:1.46}
+th,td{padding:15px 19px 15px 0;vertical-align:top;border-bottom:1px solid var(--rule)}
+th:last-child,td:last-child{padding-right:0}
+thead th{font:600 13px/1.45 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--green);border-bottom:2px solid var(--ink)}
+tbody th{font-weight:650;width:21%}
+td:first-of-type{width:38%}
+td em,th em{display:block;color:var(--green);font:600 13px/1.3 var(--mono);margin-top:5px}
+tr.pick{background:#e0f1e5}
+tr.pick th{padding-left:12px}
+table+h3,.note+h3,.grid2+h3{margin-top:30px}
+.decision{grid-template-columns:1fr 2fr;padding:20px 0;border-top:1px solid var(--rule);gap:26px}
+.decision h3{margin:3px 0 0;font-size:20px}
+.decision small{display:block;margin-bottom:5px;color:var(--green);font:bold 13px var(--mono)}
+.path{align-items:stretch;gap:6px;counter-reset:step;margin:24px 0;padding:0;list-style:none}
+.path li{background:var(--night);padding:18px;flex:1;color:white}
+.path li:before{counter-increment:step;content:"0" counter(step) "  →";display:block;color:var(--mint);font:600 15px var(--mono);margin-bottom:10px}
+.path li:last-child:before{content:"05  ✓"}
+.path b{font-size:18px;display:block;margin-bottom:4px}
+.path span{display:block;font-size:15px;line-height:1.4;color:#d7ebe6}
+.identity{grid-template-columns:1fr 1.1fr;margin:24px 0;gap:18px}
+.identity pre,.codebox{background:var(--ink);color:#e8fff4;padding:22px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.identity pre span{color:var(--gold)}
+.identity aside{background:var(--pale);padding:22px}
+.identity aside p+p{margin-top:10px}
+button,summary{font:inherit;color:inherit;cursor:pointer}
+button{background:transparent;border:1px solid #92aba1;border-radius:5px;padding:9px 14px;line-height:1.25}
+button:hover{background:#d7efe2}
+button[aria-pressed=true]{background:var(--night);border-color:var(--night);color:var(--paper)}
+.picks{gap:7px;flex-wrap:wrap;font-size:15px;font-weight:600}
+#formats{border-bottom:1px solid var(--rule);padding-bottom:17px}
+#formats button{font-size:16px;min-width:110px}
+.workbench{background:#fffef9;border:1px solid #a6bfb3;border-radius:9px;box-shadow:0 12px 30px #15382409;padding:25px;grid-template-columns:230px minmax(0,1fr);gap:24px}
+.workbench .picks{grid-column:1/-1}
+.scenarios{display:flex;flex-direction:column;gap:5px}
+.scenarios button{text-align:left;border-color:transparent;font-size:16px;padding:11px 13px}
+.scenarios button[aria-pressed=true]{background:#c8ecdb;color:var(--ink);font-weight:600}
+.scenarios .num{padding:5px 12px}
+.sampletop{gap:10px;flex-wrap:wrap;font:600 15px var(--mono)}
+.sample{padding:17px 21px;background:#f1f3ee;border-top:2px solid var(--night)}
+#extract{font:23px/1.33 Georgia,serif;margin:15px 0}
+#extract mark{background:var(--gold);color:inherit;padding:1px 3px}
+#media{margin:12px 0}
+audio{width:min(100%,390px);display:block}
+video{max-width:100%;display:block}
+#carrier{margin:0;font-size:14px;overflow-wrap:anywhere}
+#verdict{background:var(--pale);border-left:4px solid var(--green);padding:15px 19px;margin-top:16px}
+#verdict[data-state=fail]{background:#ffe4d9;border-color:#ae3c1a}
+#verdict[data-state=review]{background:#fff0ca;border-color:#9b5b00}
+#verdict h3{margin-bottom:6px}
+#verdict p{font-size:16px}
+.checks{gap:18px;flex-wrap:wrap;font:bold 14px/1.4 var(--mono);margin-top:13px}
+details{margin-top:15px;border-top:1px solid var(--rule);padding-top:12px}
+summary{font-weight:600;color:var(--green);font-size:15px}
+.codebox{margin-top:14px;font-size:14px}
+.refs{gap:0 34px;counter-reset:refs;list-style:none;padding:0}
+.refs li{padding:10px 0 10px 38px;border-top:1px solid var(--rule);position:relative;line-height:1.35;font-size:15px}
+.refs li:before{position:absolute;left:0;top:12px;counter-increment:refs;content:counter(refs,decimal-leading-zero);font:600 14px var(--mono);color:var(--muted)}
+.refs li:target{background:#ffebb2}
+.refs a{font-weight:600}
+.refs span{display:block;margin-top:4px;color:var(--muted);font-size:14px}
+.links{padding:28px 0;gap:20px;flex-wrap:wrap}
+.print{display:none}
+@media screen and (max-width:960px){
+ .grid3{gap:20px}.hero{gap:2%}nav{gap:16px}.hero p{font-size:17px}.actions{gap:15px}.workbench{grid-template-columns:186px minmax(0,1fr);gap:14px;padding:18px}
+ .path li{padding:13px}.path b{font-size:16px}.figure{flex-basis:50%}
+}
+@media screen and (max-width:780px){
+ body{font-size:16px}.hero{display:block;padding:40px 0 34px}.figure{margin:34px auto 0;max-width:470px}
+ header{height:auto;padding:18px 0;gap:15px;align-items:start;flex-direction:column}nav{width:100%;justify-content:flex-start;flex-wrap:wrap;font-size:14px;gap:7px 17px}
+ .hero p{margin-top:16px}.actions{margin-top:20px;font-size:15px}.actions .cta{padding:12px 14px}
+ .page,.intro{padding:42px 0}.grid2,.grid3,.identity,.refs,.decision,.workbench{grid-template-columns:minmax(0,1fr);gap:20px}
+ .decision{gap:9px}.refs{gap:0}.scenarios{display:grid;grid-template-columns:1fr 1fr;gap:3px}.scenarios .num{grid-column:1/-1}
+ .scenarios button{padding:9px 7px;font-size:14px;border-color:#ccd7cf}
+ .path{display:grid;grid-template-columns:1fr}.path li{padding:13px 15px}.path li:before{float:left;margin:3px 12px 0 0}.path span{margin-left:0;clear:both}
+ .lead{font-size:18px;margin-bottom:19px}h3{font-size:19px}
+ th,td{font-size:15px}.note,.identity pre,.identity aside{padding:16px}
+ #formats{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding-bottom:14px}#formats button{font-size:14px;min-width:0;padding:10px 4px}
+ .workbench{padding:13px;gap:13px}.sample,#verdict{padding:14px}.checks{gap:6px 15px}#extract{font-size:20px}
+}
+@media screen and (max-width:650px){
+ table,tbody,tr,th,td{display:block}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ tbody th,td:first-of-type{width:auto}tr{padding:15px 0;border-top:1px solid #9fb9a8}
+ th,td{padding:0;border:0}td{margin-top:10px}td:before{display:block;content:attr(data-label);font:600 12px var(--mono);color:var(--green);margin:0 0 4px;text-transform:uppercase}
+ tbody th{font-size:18px}tr.pick{padding:15px 12px}tr.pick th{padding:0}
+ h1{font-size:clamp(44px,12.7vw,62px)}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:7px 10px}.label{font-size:12px}.hero .label{letter-spacing:.04em}.figure{margin-top:28px}
+}
+.vault{background:white;border:1px solid #a6bfb3;border-radius:8px;padding:20px;margin-top:21px}
+#privateResult{border-top:1px solid var(--rule);margin-top:17px;padding-top:15px}
+#privateTitle{margin-top:10px}
+#privateBytes{background:var(--night);color:var(--mint);padding:15px 18px;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:14px}
+#privateBytes:empty{display:none}
+#privateResult[data-state=blocked] h3{color:#9b3217}
+.printname{display:none}
+@media print{.printname{display:inline}#private .identity{margin-block:15px}#private .grid2{margin-top:14px}}
+@media screen and (max-width:650px){.vault{padding:13px}#modes{display:grid;grid-template-columns:1fr 1fr}#modes button{font-size:14px;padding:10px 5px}}
+@media screen{#private .exampleFields{display:none}}
+</style>
+<style>
+@page{size:A4;margin:15mm 15mm 18mm}
+@media print{
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{font:10.4pt/1.38 "Segoe UI",sans-serif;background:white}
+ .wrap{width:100%}main{overflow:visible}
+ nav,.actions,.screen,footer,.workbench{display:none!important}.print{display:block}
+ .page{padding:0;border:0;break-before:page}.tint{background:white}
+ .dark>.wrap{width:91%}header{height:52px}.brand{font-size:17px}.brand svg{width:21px}.hero{padding:28px 0 35px;gap:2%}
+ h1{font-size:35pt}.hero p{font-size:11pt;margin-top:14px}.hero .label{font-size:8pt}
+ h2,.intro h2{font-size:27pt}h3,.decision h3{font-size:13pt}.num,.label,.micro{font-size:9pt}
+ .label{margin-bottom:12px}.intro{padding:30px 0 0}.lead{font-size:12.6pt;margin:13px 0 21px}
+ .grid2,.grid3,.intro .grid3{margin-top:19px;gap:18px}
+ .grid3>article{padding-top:10px}
+ .note{margin-top:17px;padding:12px 16px}.identity{margin:18px 0;gap:12px}
+ .identity pre,.identity aside{padding:15px}.identity pre{font-size:9.4pt}
+ table,.path span{font-size:9.8pt;line-height:1.34}thead th,td em,th em,.decision small{font-size:8.6pt}
+ th,td{padding:10px 11px 10px 0}tbody th{width:21%}
+ tr,.decision,.note{break-inside:avoid}
+ .decision{padding:11px 0;gap:19px}
+ #pilot .decision{padding:8px 0;grid-template-columns:1fr 2.65fr}
+ #pilot th,#pilot td{padding-block:7px}
+ #pilot .lead{margin-bottom:15px}
+ #pilot .small{margin-top:9px}.small,figcaption{font-size:9.6pt}
+ .refs{gap:0 22px}.refs li{padding:7px 0 7px 28px;font-size:9.9pt;line-height:1.29}
+ .refs span{font-size:9pt;margin-top:2px}.refs li:before{font-size:9pt;top:9px}
+ .path{gap:3px;margin:16px 0}.path li{padding:10px}.path b{font-size:11pt}.path li:before{font-size:10pt;margin-bottom:5px}
+ table+h3,.note+h3,.grid2+h3{margin-top:19px}
+ a{color:var(--green)}
+}
+</style>
+</head>
+<body id="top">
+<main>
+<section aria-labelledby="title">
+<div class="dark"><div class="wrap">
+<header>
+<div class="brand"><svg viewBox="0 0 30 34" aria-hidden="true" fill="none" stroke="#a1f1cf" stroke-width="2.4"><path d="M21 1.5H2V27h6M8 7h14l6 6v19H8Z"/><path d="M14 18h9m-9 6h6" stroke="#ffcf66"/></svg>ContentDesk</div>
+<nav aria-label="Report"><a href="#lab">Experiment</a><a href="#options">Options</a><a href="#tradeoffs">Pros &amp; cons</a><a href="#private">Private data</a><a href="#pilot">Pilot</a><a href="#sources">Sources</a></nav>
+<span class="print micro">Research brief &nbsp; / &nbsp; 16 Dec 2026</span>
+</header>
+<div class="hero">
+<div>
+<div class="label">Research &amp; proof of concept</div>
+<h1 id="title">Can a file <em>identify itself?</em></h1>
+<p>A contract says “60 calendar days”. What if the words a person reads were also the fields a computer could search, verify and carry to another system?</p>
+<div class="actions"><a class="cta" href="#lab">Try four files ↓</a><a href="#options">Compare the options →</a></div>
+</div>
+<figure class="figure">
+<svg viewBox="0 0 490 361" role="img" aria-label="A single 60 in an agreement is both the visible notice period and the value of the noticeDays field. The signature covers the document through its digest.">
+<defs><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#80d6be" opacity=".31"/></pattern></defs>
+<rect width="490" height="361" fill="url(#dots)"/>
+<path fill="#458270" d="M49 40H405L451 86V236H49Z"/>
+<path fill="#faf9f3" d="M39 30H395L441 76V226H39Z"/>
+<path fill="#aadcca" d="M395 30V76H441Z"/>
+<g font-family="Consolas,monospace" font-size="14" font-weight="bold" fill="#006653" letter-spacing="1">
+<text x="69" y="68">AGREEMENT   /   § 7.2</text></g>
+<path d="M69 87H410M69 188H410" stroke="#b9cbc1"/>
+<rect x="125" y="103" width="39" height="36" rx="3" fill="#ffcf66"/>
+<g font-family="Georgia,serif" font-size="26" fill="#0a3434">
+<text x="69" y="130">Give</text><text x="144.5" y="130" text-anchor="middle">60</text><text x="172" y="130">calendar days</text><text x="69" y="162">of written notice.</text></g>
+<path d="M144 103V95H351V275" stroke="#bd7400" stroke-width="2.2" stroke-dasharray="5 4" fill="none"/>
+<rect x="56" y="262" width="409" height="74" rx="6" fill="#0b4644" stroke="#75bda6"/>
+<text x="78" y="289" fill="#a1f1cf" font-family="Consolas,monospace" font-size="13" font-weight="bold" letter-spacing="1.1">MACHINE-READABLE FIELD</text>
+<g font-family="Consolas,monospace" font-size="22"><text x="78" y="316" fill="white">noticeDays</text><text x="220" y="316" fill="#a1f1cf">=</text><text x="247" y="316" fill="#ffcf66" font-weight="bold">60</text></g>
+<circle cx="351" cy="262" r="6.5" fill="#ffcf66"/>
+<g transform="translate(405 299)" fill="none" stroke="#a1f1cf" stroke-width="2.5"><circle r="17"/><path d="m-9 0 6 6 12-13"/></g>
+</svg>
+</figure>
+</div></div></div>
+<div class="wrap intro">
+<h2>One record, two ways to read it</h2>
+<p class="lead">Define a record as the exact content, a description of what it means and evidence of who made that description. Manage them as one versioned unit. A person opens the original. Software reads the facts and checks their source.</p>
+<div class="grid3">
+<article><span class="num">01 / Create</span><h3>Write a fact once</h3><p>When you control the format, give a visible value a field name and type. Generate the document and search entry from that same value.</p></article>
+<article><span class="num">02 / Receive</span><h3>Keep the original intact</h3><p>For any incoming file, issue a signed description that includes its fingerprint. Bundle both into one portable file when they travel.</p></article>
+<article><span class="num">03 / Recover</span><h3>Recognise a copy</h3><p>Use a surviving reference or a fingerprint to find possible records. Check the exact filing and current rights before acting.</p></article>
+</div>
+<div class="note warn"><strong>The limit on “always”.</strong> Imagine two customers receive the same blank form. Remove the envelopes and both files are identical. Nothing inside either copy can tell you who received it. A guarantee is possible for an intact, verified record. A detached copy can be ambiguous.</div>
+<p class="small screen"><a href="#private">Try a PDF with encrypted customer fields →</a></p>
+<p class="small">ContentDesk design study · 16 December 2026 · Synthetic examples only · The proposed service changes have not been deployed.</p>
+</div>
+</section>
+<section class="page tint" id="lab"><div class="wrap">
+<div class="label">01 / Offline experiment</div>
+<h2>What survives the journey?</h2>
+<p class="lead">Start with a signed record. Rename it, edit it or take the native file out. Compare what the file says about itself with what a verifier can establish.</p>
+<div class="workbench">
+<div class="picks" id="formats" role="group" aria-label="Choose a synthetic file">
+<button data-file="document" aria-pressed="true">HTML terms</button>
+<button data-file="pdf" aria-pressed="false">Legacy PDF</button>
+<button data-file="audio" aria-pressed="false">WAV audio</button>
+<button data-file="video" aria-pressed="false">WebM video</button>
+</div>
+<div class="scenarios" id="scenarios" role="group" aria-label="Choose a change">
+<div class="num">Apply one change</div>
+<button data-case="intact" aria-pressed="true">Intact record</button>
+<button data-case="rename" aria-pressed="false">Rename the file</button>
+<button data-case="edit" aria-pressed="false">Edit the content</button>
+<button data-case="claim" aria-pressed="false">Alter the filing ID</button>
+<button data-case="bare" aria-pressed="false">Keep native file only</button>
+<button data-case="strip" aria-pressed="false">Erase the native ID</button>
+<button data-case="twice" aria-pressed="false">File it twice</button>
+</div>
+<div>
+<div class="sample">
+<div class="sampletop"><span id="filename">Synthetic sample</span><span id="size"></span></div>
+<div id="extract"></div><div id="media"></div>
+<p class="small" id="carrier"></p>
+</div>
+<div id="verdict" role="status" aria-atomic="true">
+<h3 id="outcome">Checking the sample…</h3><p id="why">The experiment needs JavaScript and Web Crypto. The rest of this report works without them.</p>
+<div class="checks"><span id="sig"></span><span id="digest"></span></div>
+</div>
+<details><summary>Inspect the fields and SHA-256</summary><pre class="codebox" id="fields"></pre></details>
+</div>
+</div>
+<p class="small screen">Your browser checks pre-signed fixtures locally. Each change starts again from the original. Native previews use only the fixed samples. No upload, customer directory or live access decision is involved.</p>
+<div class="print">
+<table>
+<thead><tr><th>Change</th><th>Observed evidence</th><th>Decision</th></tr></thead>
+<tbody>
+<tr><th>Copy or rename</th><td>The signature and full file hash still match.</td><td>Identify the signed filing and exact revision.</td></tr>
+<tr><th>Edit the file</th><td>The description still verifies. The bytes fail the digest check.</td><td>Reject the pair. A legitimate edit needs its own revision.</td></tr>
+<tr><th>Alter filing ID</th><td>The old signature fails even though the file is identical.</td><td>Reject the claim. Matching bytes alone cannot validate it.</td></tr>
+<tr><th>Remove package</th><td>Three files retain their reference. The legacy PDF carries none.</td><td>Look up candidates if permitted. No offline filing proof remains.</td></tr>
+<tr><th>Erase native ID</th><td>Blanking the reference changes the hash in three files. There is no such field in the PDF.</td><td>Reject a changed pair. An intact PDF package still verifies.</td></tr>
+<tr><th>File twice</th><td>Two signed descriptions refer to identical bytes and different filings.</td><td>Keep both. Never pick a customer from the digest alone.</td></tr>
+</tbody></table>
+</div>
+<h3 style="margin-top:1.4em">What the four fixtures contain</h3>
+<table>
+<thead><tr><th>Native file</th><th>Built into the native bytes</th><th>Original → package size</th></tr></thead>
+<tbody>
+<tr><th>HTML agreement</th><td>A labelled notice period and source ID.</td><td>299 → 1,139 bytes</td></tr>
+<tr><th>Imported PDF</th><td>Clause text only. No source ID.</td><td>730 → 1,677 bytes</td></tr>
+<tr><th>WAV recording</th><td>A source reference in the audio header.</td><td>16,654 → 22,922 bytes</td></tr>
+<tr><th>WebM clip</th><td>A source reference in the segment title.</td><td>37,920 → 51,277 bytes</td></tr>
+</tbody></table>
+<p class="small">The example packages use JSON and Base64url for readability. Sizes are for the supplied UTF-8 files with LF line endings. The signature covers the exact encoded description, which includes the native file’s SHA-256 and length. The sample key is pinned in the verifier. Trust in the verifier itself is assumed. <a class="ref" href="#s22">[22]</a><a class="ref" href="#s23">[23]</a></p>
+<div class="note"><strong>Try this first.</strong> Change the HTML clause from 60 to 30 days. The filing label still looks genuine. The digest exposes the edit. Now switch to two filings. Both signatures are valid, yet the file alone cannot identify the intended case.</div>
+</div></section>
+<section class="page" id="options"><div class="wrap">
+<div class="label">02 / Decision</div>
+<h2>Six ways to join content and context</h2>
+<p class="lead">Choose by who creates the file, what must survive transfer and whether the recipient needs the original application. These methods can work together.</p>
+<table>
+<thead><tr><th>Approach</th><th>What travels with the file</th><th>Trade-off and recommendation</th></tr></thead>
+<tbody>
+<tr class="pick"><th>1. Describe the value where it appears<em>New content</em></th><td>One labelled value serves readers and software. HTML microdata is a simple example. A templating system can also generate several views from one typed source. <a class="ref" href="#s1">[1]</a><a class="ref" href="#s2">[2]</a></td><td>Best fit for statements and forms we generate. Requires a schema, a renderer and a check that every visible field agrees with the source.</td></tr>
+<tr><th>2. Use native fields<em>Native application</em></th><td>Store a source reference in an existing format field such as XMP, a Word property or an audio header. The file still opens directly. <a class="ref" href="#s4">[4]</a><a class="ref" href="#s5">[5]</a><a class="ref" href="#s8">[8]</a></td><td>Useful for discovery. Saving, conversion or privacy tools can remove fields. Writing them after receipt changes the original. <a class="ref" href="#s6">[6]</a></td></tr>
+<tr><th>3. Sign inside the format<em>Provenance</em></th><td>A C2PA manifest can bind claims to covered parts of supported assets, with source relationships and editing history. <a class="ref" href="#s7">[7]</a></td><td>Evaluate for controlled media pipelines. Coverage and exclusions depend on format. Preserve an independent hash of the final stored file.</td></tr>
+<tr class="pick"><th>4. Sign a portable package<em>All incoming formats</em></th><td>The native file stays byte-for-byte intact inside a container with signed facts. ETSI ASiC-E is an existing multi-file option. <a class="ref" href="#s17">[17]</a></td><td>Recommended baseline for exchange. A verifier opens the package. Extracting only the original may leave its filing information behind.</td></tr>
+<tr><th>5. Resolve by fingerprint<em>Existing estate</em></th><td>No rewrite. Recompute SHA-256 from any intact copy. Search only the authorised catalogue for possible filings. <a class="ref" href="#s13">[13]</a></td><td>Start here when existing files cannot change. Requires a trusted index or a known signed digest. Identical bytes can have several owners.</td></tr>
+<tr><th>6. Mark or recognise the signal<em>Lossy copies</em></th><td>Add a printed code or a media watermark to an approved rendition. A perceptual fingerprint can be computed without marking it. <a class="ref" href="#s7">[7]</a><a class="ref" href="#s10">[10–12]</a></td><td>Use for recovery leads after scanning or transcoding. Cropping, copying a mark and false matches rule out automatic attribution.</td></tr>
+</tbody></table>
+<div class="note"><strong>Recommendation for ContentDesk.</strong> Build one verification contract for every revision. Start with the portable package for imports and a field-aware statement for new records. Add native identifiers only where a recipient benefits from opening a file directly.</div>
+</div></section>
+<section class="page" id="tradeoffs"><div class="wrap">
+<div class="label">03 / Pros and cons</div>
+<h2>When is it worth doing?</h2>
+<p class="lead">The strongest case is a record that must cross a system boundary and still explain itself years later. The weakest is a temporary file whose only labels are constantly changing.</p>
+<table>
+<thead><tr><th>Decision area</th><th>Pros</th><th>Cons and how to limit them</th></tr></thead>
+<tbody>
+<tr><th>Work for staff</th><td>Generate a statement, search entry and evidence link from one value. Less retyping can reduce inconsistent labels and speed review.</td><td>A wrong input can spread everywhere. Validate before issue and give reviewers a way to correct claims with history.</td></tr>
+<tr><th>Portability</th><td>A recipient can check an intact package with a trusted verifier even if the original application is unavailable. Migration reconciliation becomes easier.</td><td>Customers may expect a normal PDF or player. Offer the untouched original too, with a clear warning about the evidence left behind.</td></tr>
+<tr><th>Integrity</th><td>A signature binds the issuer’s claims to a precise revision. A silent swap of bytes or signed metadata is detectable.</td><td>A trusted signer may be mistaken. A stolen key or stale package can mislead. Manage keys, time evidence and current status separately. <a class="ref" href="#s25">[25]</a></td></tr>
+<tr><th>Finding a lost file</th><td>Source IDs help recover orphaned files. A digest can confirm exact byte equality even when names and paths change.</td><td>Fields can disappear and two cases can share bytes. Require an authorised filing match. Queue ambiguous results for review.</td></tr>
+<tr><th>Privacy</th><td>One approved export profile can omit internal identifiers and minimise what leaves the service.</td><td>Embedded data can leak silently and durable references can link copies. Minimise fields, inspect the document itself and encrypt sensitive exports. <a class="ref" href="#s24">[24]</a></td></tr>
+<tr><th>Corrections and control</th><td>Historical facts stay with the evidence a decision relied on. The original can be rechecked after a directory change.</td><td>Offline copies go stale and released plaintext cannot be recalled. Keep current addresses, rights and holds online. Require live resolution for sensitive use.</td></tr>
+<tr><th>Engineering cost</th><td>One wrapper handles unfamiliar formats and supports independent verification. New fields can be indexed again from trusted evidence.</td><td>Signatures, format testing, parser isolation, key rotation and storage cost money. Package at export. Support a small set of native formats first.</td></tr>
+</tbody></table>
+<div class="note warn"><strong>Keep metadata separate when</strong> live revocation is essential, the relationship changes often or a portable identifier would expose a sensitive connection. Use a managed viewer and a protected catalogue. Sign an internal receipt where historical proof is useful.</div>
+<p class="small">These are design trade-offs. Time savings, lower error rates and migration benefits are hypotheses for the pilot.</p>
+</div></section>
+<section class="page tint" id="native"><div class="wrap">
+<div class="label">04 / Native formats</div>
+<h2>Make the content carry meaning</h2>
+<p class="lead">The most useful place to join content and metadata is the point of creation. Each format offers a different opportunity.</p>
+<div class="decision"><h3><small>01 / Documents</small>One occurrence of the fact</h3>
+<div>In the HTML sample, <code>&lt;strong itemprop="noticeDays"&gt;60&lt;/strong&gt;</code> displays the value and identifies its meaning. A production schema should define the integer, calendar-day unit and written-notice condition. A search index can be rebuilt by reading that field. In Word, some content controls can bind to embedded XML. Require one unambiguous value and check the rendered result before release. <a class="ref" href="#s1">[1]</a><a class="ref" href="#s4">[4]</a></div></div>
+<div class="decision"><h3><small>02 / Statements</small>One source, two representations</h3>
+<div>Factur-X combines a human-readable PDF with structured invoice XML. Generalise that pattern for an account statement. From the same approved transaction rows, generate the pages and a machine-readable member record. Check account mapping, amounts, dates and page totals independently. Freeze the issued pages and the input version together. Two stored representations can disagree. Block release on a mismatch. <a class="ref" href="#s2">[2]</a></div></div>
+<div class="decision"><h3><small>03 / Images and scans</small>Separate instance from lineage</h3>
+<div>DICOM puts an instance identifier and its data set in the same file. Adobe XMP distinguishes a document, a saved instance and an original source. Borrow those distinctions. A newly issued scan can include a random page reference in XMP and a printed code in the margin. For a received scan, anchor a reviewed claim to a page and region on its exact revision. <a class="ref" href="#s3">[3]</a><a class="ref" href="#s5">[5]</a><a class="ref" href="#s15">[15]</a></div></div>
+<div class="decision"><h3><small>04 / Audio and video</small>Give a moment an address</h3>
+<div>At recording time, bind a session reference to a track and interval. For example, a reviewed statement can cite seconds 12.4–18.9 in a particular recording. The signed claim names the track, time base and original digest. Keep transcript edits separate. The demo uses the Broadcast Wave <code>bext</code> reference field and a WebM title. For MP4 and MP3, evaluate C2PA with the intended tools. <a class="ref" href="#s7">[7–9]</a><a class="ref" href="#s16">[16]</a></div></div>
+<div class="decision"><h3><small>05 / Opaque files</small>Preserve what arrived</h3>
+<div>For a signed PDF, encrypted archive, older office file or proprietary binary, preserve the input and any existing signatures. Bind the outside bytes to a signed description. If inspection or key access is unavailable, mark content uninspected and keep it quarantined. A digest of ciphertext says nothing about the plaintext.</div></div>
+<div class="note warn"><strong>What happens when the carrier disappears?</strong> WAVES found weaknesses across image watermarking methods. AudioMarkBench examined three methods across 15 perturbation types. VideoMarkBench, a preprint, studied four methods and 12 perturbation types. These studies motivate tests on our own copies. They supply no banking success rate. <a class="ref" href="#s10">[10]</a><a class="ref" href="#s11">[11]</a><a class="ref" href="#s12">[12]</a></div>
+</div></section>
+<section class="page" id="design"><div class="wrap">
+<div class="label">05 / Record design</div>
+<h2>Which identity do we mean?</h2>
+<p class="lead">A file can describe what it contains. Who filed it, which account it concerns and who may open it are different questions. Keep each answer at the level where it can be verified.</p>
+<table>
+<thead><tr><th>Question</th><th>Data to capture</th><th>Authority and change rule</th></tr></thead>
+<tbody>
+<tr><th>What are these bytes?</th><td>Full SHA-256, length, detected format and source reference if present.</td><td>The service measures the original. Recalculate on every exact release. Never use filename as a key.</td></tr>
+<tr><th>Which record?</th><td>Tenant, customer, logical document ID, revision and receipt. Keep storage pointers private.</td><td>The service binds them at commit. Give external recipients a separate random filing reference scoped to their exchange.</td></tr>
+<tr><th>What was captured?</th><td>Original name, source creation time with offset or unknown, capture time, declared type and source system.</td><td>Distinguish a sender’s statement from a measured property. A filesystem timestamp after copying is weak evidence.</td></tr>
+<tr><th>Whom does it concern?</th><td>Customer, account and address as separate relationships with roles, validity dates and recorded dates.</td><td>Resolve against authorised business systems. Keep the mapping private. Multiple account holders or signatories can be legitimate.</td></tr>
+<tr><th>What does it say?</th><td>Typed fact, unit, source anchor, extraction method, reviewer, confidence and assertion version.</td><td>Prefer a validated source field. Optical recognition and speech recognition offer candidates. Preserve disagreement and corrections.</td></tr>
+<tr><th>Who may act now?</th><td>Current case rights, purpose, classification, hold and disposition state.</td><td>Check policy at use time. Neither a filename nor a historical signed label grants access.</td></tr>
+</tbody></table>
+<h3>Example · A customer moves after a statement was issued</h3>
+<div class="grid2">
+<article><h3>What was true then</h3><p>On 1 November the issued page shows “10 Sample Lane”. Preserve its bytes and the address as printed. On 15 November the directory changes to “20 Example Road”. A reprint still shows the 1 November address.</p></article>
+<article><h3>What we know now</h3><p>On 20 November a reviewer corrects a misread house number from 70 to 10. Issue assertion 2 over the same bytes. Record who corrected it and when. A corrected statement sent to the customer would be a new content revision.</p></article>
+</div>
+<div class="note"><strong>Two clocks matter.</strong> An address can become effective on one date and be reported later. Store both dates. Keep the history of what the organisation knew when it acted. Model derivations and attribution explicitly. <a class="ref" href="#s14">[14]</a></div>
+</div></section>
+<section class="page tint" id="private"><div class="wrap">
+<div class="label">06 / Private records experiment</div>
+<h2>Can the customer details travel too?</h2>
+<p class="lead">Yes, if the recipient may hold an offline copy. Put the original PDF, its filing and the approved customer fields inside one encrypted file. The file can then explain itself to a recipient with the key and a trusted verifier.</p>
+<div class="vault screen">
+<div class="picks" id="modes" role="group" aria-label="Inspect the encrypted example">
+<button data-mode="closed" aria-pressed="true">Encrypted file</button>
+<button data-mode="open" aria-pressed="false">Use example key</button>
+<button data-mode="wrong" aria-pressed="false">Try wrong key</button>
+<button data-mode="edit" aria-pressed="false">Alter one byte</button>
+</div>
+<div id="privateResult" role="status" aria-atomic="true">
+<div class="num" id="opaque"></div>
+<h3 id="privateTitle">Preparing a one-file example…</h3>
+<p id="privateWhy">This demonstration uses Web Crypto and synthetic data only.</p>
+<pre id="privateBytes"></pre>
+</div>
+</div>
+<p class="small screen">This page signs nothing. It encrypts a pre-signed example with a fresh, temporary key in your browser. All fictional inputs are available in the page source. This demonstrates the cryptography. It cannot enforce access to a real record.</p>
+<div class="print">
+<table>
+<thead><tr><th>Check</th><th>What happens</th><th>What it establishes</th></tr></thead>
+<tbody>
+<tr><th>Encrypted file</th><td>The header, length and ciphertext are visible. No customer fields appear in clear text.</td><td>The package can hold the PDF and its private description together.</td></tr>
+<tr><th>Example key</th><td>Decryption succeeds. The verifier checks issuer signature, filing, revision, length and SHA-256.</td><td>The same 730 native PDF bytes return with the signed private fields.</td></tr>
+<tr><th>Wrong key or changed byte</th><td>Authenticated decryption fails in both tests.</td><td>Stop before exposing any document or business fields.</td></tr>
+</tbody></table>
+</div>
+<div class="identity exampleFields">
+<pre aria-label="Private example, after decryption">filing           <span>F-9Y3B</span>
+revision         1
+filename         agreement.pdf
+sourceCreated    unknown
+captured         02 Dec 2026 04:00 UTC
+
+customerNumber   <span>DEMO-C017</span>
+accountNumber    <span>DEMO-A402</span>
+role             Account holder
+addressAtCapture 10 Sample Lane</pre>
+<aside><h3>One copy, two kinds of evidence</h3><p>The PDF contains clause 7.2. The case directory supplies the customer relationship. The signature binds both to this filing. An officer can distinguish what the document says from what the organisation knew when it filed the document.</p><p>The details shown here are fictional. The basic PDF package in the first experiment omits these private fields.</p></aside>
+</div>
+<div class="grid2">
+<article><h3>When offline access matters</h3><p>Define the recipient and purpose. Approve each disclosed field. Sign that view and encrypt the whole record. Use separate, managed key delivery. Plan for loss of keys and recovery. A recipient can still copy the plaintext after opening it.</p></article>
+<article><h3>When privacy matters more</h3><p>Send a random reference and use a live service to resolve the relationship after checking current rights. Minimise the native document too. If an address is already printed on the page, removing a metadata tag will not hide it.</p></article>
+</div>
+<div class="note"><strong>Search without decrypting every file.</strong> Inside the service, maintain a restricted customer and account index that points to exact filings. Rebuild it from authorised evidence and protected mappings. The encrypted file alone cannot give everyone searchable private fields while keeping those fields secret.</div>
+<p class="small">The browser uses a temporary AES-256-GCM key and a compact JSON Web Encryption example with direct key use. The independent signature binds the private description to the original via its digest. Key distribution and live rights are outside this experiment. <a class="ref" href="#s22">[22–23]</a><a class="ref" href="#s28">[28]</a></p>
+</div></section>
+<section class="page tint" id="flow"><div class="wrap">
+<div class="label">07 / Proposed ContentDesk workflow</div>
+<h2>One unit to verify and exchange</h2>
+<p class="lead">The application can treat a record as one object without rewriting every file in storage. A signed manifest is a short description that binds the business claim to the exact original.</p>
+<ol class="path" aria-label="Proposed lifecycle">
+<li><b>Capture</b><span>Inherit case context. Inspect the original and measure its bytes.</span></li>
+<li><b>Describe</b><span>Read built-in fields. Resolve references and flag conflicts.</span></li>
+<li><b>Commit</b><span>Pin receipt, revision, facts and pending signing work.</span></li>
+<li><b>Seal</b><span>Sign the approved fields and digest. Verify before export.</span></li>
+<li><b>Resolve</b><span>Check the package, exact filing and current access.</span></li>
+</ol>
+<div class="identity">
+<pre aria-label="Selected fields of the signed HTML sample">{
+  "filing": <span>"F-4T8Q"</span>,
+  "revision": 1,
+  "assertion": 1,
+  "sourceRef": "SRC-9PX4-V2QK",
+  "originalName": "notice.html",
+  "mediaType": "text/html",
+  "anchor": "[itemprop=\"noticeDays\"]",
+  "length": 299,
+  "sha256": <span>"c84a1bf5…a834556e"</span>
+}</pre>
+<aside><h3>Read the example</h3>
+<p>The filing identifies a business record. The source reference identifies the native artefact. The anchor tells software where to read the value <strong>60</strong>. Renaming the outer file alters none of these.</p>
+<p>Selected fields only. The signed sample includes the issuer, schema, timestamps and full 64-character digest.</p></aside></div>
+<div class="grid2">
+<article><h3>Commit without a second original</h3>
+<p>SQLite already holds bytes and metadata together. The AWS adapter pins an S3 version in the DynamoDB catalogue. Keep both designs behind one contract. Add an immutable, versioned claim and a signing task to the existing custody transaction.</p>
+<p>Pin the task to tenant, customer, document, revision, receipt and assertion. Verify the stored bytes again. On retry, reuse the accepted result. If signing fails, keep the original under existing controls and block certified export.</p></article>
+<article><h3>Search and release safely</h3>
+<p>Use private indexes for common fields. A tenant-scoped digest lookup may return multiple records. Filter by current grants before revealing any candidate. An outside token never chooses the tenant or grants rights.</p>
+<p>On a request for v1, verify the exact tuple, length and full SHA-256, even if v2 exists. Recheck permissions and audit before release. Existing raw downloads stay byte-identical. Issue a separate package only on authorised request.</p></article>
+</div>
+<div class="note"><strong>Re-entry rule.</strong> An imported package starts as untrusted input. Verify the allowed issuer and signed fields, check every byte and corroborate the business link. Quarantine disagreements. If a trusted editor changes the content, preserve the parent reference and issue a new revision or derivative. <a class="ref" href="#s14">[14]</a><a class="ref" href="#s26">[26]</a></div>
+<p class="small">The current implementation is described in <a class="screen" href="../architecture.md">Architecture and integrity</a><span class="printname">Architecture and integrity (docs/architecture.md)</span>. Signing, portable import, protected mapping and assertion history are proposed extensions. The assets on this page are independent fixtures.</p>
+</div></section>
+<section class="page" id="exchange"><div class="wrap">
+<div class="label">08 / Interoperability and trust</div>
+<h2>What should leave the organisation?</h2>
+<p class="lead">Treat the material that travels as a deliberately selected view of the record. Each recipient needs a different level of detail.</p>
+<table>
+<thead><tr><th>Recipient</th><th>What to include</th><th>What the recipient can establish</th></tr></thead>
+<tbody>
+<tr><th>Internal officer</th><td>Authorised view, exact revision and source anchors. Resolve customer and account relationships on demand.</td><td>Current status and historical evidence through the service. Track access in the audit log.</td></tr>
+<tr><th>Trusted partner</th><td>Original or approved redacted copy, signed minimal manifest, random recipient-specific reference and protected private fields only if needed.</td><td>Offline integrity with trusted keys. To check supersession, current permissions or customer mapping, reconnect to an authorised service.</td></tr>
+<tr><th>Uncontrolled copy</th><td>Only an approved public rendition. Review text, images, filenames, attachments, thumbnails and hidden fields before sharing.</td><td>An optional code may identify a candidate. Never embed raw customer numbers, account numbers, addresses or permission lists in a public tag.</td></tr>
+</tbody></table>
+<h3>Reuse an existing container before designing a new one</h3>
+<div class="grid2">
+<article><h3>For portable evidence</h3><p>Trial ETSI ASiC-E with one original and one versioned business description. Require the expected signer to cover both entries. Reject unexpected members, duplicate names or missing coverage. Test independent validation with the European Commission’s DSS tooling. <a class="ref" href="#s17">[17]</a><a class="ref" href="#s18">[18]</a></p>
+<p>For bulk preservation, BagIt supplies file inventories and checksums. RO-Crate can describe entities and relationships. Either still needs a trusted signing and privacy policy for this use. <a class="ref" href="#s19">[19]</a><a class="ref" href="#s20">[20]</a></p></article>
+<article><h3>For protected sharing</h3><p>Evaluate OpenTDF if a recipient can use a policy-aware client and key service. For agreed offline exchange, use recipient encryption around the signed object. Plan for key recovery. No envelope can revoke plaintext already copied out. <a class="ref" href="#s21">[21]</a><a class="ref" href="#s28">[28]</a></p>
+<p>A digest can reveal that two parties have the same file. A plain hash of a guessable account number is especially weak. Use random mappings, protect the whole package and avoid public lookup services. <a class="ref" href="#s13">[13]</a><a class="ref" href="#s24">[24]</a></p></article>
+</div>
+<div class="note warn"><strong>A signature has a narrow job.</strong> Verify against independently trusted keys, expected issuer, algorithm, audience and schema. A valid signature cannot prove a claim is true or current. For long retention, preserve validation evidence, trusted time and key history. Bound extraction and scan before opening. <a class="ref" href="#s22">[22–23]</a><a class="ref" href="#s25">[25–26]</a></div>
+<p class="small">The demo uses a compact JSON Web Signature over a manifest plus separately encoded content in one JSON file. It has no encryption, timestamp authority or production trust chain. It does not implement ASiC, OpenTDF or C2PA.</p>
+</div></section>
+<section class="page tint" id="pilot"><div class="wrap">
+<div class="label">09 / Way forward</div>
+<h2>Prove the benefits on two workflows</h2>
+<p class="lead">Test writing facts once on a new statement and recovering the right filing for an unchanged agreement.</p>
+<div class="decision"><h3><small>Step 1 / Local only</small>Define the contract</h3><div>Records staff define approved fields, sources, recipients, corrections and expiry. Engineers map them to a schema. Decide which users need a native file, a portable proof or both.</div></div>
+<div class="decision"><h3><small>Step 2 / Generated</small>Issue S-018</h3><div>Extend the synthetic <a class="screen" href="../phase-2.md">Phase 2 statement</a><span class="printname">Phase 2 statement (docs/phase-2.md)</span>. Use one typed input for a member’s visible reference, amount and period. Pin the layout, generation and member digest. Reconcile the rendered amount independently. Export only the authorised member. Test a changed template and a corrected claim.</div></div>
+<div class="decision"><h3><small>Step 3 / Received</small>Transfer AGR-204</h3><div>Preserve the agreement and exact annex receipts. Export a signed package from one test installation. On a clean machine with independently provisioned trust, recover the original and verify its claim without the original database. Repeat with the wrong revision, an omitted annex and a revoked account.</div></div>
+<div class="decision"><h3><small>Step 4 / Optional</small>Stress the carriers</h3><div>On synthetic files, try Save As, privacy scrubbing, print and scan, cropping and transcoding. Compare tags, codes, fingerprints and watermarks on both derived and unrelated files. Record results by tool, format and transformation.</div></div>
+<h3>Proposed decision criteria</h3>
+<table>
+<thead><tr><th>Test cohort</th><th>What to measure</th><th>Decision rule</th></tr></thead>
+<tbody>
+<tr><th>10,000 synthetic filings, two tenants</th><td>Byte equality, wrong versions, duplicate payloads, stale claims, failed signatures and cross-customer access.</td><td>All authorised intact exports recover exactly. Zero wrong releases or silent ambiguity. Fail closed on every injected mismatch.</td></tr>
+<tr><th>Paired staff tasks</th><td>Compare current filing with prefilled fields on equivalent cases. Count edits, missed errors and elapsed time.</td><td>Proposed target of 25% lower median time without more wrong filings. Set sample size after measuring baseline variance.</td></tr>
+<tr><th>Scale and recovery</th><td>p95 signing and verification time, extra bytes, throughput, key outages and restore with prior keys.</td><td>Agree budgets before testing. Never use a similarity score to release content. Report false matches, misses and abstentions.</td></tr>
+</tbody></table>
+<div class="note"><strong>Scale illustration.</strong> At one 2 KiB manifest per revision, 7–10 billion revisions add 14.3–20.5 decimal TB before indexes and replicas. Duplicating a 2 MB original for each would add 14–20 PB. Keep one original and assemble the package on demand. These are <a class="screen" href="../scale.md">planning assumptions</a><span class="printname">estimates (docs/scale.md)</span>.</div>
+<p class="small">Defer watermark investment until transformed copies prove common. The pilot, live AWS checks and user study remain future work.</p>
+</div></section>
+<section class="page" id="sources"><div class="wrap">
+<div class="label">10 / Research notes</div>
+<h2>Evidence behind the design</h2>
+<p class="lead">The standards describe what can travel. The studies test what can fail. The proposed ContentDesk design and pilot criteria are our synthesis. Links open the underlying publications.</p>
+<ol class="refs">
+<li id="s1"><a href="https://html.spec.whatwg.org/multipage/microdata.html">WHATWG · HTML microdata</a><span>Label visible values with itemprop.</span></li>
+<li id="s2"><a href="https://fnfe-mpe.org/factur-x/factur-x_en/">FNFE-MPE · Factur-X</a><span>PDF and structured XML in one invoice.</span></li>
+<li id="s3"><a href="https://dicom.nema.org/medical/Dicom/2025a/output/chtml/part10/chapter_7.html">DICOM PS3.10 §7 · File format</a><span>Instance identity and data set in one file.</span></li>
+<li id="s4"><a href="https://learn.microsoft.com/en-us/visualstudio/vsto/content-controls">Microsoft · Word content controls</a><span>Binding a displayed control to embedded XML.</span></li>
+<li id="s5"><a href="https://developer.adobe.com/xmp/docs/xmp-namespaces/xmp-mm/">Adobe · XMP media management</a><span>Document, instance and original identifiers.</span></li>
+<li id="s6"><a href="https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks">Microsoft · Document Inspector</a><span>Hidden properties and removal in Office.</span></li>
+<li id="s7"><a href="https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html">C2PA 2.5 · Content Credentials</a><span>Format support, exclusions, hard and soft bindings.</span></li>
+<li id="s8"><a href="https://tech.ebu.ch/docs/tech/tech3285.pdf">EBU Tech 3285 · Broadcast Wave</a><span>The bext chunk and OriginatorReference.</span></li>
+<li id="s9"><a href="https://www.webmproject.org/docs/container/">WebM Project · Container guidelines</a><span>Supported segment fields, titles and tags.</span></li>
+<li id="s10"><a href="https://proceedings.mlr.press/v235/an24a.html">An et al. · WAVES, ICML 2024</a><span>Image watermark identification under distortion.</span></li>
+<li id="s11"><a href="https://papers.nips.cc/paper_files/paper/2024/hash/5d9b7775296a641a1913ab6b4425d5e8-Abstract-Datasets_and_Benchmarks_Track.html">Liu et al. · AudioMarkBench, NeurIPS 2024</a><span>Audio watermark removal and forgery benchmarks.</span></li>
+<li id="s12"><a href="https://arxiv.org/abs/2505.21620">Jiang et al. · VideoMarkBench, 2025</a><span>Video watermark robustness study, preprint.</span></li>
+<li id="s13"><a href="https://www.rfc-editor.org/rfc/rfc6920.html">IETF RFC 6920 · Naming things with hashes</a><span>Digest-based identification and security limits.</span></li>
+<li id="s14"><a href="https://www.w3.org/TR/prov-o/">W3C · PROV-O</a><span>Represent attribution, derivation and activities.</span></li>
+<li id="s15"><a href="https://www.w3.org/TR/annotation-model/">W3C · Web Annotation Data Model</a><span>Selectors for regions, quotations and positions.</span></li>
+<li id="s16"><a href="https://www.w3.org/TR/media-frags/">W3C · Media Fragments URI</a><span>Locate a time span in audio or video.</span></li>
+<li id="s17"><a href="https://www.etsi.org/deliver/etsi_en/319100_319199/31916201/01.01.01_60/en_31916201v010101p.pdf">ETSI EN 319 162-1 · ASiC</a><span>Container structures and signature coverage.</span></li>
+<li id="s18"><a href="https://ec.europa.eu/digital-building-blocks/DSS/webapp-demo/doc/dss-documentation.html">European Commission · DSS</a><span>Candidate toolkit for independent validation.</span></li>
+<li id="s19"><a href="https://www.rfc-editor.org/rfc/rfc8493.html">IETF RFC 8493 · BagIt</a><span>Preservation packages and file checksums.</span></li>
+<li id="s20"><a href="https://www.researchobject.org/ro-crate/specification/1.2/">RO-Crate 1.2 · Specification</a><span>Metadata about payloads and related entities.</span></li>
+<li id="s21"><a href="https://opentdf.io/spec/schema/opentdf/manifest">OpenTDF · Manifest</a><span>Policy-aware encrypted payload packaging.</span></li>
+<li id="s22"><a href="https://www.rfc-editor.org/rfc/rfc7515.html">IETF RFC 7515 · JSON Web Signature</a><span>Compact representation and signing input.</span></li>
+<li id="s23"><a href="https://www.rfc-editor.org/rfc/rfc7518.html#section-3.4">IETF RFC 7518 §3.4 · Algorithms</a><span>ES256 and its signature encoding.</span></li>
+<li id="s24"><a href="https://www.w3.org/TR/vc-data-model-2.0/#privacy-considerations">W3C · Verifiable Credentials 2.0 §8</a><span>Minimisation and correlation through identifiers.</span></li>
+<li id="s25"><a href="https://www.nist.gov/publications/recommendation-digital-signature-timeliness">NIST · Digital signature timeliness</a><span>A claimed date is insufficient time evidence.</span></li>
+<li id="s26"><a href="https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html">OWASP · File upload guidance</a><span>Untrusted input, size limits and isolation.</span></li>
+<li id="s27"><a href="https://docs.named-data.net/NDN-packet-spec/current/data.html">Named Data Networking · Data packet</a><span>Name, metadata, content and signature together.</span></li>
+<li id="s28"><a href="https://www.rfc-editor.org/rfc/rfc7516.html">IETF RFC 7516 · JSON Web Encryption</a><span>An option for recipient encryption.</span></li>
+</ol>
+<p class="small">A useful precedent beyond file formats is Named Data Networking. Its packet design brings a name, metadata, content and a signature into one unit. ContentDesk also needs an explicit business filing, historical claims and a current access check. <a class="ref" href="#s27">[27]</a></p>
+</div></section>
+</main>
+<footer class="dark"><div class="wrap links"><strong>ContentDesk &nbsp; / &nbsp; Research</strong><a href="#lab">Return to experiment ↑</a><a href="#top">Top ↑</a></div></footer>
+<script id="fixtures" type="application/json">{"key":{"kty":"EC","x":"CdkbQf-FyHm0p6Pzh4OLWpaSTV3pm_GcDkd7MGjTO1Y","y":"IYFb6wZcRHhl6ObQ9ay8QthF8pCnaC4z7aPao6xXAOg","crv":"P-256"},"fixtures":{"document":{"proof":"eyJhbGciOiJFUzI1NiIsInR5cCI6ImNvbnRlbnRkZXNrLXBvYytqd3MiLCJraWQiOiJmaXh0dXJlLTEifQ.eyJwcm9maWxlIjoiY29udGVudGRlc2suaWRlbnRpdHkuZGVtby8xIiwiaXNzdWVyIjoiQ29udGVudERlc2sgc3ludGhldGljIGxhYiIsImZpbGluZyI6IkYtNFQ4USIsInJldmlzaW9uIjoxLCJhc3NlcnRpb24iOjEsInNvdXJjZVJlZiI6IlNSQy05UFg0LVYyUUsiLCJvcmlnaW5hbE5hbWUiOiJub3RpY2UuaHRtbCIsIm1lZGlhVHlwZSI6InRleHQvaHRtbCIsImNyZWF0ZWRBdCI6IjIwMjYtMTItMDFUMDA6MDA6MDBaIiwiY2FwdHVyZWRBdCI6IjIwMjYtMTItMDJUMDQ6MDA6MDBaIiwiYW5jaG9yIjoiW2l0ZW1wcm9wPVwibm90aWNlRGF5c1wiXSIsImxlbmd0aCI6Mjk5LCJzaGEyNTYiOiJjODRhMWJmNTIzMTAyMzBiMjgzZGQwYjAwOTAwN2U2ZGY4MzQ0NGVlYWFmZGZiZDI1Yzg4MWUyYWE4MzQ1NTZlIn0.JiaZtTG6xachxv_xMv_OrFe3tqfgJUyG_jUvSsY7jhrt0XAcZ34mcStPzzli2haDLv7rnJ_Sf0ldXrbFV_YhYA","content":"PCFkb2N0eXBlIGh0bWw-CjxodG1sIGxhbmc9ImVuIj48bWV0YSBjaGFyc2V0PSJ1dGYtOCI-PHRpdGxlPk5vdGljZSB0ZXJtczwvdGl0bGU-CjxhcnRpY2xlIGl0ZW1zY29wZT4KPGgxPlN5bnRoZXRpYyBhZ3JlZW1lbnQ8L2gxPgo8cD5HaXZlIDxzdHJvbmcgaXRlbXByb3A9Im5vdGljZURheXMiPjYwPC9zdHJvbmc-IGNhbGVuZGFyIGRheXMgb2Ygd3JpdHRlbiBub3RpY2UuPC9wPgo8cD5Tb3VyY2UgPHNwYW4gaXRlbXByb3A9ImlkZW50aWZpZXIiPlNSQy05UFg0LVYyUUs8L3NwYW4-PC9wPgo8L2FydGljbGU-PC9odG1sPgo","other":"eyJhbGciOiJFUzI1NiIsInR5cCI6ImNvbnRlbnRkZXNrLXBvYytqd3MiLCJraWQiOiJmaXh0dXJlLTEifQ.eyJwcm9maWxlIjoiY29udGVudGRlc2suaWRlbnRpdHkuZGVtby8xIiwiaXNzdWVyIjoiQ29udGVudERlc2sgc3ludGhldGljIGxhYiIsImZpbGluZyI6IkYtQjhSWSIsInJldmlzaW9uIjoxLCJhc3NlcnRpb24iOjEsInNvdXJjZVJlZiI6IlNSQy05UFg0LVYyUUsiLCJvcmlnaW5hbE5hbWUiOiJub3RpY2UuaHRtbCIsIm1lZGlhVHlwZSI6InRleHQvaHRtbCIsImNyZWF0ZWRBdCI6IjIwMjYtMTItMDFUMDA6MDA6MDBaIiwiY2FwdHVyZWRBdCI6IjIwMjYtMTItMDJUMDQ6MDA6MDBaIiwiYW5jaG9yIjoiW2l0ZW1wcm9wPVwibm90aWNlRGF5c1wiXSIsImxlbmd0aCI6Mjk5LCJzaGEyNTYiOiJjODRhMWJmNTIzMTAyMzBiMjgzZGQwYjAwOTAwN2U2ZGY4MzQ0NGVlYWFmZGZiZDI1Yzg4MWUyYWE4MzQ1NTZlIn0.a5U4QaAPVE1ZOL296p8pVDi17eQR-Ut7oIUaoebz5G8pjjiMXUKgzQ2laR5xJRgTFsrop1M_-erGFfxtRpRL_g"},"pdf":{"proof":"eyJhbGciOiJFUzI1NiIsInR5cCI6ImNvbnRlbnRkZXNrLXBvYytqd3MiLCJraWQiOiJmaXh0dXJlLTEifQ.eyJwcm9maWxlIjoiY29udGVudGRlc2suaWRlbnRpdHkuZGVtby8xIiwiaXNzdWVyIjoiQ29udGVudERlc2sgc3ludGhldGljIGxhYiIsImZpbGluZyI6IkYtOVkzQiIsInJldmlzaW9uIjoxLCJhc3NlcnRpb24iOjEsInNvdXJjZVJlZiI6bnVsbCwib3JpZ2luYWxOYW1lIjoiYWdyZWVtZW50LnBkZiIsIm1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3BkZiIsImNyZWF0ZWRBdCI6bnVsbCwiY2FwdHVyZWRBdCI6IjIwMjYtMTItMDJUMDQ6MDA6MDBaIiwiYW5jaG9yIjoicGFnZSAxLCBjbGF1c2UgNy4yIiwibGVuZ3RoIjo3MzAsInNoYTI1NiI6IjU1MGJhY2VlZjk2ZjJhMjhiZTBkNjQ4ZGFjZGYxMjhjNjAyMTU3ZTExNTY5NjZkNzE0NjQ1MTdlMWIyNDdjMTkifQ.hvcTrZDz41TeuXSaxwtxHdHql8Bw02OxqhMzVL-bfDkLTpJSia7jpMkVy_majjivJokEZWi3AQUDgAo78XdRrg","content":"JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA1MjAgMzk2XSAvQ29udGVudHMgNSAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNCAwIFIgPj4gPj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4-CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggMTg1ID4-CnN0cmVhbQpCVCAvRjEgMTEgVGYgNDggMzQ4IFRkIChTWU5USEVUSUMgICAgIC8gICAgIExFR0FDWSBTQU1QTEUpIFRqIDAgLTc0IFRkIC9GMSAyNSBUZiAoU2VydmljZSBhZ3JlZW1lbnQpIFRqIDAgLTUwIFRkIC9GMSAxNCBUZiAoQ2xhdXNlIDcuMiAgICBHaXZlIDYwIGNhbGVuZGFyIGRheXMgb2Ygd3JpdHRlbiBub3RpY2UuKSBUaiBFVAplbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDU4IDAwMDAwIG4gCjAwMDAwMDAxMTUgMDAwMDAgbiAKMDAwMDAwMDI0MSAwMDAwMCBuIAowMDAwMDAwMzExIDAwMDAwIG4gCnRyYWlsZXIKPDwgL1NpemUgNiAvUm9vdCAxIDAgUiA-PgpzdGFydHhyZWYKNTQ3CiUlRU9GCg","other":"eyJhbGciOiJFUzI1NiIsInR5cCI6ImNvbnRlbnRkZXNrLXBvYytqd3MiLCJraWQiOiJmaXh0dXJlLTEifQ.eyJwcm9maWxlIjoiY29udGVudGRlc2suaWRlbnRpdHkuZGVtby8xIiwiaXNzdWVyIjoiQ29udGVudERlc2sgc3ludGhldGljIGxhYiIsImZpbGluZyI6IkYtOERLNSIsInJldmlzaW9uIjoxLCJhc3NlcnRpb24iOjEsInNvdXJjZVJlZiI6bnVsbCwib3JpZ2luYWxOYW1lIjoiYWdyZWVtZW50LnBkZiIsIm1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3BkZiIsImNyZWF0ZWRBdCI6bnVsbCwiY2FwdHVyZWRBdCI6IjIwMjYtMTItMDJUMDQ6MDA6MDBaIiwiYW5jaG9yIjoicGFnZSAxLCBjbGF1c2UgNy4yIiwibGVuZ3RoIjo3MzAsInNoYTI1NiI6IjU1MGJhY2VlZjk2ZjJhMjhiZTBkNjQ4ZGFjZGYxMjhjNjAyMTU3ZTExNTY5NjZkNzE0NjQ1MTdlMWIyNDdjMTkifQ.mBQ4ECAonRlPiT7ffifXR2bQodh0u4MId2i25AiCyPTeYNe1_81xsKIh_T0UYRkgXvy1XTM8sgxJbFTVAIYdxQ"},"audio":{"proof":"eyJhbGciOiJFUzI1NiIsInR5cCI6ImNvbnRlbnRkZXNrLXBvYytqd3MiLCJraWQiOiJmaXh0dXJlLTEifQ.eyJwcm9maWxlIjoiY29udGVudGRlc2suaWRlbnRpdHkuZGVtby8xIiwiaXNzdWVyIjoiQ29udGVudERlc2sgc3ludGhldGljIGxhYiIsImZpbGluZyI6IkYtTlEyNCIsInJldmlzaW9uIjoxLCJhc3NlcnRpb24iOjEsInNvdXJjZVJlZiI6IlNSQy1XTjM4LUw1SksiLCJvcmlnaW5hbE5hbWUiOiJ0b25lcy53YXYiLCJtZWRpYVR5cGUiOiJhdWRpby93YXYiLCJjcmVhdGVkQXQiOiIyMDI2LTEyLTAxVDAwOjAwOjAwWiIsImNhcHR1cmVkQXQiOiIyMDI2LTEyLTAyVDA0OjAwOjAwWiIsImFuY2hvciI6InQ9MC41LDEiLCJsZW5ndGgiOjE2NjU0LCJzaGEyNTYiOiJjOTJlYzcxMmU3NDUxYWM1NzY0N2Y3YTMyODYxMzA5MDc4ZjljNmJhYzBlMDVmM2M2MWI4YjExYzA3MTJhMmE1In0.TfQn_iRkT35IbTXBXantkzqde3iYq-8ER0DDgFeXaBW-Jipwj5OIdHw31Kq8b-RGIPJau465j4T13G7Pw4cyqA","content":"UklGRgZBAABXQVZFZm10IBAAAAABAAEAQB8AAIA-AAACABAAYmV4dFoCAABTeW50aGV0aWMgdHdvLXRvbmUgcmVmZXJlbmNlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQ29udGVudERlc2sgbGFiAAAAAAAAAAAAAAAAAAAAAABTUkMtV04zOC1MNUpLAAAAAAAAAAAAAAAAAAAAAAAAADIwMjYtMTItMDEwMDowMDowMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGRhdGGAPgAAAAADAAwAGQAlAC8AMgAsABwAAwDj_8D_oP-H_3z_gf-Y_8D_9f8yAHAApQDKANoAzgCoAGkAGAC-_2X_Gf_l_tH-4P4V_2n_1f9NAMEAJQFpAYUBcwEyAckAQwCu_x3_of5K_iX-OP6D_gD_oP9SAAABlgEAAjACHgLKATwBgwC0_-j-N_64_Xv9i_3m_YX-Vv9BACsB-AGNAtgCzgJtAr8B1wDP_8f-3v0x_dX82fw-_fr9-P4bAEIBSAIPA3sDgAMZA1ECPwEAALv-lv22_Db8J_yO_GD9hv7f_0MBhgKCAxgEMgTNA_ICuQFGAMX-Yv1J_J37dfvW-7j8Av6O_y4BsQLnA6sE5ASIBKADRgKiAOT-Qv3t-w_7xfoa-wX8bf0p_wQBxwI7BDQFkQVGBVkE5AISARr_Nv2h-4z6Gvpa-kf7x_yu_sMAyAJ-BLAFOQYGBhsFkQOWAWX_QP1o-xf6dvma-YL6E_wg_m0AsgKtBB4G2QbGBuQFTAQuAsf_Yf1D-7H52vjb-LX5UfuA_QAAhwLHBHwGcAeEB7MGFAXXAj4AmP0z-1z5Sfgf-OT4g_rN_H7_RALMBMgG-wc9CIUH5wWSA8sA5f05-xj5xfdo9xH4rPkK_Of-6wG8BAIHeAjwCFoIxAZdBGwBSv5W--n4Tve59jz3y_g5-zz-ewGUBCcH5wibCS0Jpwc2BSECxv6J-8746PYT9mr25fdZ-n399ABUBDcHRAk8Cv4JkAgcBukCWP_U-8n4lPZ49Zv1-vZt-a38VwD9AzEHkAnQCsoKfQkNB8IDAAA7_Of4a_YQ9QH1P_aj-Of7pv9xA9MGZgndCgwL6wmfB2wEswDl_HX5y_Y49ev07fUh-EP79P7FAkIGAgmxChwLOAoeCA4FZQGS_Qn6NPdp9d_0pvWm96P6Qv4WAqsFlAh6CiILegqUCKsFFgJC_qP6pvem9d_0afU09wn6kv1lAQ4FHgg4ChwLsQoCCUIGxQL0_kP7Ifjt9ev0OPXL9nX55fyzAGwEnwfrCQwL3QpmCdMGcQOm_-f7o_g_9gH1EPVr9uf4O_wAAMUDGQeVCfAK_wrBCV0HGQRaAI_8Lfma9iP19PQV9mH4lPtN_xsDiwY1CcgKFQsTCt8HvQQMATv9vvn-9k_15PTI9eL38vqb_m4C9wXMCJcKIQtaCloIXQW-Aer9Vfps94b13vSG9Wz3Vfrq_b4BXQVaCFoKIQuXCswI9wVuApv-8vri98j15PRP9f72vvk7_QwBvQTfBxMKFQvICjUJiwYbA03_lPth-BX29PQj9Zr2LfmP_FoAGQRdB8EJ_wrwCpUJGQfFAwAAO_zn-Gv2EPUB9T_2o_jn-6b_cQPTBmYJ3QoMC-sJnwdsBLMA5fx1-cv2OPXr9O31IfhD-_T-xQJCBgIJsQocCzgKHggOBWUBkv0J-jT3afXf9Kb1pvej-kL-FgKrBZQIegoiC3oKlAirBRYCQv6j-qb3pvXf9Gn1NPcJ-pL9ZQEOBR4IOAocC7EKAglCBsUC9P5D-yH47fXr9Dj1y_Z1-eX8swBsBJ8H6wkMC90KZgnTBnEDpv_n-6P4P_YB9RD1a_bn-Dv8AADFAxkHlQnwCv8KwQldBxkEWgCP_C35mvYj9fT0FfZh-JT7Tf8bA4sGNQnIChULEwrfB70EDAE7_b75_vZP9eT0yPXi9_L6m_5uAvcFzAiXCiELWgpaCF0FvgHq_VX6bPeG9d70hvVs91X66v2-AV0FWghaCiELlwrMCPcFbgKb_vL64vfI9eT0T_X-9r75O_0MAb0E3wcTChULyAo1CYsGGwNN_5T7YfgV9vT0I_Wa9i35j_xaABkEXQfBCf8K8AqVCRkHxQMAADv85_hr9hD1AfU_9qP45_um_3ED0wZmCd0KDAvrCZ8HbASzAOX8dfnL9jj16_Tt9SH4Q_v0_sUCQgYCCbEKHAs4Ch4IDgVlAZL9Cfo092n13_Sm9ab3o_pC_hYCqwWUCHoKIgt6CpQIqwUWAkL-o_qm96b13_Rp9TT3CfqS_WUBDgUeCDgKHAuxCgIJQgbFAvT-Q_sh-O316_Q49cv2dfnl_LMAbASfB-sJDAvdCmYJ0wZxA6b_5_uj-D_2AfUQ9Wv25_g7_AAAxQMZB5UJ8Ar_CsEJXQcZBFoAj_wt-Zr2I_X09BX2YfiU-03_GwOLBjUJyAoVCxMK3we9BAwBO_2--f72T_Xk9Mj14vfy-pv-bgL3BcwIlwohC1oKWghdBb4B6v1V-mz3hvXe9Ib1bPdV-ur9vgFdBVoIWgohC5cKzAj3BW4Cm_7y-uL3yPXk9E_1_va--Tv9DAG9BN8HEwoVC8gKNQmLBhsDTf-U-2H4Ffb09CP1mvYt-Y_8WgAZBF0HwQn_CvAKlQkZB8UDAAA7_Of4a_YQ9QH1P_aj-Of7pv9xA9MGZgndCgwL6wmfB2wEswDl_HX5y_Y49ev07fUh-EP79P7FAkIGAgmxChwLOAoeCA4FZQGS_Qn6NPdp9d_0pvWm96P6Qv4WAqsFlAh6CiILegqUCKsFFgJC_qP6pvem9d_0afU09wn6kv1lAQ4FHgg4ChwLsQoCCUIGxQL0_kP7Ifjt9ev0OPXL9nX55fyzAGwEnwfrCQwL3QpmCdMGcQOm_-f7o_g_9gH1EPVr9uf4O_wAAMUDGQeVCfAK_wrBCV0HGQRaAI_8Lfma9iP19PQV9mH4lPtN_xsDiwY1CcgKFQsTCt8HvQQMATv9vvn-9k_15PTI9eL38vqb_m4C9wXMCJcKIQtaCloIXQW-Aer9Vfps94b13vSG9Wz3Vfrq_b4BXQVaCFoKIQuXCswI9wVuApv-8vri98j15PRP9f72vvk7_QwBvQTfBxMKFQvICjUJiwYbA03_lPth-BX29PQj9Zr2LfmP_FoAGQRdB8EJ_wrwCpUJGQfFAwAAO_zn-Gv2EPUB9T_2o_jn-6b_cQPTBmYJ3QoMC-sJnwdsBLMA5fx1-cv2OPXr9O31IfhD-_T-xQJCBgIJsQocCzgKHggOBWUBkv0J-jT3afXf9Kb1pvej-kL-FgKrBZQIegoiC3oKlAirBRYCQv6j-qb3pvXf9Gn1NPcJ-pL9ZQEOBR4IOAocC7EKAglCBsUC9P5D-yH47fXr9Dj1y_Z1-eX8swBsBJ8H6wkMC90KZgnTBnEDpv_n-6P4P_YB9RD1a_bn-Dv8AADFAxkHlQnwCv8KwQldBxkEWgCP_C35mvYj9fT0FfZh-JT7Tf8bA4sGNQnIChULEwrfB70EDAE7_b75_vZP9eT0yPXi9_L6m_5uAvcFzAiXCiELWgpaCF0FvgHq_VX6bPeG9d70hvVs91X66v2-AV0FWghaCiELlwrMCPcFbgKb_vL64vfI9eT0T_X-9r75O_0MAb0E3wcTChULyAo1CYsGGwNN_5T7YfgV9vT0I_Wa9i35j_xaABkEXQfBCf8K8AqVCRkHxQMAADv85_hr9hD1AfU_9qP45_um_3ED0wZmCd0KDAvrCZ8HbASzAOX8dfnL9jj16_Tt9SH4Q_v0_sUCQgYCCbEKHAs4Ch4IDgVlAZL9Cfo092n13_Sm9ab3o_pC_hYCqwWUCHoKIgt6CpQIqwUWAkL-o_qm96b13_Rp9TT3CfqS_WUBDgUeCDgKHAuxCgIJQgbFAvT-Q_sh-O316_Q49cv2dfnl_LMAbASfB-sJDAvdCmYJ0wZxA6b_5_uj-D_2AfUQ9Wv25_g7_AAAxQMZB5UJ8Ar_CsEJXQcZBFoAj_wt-Zr2I_X09BX2YfiU-03_GwOLBjUJyAoVCxMK3we9BAwBO_2--f72T_Xk9Mj14vfy-pv-bgL3BcwIlwohC1oKWghdBb4B6v1V-mz3hvXe9Ib1bPdV-ur9vgFdBVoIWgohC5cKzAj3BW4Cm_7y-uL3yPXk9E_1_va--Tv9DAG9BN8HEwoVC8gKNQmLBhsDTf-U-2H4Ffb09CP1mvYt-Y_8WgAZBF0HwQn_CvAKlQkZB8UDAAA7_Of4a_YQ9QH1P_aj-Of7pv9xA9MGZgndCgwL6wmfB2wEswDl_HX5y_Y49ev07fUh-EP79P7FAkIGAgmxChwLOAoeCA4FZQGS_Qn6NPdp9d_0pvWm96P6Qv4WAqsFlAh6CiILegqUCKsFFgJC_qP6pvem9d_0afU09wn6kv1lAQ4FHgg4ChwLsQoCCUIGxQL0_kP7Ifjt9ev0OPXL9nX55fyzAGwEnwfrCQwL3QpmCdMGcQOm_-f7o_g_9gH1EPVr9uf4O_wAAMUDGQeVCfAK_wrBCV0HGQRaAI_8Lfma9iP19PQV9mH4lPtN_xsDiwY1CcgKFQsTCt8HvQQMATv9vvn-9k_15PTI9eL38vqb_m4C9wXMCJcKIQtaCloIXQW-Aer9Vfps94b13vSG9Wz3Vfrq_b4BXQVaCFoKIQuXCswI9wVuApv-8vri98j15PRP9f72vvk7_QwBvQTfBxMKFQvICjUJiwYbA03_lPth-BX29PQj9Zr2LfmP_FoAGQRdB8EJ_wrwCpUJGQfFAwAAO_zn-Gv2EPUB9T_2o_jn-6b_cQPTBmYJ3QoMC-sJnwdsBLMA5fx1-cv2OPXr9O31IfhD-_T-xQJCBgIJsQocCzgKHggOBWUBkv0J-jT3afXf9Kb1pvej-kL-FgKrBZQIegoiC3oKlAirBRYCQv6j-qb3pvXf9Gn1NPcJ-pL9ZQEOBR4IOAocC7EKAglCBsUC9P5D-yH47fXr9Dj1y_Z1-eX8swBsBJ8H6wkMC90KZgnTBnEDpv_n-6P4P_YB9RD1a_bn-Dv8AADFAxkHlQnwCv8KwQldBxkEWgCP_C35mvYj9fT0FfZh-JT7Tf8bA4sGNQnIChULEwrfB70EDAE7_b75_vZP9eT0yPXi9_L6m_5uAvcFzAiXCiELWgpaCF0FvgHq_VX6bPeG9d70hvVs91X66v2-AV0FWghaCiELlwrMCPcFbgKb_vL64vfI9eT0T_X-9r75O_0MAb0E3wcTChULyAo1CYsGGwNN_5T7YfgV9vT0I_Wa9i35j_xaABkEXQfBCf8K8AqVCRkHxQMAADv85_hr9hD1AfU_9qP45_um_3ED0wZmCd0KDAvrCZ8HbASzAOX8dfnL9jj16_Tt9SH4Q_v0_sUCQgYCCbEKHAs4Ch4IDgVlAZL9Cfo092n13_Sm9ab3o_pC_hYCqwWUCHoKIgt6CpQIqwUWAkL-o_qm96b13_Rp9TT3CfqS_WUBDgUeCDgKHAuxCgIJQgbFAvT-Q_sh-O316_Q49cv2dfnl_LMAbASfB-sJDAvdCmYJ0wZxA6b_5_uj-D_2AfUQ9Wv25_g7_AAAxQMZB5UJ8Ar_CsEJXQcZBFoAj_wt-Zr2I_X09BX2YfiU-03_GwOLBjUJyAoVCxMK3we9BAwBO_2--f72T_Xk9Mj14vfy-pv-bgL3BcwIlwohC1oKWghdBb4B6v1V-mz3hvXe9Ib1bPdV-ur9vgFdBVoIWgohC5cKzAj3BW4Cm_7y-uL3yPXk9E_1_va--Tv9DAG9BN8HEwoVC8gKNQmLBhsDTf-U-2H4Ffb09CP1mvYt-Y_8WgAZBF0HwQn_CvAKlQkZB8UDAAA7_Of4a_YQ9QH1P_aj-Of7pv9xA9MGZgndCgwL6wmfB2wEswDl_HX5y_Y49ev07fUh-EP79P7FAkIGAgmxChwLOAoeCA4FZQGS_Qn6NPdp9d_0pvWm96P6Qv4WAqsFlAh6CiILegqUCKsFFgJC_qP6pvem9d_0afU09wn6kv1lAQ4FHgg4ChwLsQoCCUIGxQL0_kP7Ifjt9ev0OPXL9nX55fyzAGwEnwfrCQwL3QpmCdMGcQOm_-f7o_g_9gH1EPVr9uf4O_wAAMUDGQeVCfAK_wrBCV0HGQRaAI_8Lfma9iP19PQV9mH4lPtN_xsDiwY1CcgKFQsTCt8HvQQMATv9vvn-9k_15PTI9eL38vqb_m4C9wXMCJcKIQtaCloIXQW-Aer9Vfps94b13vSG9Wz3Vfrq_b4BXQVaCFoKIQuXCswI9wVuApv-8vri98j15PRP9f72vvk7_QwBvQTfBxMKFQvICjUJiwYbA03_lPth-BX29PQj9Zr2LfmP_FoAGQRdB8EJ_wrwCpUJGQfFAwAAO_zn-Gv2EPUB9T_2o_jn-6b_cQPTBmYJ3QoMC-sJnwdsBLMA5fx1-cv2OPXr9O31IfhD-_T-xQJCBgIJsQocCzgKHggOBWUBkv0J-jT3afXf9Kb1pvej-kL-FgKrBZQIegoiC3oKlAirBRYCQv6j-qb3pvXf9Gn1NPcJ-pL9ZQEOBR4IOAocC7EKAglCBsUC9P5D-yH47fXr9Dj1y_Z1-eX8swBsBJ8H6wkMC90KZgnTBnEDpv_n-6P4P_YB9RD1a_bn-Dv8AADFAxkHlQnwCv8KwQldBxkEWgCP_C35mvYj9fT0FfZh-JT7Tf8bA4sGNQnIChULEwrfB70EDAE7_b75_vZP9eT0yPXi9_L6m_5uAvcFzAiXCiELWgpaCF0FvgHq_VX6bPeG9d70hvVs91X66v2-AV0FWghaCiELlwrMCPcFbgKb_vL64vfI9eT0T_X-9r75O_0MAb0E3wcTChULyAo1CYsGGwNN_5T7YfgV9vT0I_Wa9i35j_xaABkEXQfBCf8K8AqVCRkHxQMAADv85_hr9hD1AfU_9qP45_um_3ED0wZmCd0KDAvrCZ8HbASzAOX8dfnL9jj16_Tt9SH4Q_v0_sUCQgYCCbEKHAs4Ch4IDgVlAZL9Cfo092n13_Sm9ab3o_pC_hYCqwWUCHoKIgt6CpQIqwUWAkL-o_qm96b13_Rp9TT3CfqS_WUBDgUeCDgKHAuxCgIJQgbFAvT-Q_sh-O316_Q49cv2dfnl_LMAbASfB-sJDAvdCmYJ0wZxA6b_5_uj-D_2AfUQ9Wv25_g7_AAAxQMZB5UJ8Ar_CsEJXQcZBFoAj_wt-Zr2I_X09BX2YfiU-03_GwOLBjUJyAoVCxMK3we9BAwBO_2--f72T_Xk9Mj14vfy-pv-bgL3BcwIlwohC1oKWghdBb4B6v1V-mz3hvXe9Ib1bPdV-ur9vgFdBVoIWgohC5cKzAj3BW4Cm_7y-uL3yPXk9E_1_va--Tv9DAG9BN8HEwoVC8gKNQmLBhsDTf-U-2H4Ffb09CP1mvYt-Y_8WgAZBF0HwQn_CvAKlQkZB8UDAAA7_Of4a_YQ9QH1P_aj-Of7pv9xA9MGZgndCgwL6wmfB2wEswDl_HX5y_Y49ev07fUh-EP79P7FAkIGAgmxChwLOAoeCA4FZQGS_Qn6NPdp9d_0pvWm96P6Qv4WAqsFlAh6CiILegqUCKsFFgJC_qP6pvem9d_0afU09wn6kv1lAQ4FHgg4ChwLsQoCCUIGxQL0_kP7Ifjt9ev0OPXL9nX55fyzAGwEnwfrCQwL3QpmCdMGcQOm_-f7o_g_9gH1EPVr9uf4O_wAAMUDGQeVCfAK_wrBCV0HGQRaAI_8Lfma9iP19PQV9mH4lPtN_xsDiwY1CcgKFQsTCt8HvQQMATv9vvn-9k_15PTI9eL38vqb_m4C9wXMCJcKIQtaCloIXQW-Aer9Vfps94b13vSG9Wz3Vfrq_b4BXQVaCFoKIQuXCswI9wVuApv-8vri98j15PRP9f72vvk7_QwBvQTfBxMKFQvICjUJiwYbA03_lPth-BX29PQj9Zr2LfmP_FoAGQRdB8EJ_wrwCpUJGQfFAwAAO_zn-Gv2EPUB9T_2o_jn-6b_cQPTBmYJ3QoMC-sJnwdsBLMA5fx1-cv2OPXr9O31IfhD-_T-xQJCBgIJsQocCzgKHggOBWUBkv0J-jT3afXf9Kb1pvej-kL-FgKrBZQIegoiC3oKlAirBRYCQv6j-qb3pvXf9Gn1NPcJ-pL9ZQEOBR4IOAocC7EKAglCBsUC9P5D-yH47fXr9Dj1y_Z1-eX8swBsBJ8H6wkMC90KZgnTBnEDpv_n-6P4P_YB9RD1a_bn-Dv8AADFAxkHlQnwCv8KwQldBxkEWgCP_C35mvYj9fT0FfZh-JT7Tf8bA4sGNQnIChULEwrfB70EDAE7_b75_vZP9eT0yPXi9_L6m_5uAvcFzAiXCiELWgpaCF0FvgHq_VX6bPeG9d70hvVs91X66v2-AV0FWghaCiELlwrMCPcFbgKb_vL64vfI9eT0T_X-9r75O_0MAb0E3wcTChULyAo1CYsGGwNN_5T7YfgV9vT0I_Wa9i35j_xaABkEXQfBCf8K8AqVCRkHxQMAADv85_hr9hD1AfU_9qP45_um_3ED0wZmCd0KDAvrCZ8HbASzAOX8dfnL9jj16_Tt9SH4Q_v0_sUCQgYCCbEKHAs4Ch4IDgVlAZL9Cfo092n13_Sm9ab3o_pC_hYCqwWUCHoKIgt6CpQIqwUWAkL-o_qm96b13_Rp9TT3CfqS_WUBDgUeCDgKHAuxCgIJQgbFAvT-Q_sh-O316_Q49cv2dfnl_LMAbASfB-sJDAvdCmYJ0wZxA6b_5_uj-D_2AfUQ9Wv25_g7_AAAxQMZB5UJ8Ar_CsEJXQcZBFoAj_wt-Zr2I_X09BX2YfiU-03_GwOLBjUJyAoVCxMK3we9BAwBO_2--f72T_Xk9Mj14vfy-pv-bgL3BcwIlwohC1oKWghdBb4B6v1V-mz3hvXe9Ib1bPdV-ur9vgFdBVoIWgohC5cKzAj3BW4Cm_7y-uL3yPXk9E_1_va--Tv9DAG9BN8HEwoVC8gKNQmLBhsDTf-U-2H4Ffb09CP1mvYt-Y_8WgAZBF0HwQn_CvAKlQkZB8UDAAA7_Of4a_YQ9QH1P_aj-Of7pv9xA9MGZgndCgwL6wmfB2wEswDl_HX5y_Y49ev07fUh-EP79P7FAkIGAgmxChwLOAoeCA4FZQGS_Qn6NPdp9d_0pvWm96P6Qv4WAqsFlAh6CiILegqUCKsFFgJC_qP6pvem9d_0afU09wn6kv1lAQ4FHgg4ChwLsQoCCUIGxQL0_kP7Ifjt9ev0OPXL9nX55fyzAGwEnwfrCQwL3QpmCdMGcQOm_-f7o_g_9gH1EPVr9uf4O_wAAMUDGQeVCfAK_wrBCV0HGQRaAI_8Lfma9iP19PQV9mH4lPtN_xsDiwY1CcgKFQsTCt8HvQQMATv9vvn-9k_15PTI9eL38vqb_m4C9wXMCJcKIQtaCloIXQW-Aer9Vfps94b13vSG9Wz3Vfrq_b4BXQVaCFoKIQuXCswI9wVuApv-8vri98j15PRP9f72vvk7_QwBvQTfBxMKFQvICjUJiwYbA03_lPth-BX29PQj9Zr2LfmP_FoAGQRdB8EJ_wrwCpUJGQfFAwAAPvzy-H_2LPUj9WH2wfj6-6j_XQOpBigJjwq3CpoJXQdDBKwABf27-TP3t_Vz9W72iviE-wP_nALiBXMIAgphCoYJjAexBEsBwv2A-uj3SPbP9Yr2Yvgf-2v-5AEfBb0HbQn_CWMJqwcOBdsBdP5A-5743_Y19rT2S_jJ-uL9NwFjBAcH1AiUCTIJugdbBV0CG__5-1P5evel9uz2RPiE-mf9lQCuA1MGNwggCfQIugeYBdACt_-q_Ab6Gfge9zD3TPhP-vz8AAAAA6IFlwekCKoIqwfGBTQDRgBT_bT6ufid93_3Yvgq-p_8eP9cAvYE9gYhCFYIjgfjBYkDyADy_V_7Wvki-Nj3hfgT-lL8_f7CAU8EVQaaB_gHZAfyBc8DPAGH_gP8-vmr-Dv4tvgM-hT8kP4zAa4DtgUPB5EHLgfyBQUEogER_6D8mPo3-aX48vgT-uX7MP6vABUDGgWCBiMH7AblBS0E-gGP_zX9M_vF-Rb5OPkn-sX74P03AIQCgQTzBa8GoQbKBUYEQwIAAMH9yftU-oz5iflI-rP7nf3M__0B7gNlBTcGTAaiBVAEfgJlAEP-Wfzh-gf64vl2-rD7af1u_4ABYQPYBLsF7wVvBU0EqwK8ALr-4_xt-4T6Qvqu-rn7RP0e_w4B2wJOBD0FiwUyBT0EygIGASb_Zf31-wP7qfrw-tD7LP3b_qgAXgLIA74EIgXrBCAE2gJCAYf_3v15_IL7FPs8-_P7Iv2l_k4A6QFHAz8EtQSbBPcD3gJwAdv_Tv73_AD8hPuP-yH8Jv1-_gAAfgHMAsIDRAREBMQD1AKRASIAs_5v_Xz89fvq-1r8Nv1k_r__HgFYAkcD0QPnA4cDvQKkAVwADv_f_fX8aPxK_Jz8Uv1Y_oz_yQDsAdECXgOEA0ADmwKqAYkAXf9H_mn93Pyv_Ob8ev1Y_mX_gACJAV8C6wIeA_ICbgKiAakAoP-l_tf9Tf0X_Tj9rf1m_kz_RAAvAfQBegK0ApwCNgKPAbwA1v_5_j_-vf2B_ZH96v2A_kD_EwDhAJABDAJKAkEC9AFvAcEAAABD_6D-Kf7s_e_9L_6l_kH_8P-dADMBowHeAeEBqwFEAboAHQCB__f-kP5X_lH-ff7W_k__2f9lAOAAPgF0AX0BWQEOAaYALQCz_0b_8v7A_rb-0v4R_2n_0P85AJcA4AAMARcBAQHOAIUAMADZ_4r_TP8n_xz_Lf9V_4__0_8ZAFgAiQCnALAApACGAFoAJgDy_8P_n_-J_4P_jP-i_8D_4_8GACQAOwBHAEoAQwA1ACMAEAD___H_6f_n_-n_7__2__z_AAAAAAUAEAAcACEAGQACAOH_wP-r_6v_x__5_zYAbgCOAIoAXQAQALb_Zv86_0D_ff_j_1sAwwD-APcArAAtAJj_Fv_L_tD-KP_A_3IADwFrAWkBBgFXAIj_z_5g_lz-yf6P_3sAUAHTAd4BagGPAIb_lP76_eb9Yf5Q_3YAhgE2AlUC1gHUAJP_ZP6b_W_98v0E_2IArwGSAswCSQImAa7_Qf5D_fj8e_2s_j8AywHmAkIDwwKEAdf_LP7z_IP8_vxJ_g4A2gExA7YDQQPtAQ8AJP6t_BH8fvza_c__2gFxAyYExANhAlYAK_5z_KT7-vti_YL_zAGmA5EESQTeAqoAQP5E_Dz7dPvh_Cf_rwHPA_UEzwRjAwwBZf4h_Nv67vpY_L7-gwHrA1IFVQXwA3sBmf4M_IP6aPrI-0n-RwH5A6YF2gWCBPYB3P4G_DT65fky-8j9_QD4A-8FWwYaBXwCLv8O_PD5ZvmZ-jz9owDoAy4G2Aa1BQ4DkP8m_Lj57Pj8-ab8OgDIA2AGTwdTBqkDAABO_Iz5ePhe-Qb8w_-YA4QGvwfyBk0EfgCG_G_5DPi_-F_7Pf9YA5sGJwiQB_gECwHO_GD5qfci-LD6qv4IA6IGhQgsCKoFpAEn_WD5UfeI9_v5Cv6nApoG1wjECGEGSgKQ_XH5BPfx9kL5X_02AoEGHglYCRwH-wIJ_pL5xPZg9ob4qPy0AVcGVwnlCdkHtwOT_sX5kvbX9cj35_sjARwGgQlrCpgIfQQs_wn6cPZV9Qn3HfuCAM4FnAnoClYJSwXU_1_6Xfbe9FT2VfrT_10FfgkhC9cJ9wWGAPL6svbk9AH2vvkg_70EHAkVCyUKiwY5AZT7Gff09Lf1Lflu_hkEsAj_CmoKGQfqATv8ifcQ9Xj1o_i-_XEDPAjdCqQKnweZAuX8Afg49UP1IfgQ_cUCvwexCtMKHghGA5L9gvhp9Rn1pvdl_BYCOwd6CvgKlAjvA0L-Cvmm9fr0NPe9-2UBrwY4ChELAgmVBPT-mfnt9ef0y_Ya-7MAHQbrCR8LZgk2Bab_L_o_9t70a_Z8-gAAhAWVCSILwQnRBVoAyvqa9uH0Ffbj-U3_5gQ1CRkLEwpnBgwBa_v-9u_0yPVR-Zv-QwTMCAYLWgr2Br4BEfxs9wj1hvXF-Or9mwNaCOcKlwp-B24Cuvzi9y31T_VB-Dv98ALfB70KyAr_BxsDZ_1h-Fz1I_XE94_8QgJdB4gK8Ap3CMUDFv7n-Jb1AfVQ9-f7kgHTBkkKDAvnCGwEx_51-dv16_Tk9kP74ABCBv8JHAtOCQ4Fev8J-in23_SC9qP6LQCrBawJIgusCasFLQCj-oL23_Qp9gn6ev8OBU4JHAv_CUIG4ABD--T26_Tb9XX5x_5sBOcIDAtJCtMGkgHn-1D3AfWW9ef4Fv7FA3cI8AqICl0HQgKP_MT3I_Vc9WH4Z_0bA_8HyAq9Ct8H8AI7_UH4T_Ut9eL3uvxuAn4HlwrnCloImwPq_cX4hvUI9Wz3Efy-AfYGWgoGC8wIQwSb_lH5yPXv9P72a_sMAWcGEwoZCzUJ5gRN_-P5Ffbh9Jr2yvpaANEFwQkiC5UJhAUAAHz6a_be9D_2L_qm_zYFZgkfC-sJHQazABr7y_bn9O31mfn0_pUEAgkRCzgKrwZlAb37NPf69Kb1CvlC_u8DlAj4CnoKOwcWAmX8pvcZ9Wn1gviS_UYDHgjTCrEKvwfFAhD9IfhD9Tj1Afjl_JkCnwekCt0KPAhxA779o_h49RD1ifc7_OoBGQdqCv8KsAgZBG7-Lfm39fT0GfeU-zkBiwYlChULHAm9BCD_vvkB9uT0svby-oYA9wXXCSELfgldBdP_VfpU9t70VPZV-tP_XQV-CSEL1wn3BYYA8vqy9uT0Afa--SD_vQQcCRULJQqLBjkBlPsZ9_T0t_Ut-W7-GQSwCP8KagoZB-oBO_yJ9xD1ePWj-L79cQM8CN0KpAqfB5kC5fwB-Dj1Q_Uh-BD9xQK_B7EK0woeCEYDkv2C-Gn1GfWm92X8FgI7B3oK-AqUCO8DQv4K-ab1-vQ09737ZQGvBjgKEQsCCZUE9P6Z-e315_TL9hr7swAdBusJHwtmCTYFpv8v-j_23vRr9nz6AACEBZUJIgvBCdEFWgDK-pr24fQV9uP5Tf_mBDUJGQsTCmcGDAFr-_727_TI9VH5m_5DBMwIBgtaCvYGvgER_Gz3CPWG9cX46v2bA1oI5wqXCn4HbgK6_OL3LfVP9UH4O_3wAt8HvQrICv8HGwNn_WH4XPUj9cT3j_xCAl0HiArwCncIxQMW_uf4lvUB9VD35_uSAdMGSQoMC-cIbATH_nX52_Xr9OT2Q_vgAEIG_wkcC04JDgV6_wn6Kfbf9IL2o_otAKsFrAkiC6wJqwUtAKP6gvbf9Cn2Cfp6_w4FTgkcC_8JQgbgAEP75Pbr9Nv1dfnH_mwE5wgMC0kK0waSAef7UPcB9Zb15_gW_sUDdwjwCogKXQdCAo_8xPcj9Vz1Yfhn_RsD_wfICr0K3wfwAjv9QfhP9S314ve6_G4CfgeXCucKWgibA-r9xfiG9Qj1bPcR_L4B9gZaCgYLzAhDBJv-UfnI9e_0_vZr-wwBZwYTChkLNQnmBE3_4_kV9uH0mvbK-loA0QXBCSILlQmEBQAAfPpr9t70P_Yv-qb_NgVmCR8L6wkdBrMAGvvL9uf07fWZ-fT-lQQCCRELOAqvBmUBvfs09_r0pvUK-UL-7wOUCPgKego7BxYCZfym9xn1afWC-JL9RgMeCNMKsQq_B8UCEP0h-EP1OPUB-OX8mQKfB6QK3Qo8CHEDvv2j-Hj1EPWJ9zv86gEZB2oK_wqwCBkEbv4t-bf19PQZ95T7OQGLBiUKFQscCb0EIP---QH25PSy9vL6hgD3BdcJIQt-CV0F0_9V-lT23vRU9lX60_9dBX4JIQvXCfcFhgDy-rL25PQB9r75IP-9BBwJFQslCosGOQGU-xn39PS39S35bv4ZBLAI_wpqChkH6gE7_In3EPV49aP4vv1xAzwI3QqkCp8HmQLl_AH4OPVD9SH4EP3FAr8HsQrTCh4IRgOS_YL4afUZ9ab3ZfwWAjsHegr4CpQI7wNC_gr5pvX69DT3vftlAa8GOAoRCwIJlQT0_pn57fXn9Mv2GvuzAB0G6wkfC2YJNgWm_y_6P_be9Gv2fPoAAIQFlQkiC8EJ0QVaAMr6mvbh9BX24_lN_-YENQkZCxMKZwYMAWv7_vbv9Mj1Ufmb_kMEzAgGC1oK9ga-ARH8bPcI9Yb1xfjq_ZsDWgjnCpcKfgduArr84vct9U_1Qfg7_fAC3we9CsgK_wcbA2f9Yfhc9SP1xPeP_EICXQeICvAKdwjFAxb-5_iW9QH1UPfn-5IB0wZJCgwL5whsBMf-dfnb9ev05PZD--AAQgb_CRwLTgkOBXr_Cfop9t_0gvaj-i0AqwWsCSILrAmrBS0Ao_qC9t_0KfYJ-nr_DgVOCRwL_wlCBuAAQ_vk9uv02_V1-cf-bATnCAwLSQrTBpIB5_tQ9wH1lvXn-Bb-xQN3CPAKiApdB0ICj_zE9yP1XPVh-Gf9GwP_B8gKvQrfB_ACO_1B-E_1LfXi97r8bgJ-B5cK5wpaCJsD6v3F-Ib1CPVs9xH8vgH2BloKBgvMCEMEm_5R-cj17_T-9mv7DAFnBhMKGQs1CeYETf_j-RX24fSa9sr6WgDRBcEJIguVCYQFAAB8-mv23vQ_9i_6pv82BWYJHwvrCR0GswAa-8v25_Tt9Zn59P6VBAIJEQs4Cq8GZQG9-zT3-vSm9Qr5Qv7vA5QI-Ap6CjsHFgJl_Kb3GfVp9YL4kv1GAx4I0wqxCr8HxQIQ_SH4Q_U49QH45fyZAp8HpArdCjwIcQO-_aP4ePUQ9Yn3O_zqARkHagr_CrAIGQRu_i35t_X09Bn3lPs5AYsGJQoVCxwJvQQg_775Afbk9LL28vqGAPcF1wkhC34JXQXT_1X6VPbe9FT2VfrT_10FfgkhC9cJ9wWGAPL6svbk9AH2vvkg_70EHAkVCyUKiwY5AZT7Gff09Lf1Lflu_hkEsAj_CmoKGQfqATv8ifcQ9Xj1o_i-_XEDPAjdCqQKnweZAuX8Afg49UP1IfgQ_cUCvwexCtMKHghGA5L9gvhp9Rn1pvdl_BYCOwd6CvgKlAjvA0L-Cvmm9fr0NPe9-2UBrwY4ChELAgmVBPT-mfnt9ef0y_Ya-7MAHQbrCR8LZgk2Bab_L_o_9t70a_Z8-gAAhAWVCSILwQnRBVoAyvqa9uH0Ffbj-U3_5gQ1CRkLEwpnBgwBa_v-9u_0yPVR-Zv-QwTMCAYLWgr2Br4BEfxs9wj1hvXF-Or9mwNaCOcKlwp-B24Cuvzi9y31T_VB-Dv98ALfB70KyAr_BxsDZ_1h-Fz1I_XE94_8QgJdB4gK8Ap3CMUDFv7n-Jb1AfVQ9-f7kgHTBkkKDAvnCGwEx_51-dv16_Tk9kP74ABCBv8JHAtOCQ4Fev8J-in23_SC9qP6LQCrBawJIgusCasFLQCj-oL23_Qp9gn6ev8OBU4JHAv_CUIG4ABD--T26_Tb9XX5x_5sBOcIDAtJCtMGkgHn-1D3AfWW9ef4Fv7FA3cI8AqICl0HQgKP_MT3I_Vc9WH4Z_0bA_8HyAq9Ct8H8AI7_UH4T_Ut9eL3uvxuAn4HlwrnCloImwPq_cX4hvUI9Wz3Efy-AfYGWgoGC8wIQwSb_lH5yPXv9P72a_sMAWcGEwoZCzUJ5gRN_-P5Ffbh9Jr2yvpaANEFwQkiC5UJhAUAAHz6a_be9D_2L_qm_zYFZgkfC-sJHQazABr7y_bn9O31mfn0_pUEAgkRCzgKrwZlAb37NPf69Kb1CvlC_u8DlAj4CnoKOwcWAmX8pvcZ9Wn1gviS_UYDHgjTCrEKvwfFAhD9IfhD9Tj1Afjl_JkCnwekCt0KPAhxA779o_h49RD1ifc7_OoBGQdqCv8KsAgZBG7-Lfm39fT0GfeU-zkBiwYlChULHAm9BCD_vvkB9uT0svby-oYA9wXXCSELfgldBdP_VfpU9t70VPZV-tP_XQV-CSEL1wn3BYYA8vqy9uT0Afa--SD_vQQcCRULJQqLBjkBlPsZ9_T0t_Ut-W7-GQSwCP8KagoZB-oBO_yJ9xD1ePWj-L79cQM8CN0KpAqfB5kC5fwB-Dj1Q_Uh-BD9xQK_B7EK0woeCEYDkv2C-Gn1GfWm92X8FgI7B3oK-AqUCO8DQv4K-ab1-vQ09737ZQGvBjgKEQsCCZUE9P6Z-e315_TL9hr7swAdBusJHwtmCTYFpv8v-j_23vRr9nz6AACEBZUJIgvBCdEFWgDK-pr24fQV9uP5Tf_mBDUJGQsTCmcGDAFr-_727_TI9VH5m_5DBMwIBgtaCvYGvgER_Gz3CPWG9cX46v2bA1oI5wqXCn4HbgK6_OL3LfVP9UH4O_3wAt8HvQrICv8HGwNn_WH4XPUj9cT3j_xCAl0HiArwCncIxQMW_uf4lvUB9VD35_uSAdMGSQoMC-cIbATH_nX52_Xr9OT2Q_vgAEIG_wkcC04JDgV6_wn6Kfbf9IL2o_otAKsFrAkiC6wJqwUtAKP6gvbf9Cn2Cfp6_w4FTgkcC_8JQgbgAEP75Pbr9Nv1dfnH_mwE5wgMC0kK0waSAef7UPcB9Zb15_gW_sUDdwjwCogKXQdCAo_8xPcj9Vz1Yfhn_RsD_wfICr0K3wfwAjv9QfhP9S314ve6_G4CfgeXCucKWgibA-r9xfiG9Qj1bPcR_L4B9gZaCgYLzAhDBJv-UfnI9e_0_vZr-wwBZwYTChkLNQnmBE3_4_kV9uH0mvbK-loA0QXBCSILlQmEBQAAfPpr9t70P_Yv-qb_NgVmCR8L6wkdBrMAGvvL9uf07fWZ-fT-lQQCCRELOAqvBmUBvfs09_r0pvUK-UL-7wOUCPgKego7BxYCZfym9xn1afWC-JL9RgMeCNMKsQq_B8UCEP0h-EP1OPUB-OX8mQKfB6QK3Qo8CHEDvv2j-Hj1EPWJ9zv86gEZB2oK_wqwCBkEbv4t-bf19PQZ95T7OQGLBiUKFQscCb0EIP---QH25PSy9vL6hgD3BdcJIQt-CV0F0_9V-lT23vRU9lX60_9dBX4JIQvXCfcFhgDy-rL25PQB9r75IP-9BBwJFQslCosGOQGU-xn39PS39S35bv4ZBLAI_wpqChkH6gE7_In3EPV49aP4vv1xAzwI3QqkCp8HmQLl_AH4OPVD9SH4EP3FAr8HsQrTCh4IRgOS_YL4afUZ9ab3ZfwWAjsHegr4CpQI7wNC_gr5pvX69DT3vftlAa8GOAoRCwIJlQT0_pn57fXn9Mv2GvuzAB0G6wkfC2YJNgWm_y_6P_be9Gv2fPoAAIQFlQkiC8EJ0QVaAMr6mvbh9BX24_lN_-YENQkZCxMKZwYMAWv7_vbv9Mj1Ufmb_kMEzAgGC1oK9ga-ARH8bPcI9Yb1xfjq_ZsDWgjnCpcKfgduArr84vct9U_1Qfg7_fAC3we9CsgK_wcbA2f9Yfhc9SP1xPeP_EICXQeICvAKdwjFAxb-5_iW9QH1UPfn-5IB0wZJCgwL5whsBMf-dfnb9ev05PZD--AAQgb_CRwLTgkOBXr_Cfop9t_0gvaj-i0AqwWsCSILrAmrBS0Ao_qC9t_0KfYJ-nr_DgVOCRwL_wlCBuAAQ_vk9uv02_V1-cf-bATnCAwLSQrTBpIB5_tQ9wH1lvXn-Bb-xQN3CPAKiApdB0ICj_zE9yP1XPVh-Gf9GwP_B8gKvQrfB_ACO_1B-E_1LfXi97r8bgJ-B5cK5wpaCJsD6v3F-Ib1CPVs9xH8vgH2BloKBgvMCEMEm_5R-cj17_T-9mv7DAFnBhMKGQs1CeYETf_j-RX24fSa9sr6WgDRBcEJIguVCYQFAAB8-mv23vQ_9i_6pv82BWYJHwvrCR0GswAa-8v25_Tt9Zn59P6VBAIJEQs4Cq8GZQG9-zT3-vSm9Qr5Qv7vA5QI-Ap6CjsHFgJl_Kb3GfVp9YL4kv1GAx4I0wqxCr8HxQIQ_SH4Q_U49QH45fyZAp8HpArdCjwIcQO-_aP4ePUQ9Yn3O_zqARkHagr_CrAIGQRu_i35t_X09Bn3lPs5AYsGJQoVCxwJvQQg_775Afbk9LL28vqGAPcF1wkhC34JXQXT_1X6VPbe9FT2VfrT_10FfgkhC9cJ9wWGAPL6svbk9AH2vvkg_70EHAkVCyUKiwY5AZT7Gff09Lf1Lflu_hkEsAj_CmoKGQfqATv8ifcQ9Xj1o_i-_XEDPAjdCqQKnweZAuX8Afg49UP1IfgQ_cUCvwexCtMKHghGA5L9gvhp9Rn1pvdl_BYCOwd6CvgKlAjvA0L-Cvmm9fr0NPe9-2UBrwY4ChELAgmVBPT-mfnt9ef0y_Ya-7MAHQbrCR8LZgk2Bab_L_o_9t70a_Z8-gAAhAWVCSILwQnRBVoAyvqa9uH0Ffbj-U3_5gQ1CRkLEwpnBgwBa_v-9u_0yPVR-Zv-QwTMCAYLWgr2Br4BEfxs9wj1hvXF-Or9mwNaCOcKlwp-B24Cuvzi9y31T_VB-Dv98ALfB70KyAr_BxsDZ_1h-Fz1I_XE94_8QgJdB4gK8Ap3CMUDFv7n-Jb1AfVQ9-f7kgHTBkkKDAvnCGwEx_51-dv16_Tk9kP74ABCBv8JHAtOCQ4Fev8J-in23_SC9qP6LQCrBawJIgusCasFLQCj-oL23_Qp9gn6ev8OBU4JHAv_CUIG4ABD--T26_Tb9XX5x_5sBOcIDAtJCtMGkgHn-1D3AfWW9ef4Fv7FA3cI8AqICl0HQgKP_MT3I_Vc9WH4Z_0bA_8HyAq9Ct8H8AI7_UH4T_Ut9eL3uvxuAn4HlwrnCloImwPq_cX4hvUI9Wz3Efy-AfYGWgoGC8wIQwSb_lH5yPXv9P72a_sMAWcGEwoZCzUJ5gRN_-P5Ffbh9Jr2yvpaANEFwQkiC5UJhAUAAHz6a_be9D_2L_qm_zYFZgkfC-sJHQazABr7y_bn9O31mfn0_pUEAgkRCzgKrwZlAb37NPf69Kb1CvlC_u8DlAj4CnoKOwcWAmX8pvcZ9Wn1gviS_UYDHgjTCrEKvwfFAhD9IfhD9Tj1Afjl_JkCnwekCt0KPAhxA779o_h49RD1ifc7_OoBGQdqCv8KsAgZBG7-Lfm39fT0GfeU-zkBiwYlChULHAm9BCD_vvkB9uT0svby-oYA9wXXCSELfgldBdP_VfpU9t70VPZV-tP_XQV-CSEL1wn3BYYA8vqy9uT0Afa--SD_vQQcCRULJQqLBjkBlPsZ9_T0t_Ut-W7-GQSwCP8KagoZB-oBO_yJ9xD1ePWj-L79cQM8CN0KpAqfB5kC5fwB-Dj1Q_Uh-BD9xQK_B7EK0woeCEYDkv2C-Gn1GfWm92X8FgI7B3oK-AqUCO8DQv4K-ab1-vQ09737ZQGvBjgKEQsCCZUE9P6Z-e315_TL9hr7swAdBusJHwtmCTYFpv8v-j_23vRr9nz6AACEBZUJIgvBCdEFWgDK-pr24fQV9uP5Tf_mBDUJGQsTCmcGDAFr-_727_TI9VH5m_5DBMwIBgtaCvYGvgER_Gz3CPWG9cX46v2bA1oI5wqXCn4HbgK6_OL3LfVP9UH4O_3wAt8HvQrICv8HGwNn_WH4XPUj9cT3j_xCAl0HiArwCncIxQMW_uf4lvUB9VD35_uSAdMGSQoMC-cIbATH_nX52_Xr9OT2Q_vgAEIG_wkcC04JDgV6_wn6Kfbf9IL2o_otAKsFrAkiC6wJqwUtAKP6gvbf9Cn2Cfp6_w4FTgkcC_8JQgbgAEP75Pbr9Nv1dfnH_mwE5wgMC0kK0waSAef7UPcB9Zb15_gW_sUDdwjwCogKXQdCAo_8xPcj9Vz1Yfhn_RsD_wfICr0K3wfwAjv9QfhP9S314ve6_G4CfgeXCucKWgibA-r9xfiG9Qj1bPcR_L4B9gZaCgYLzAhDBJv-UfnI9e_0_vZr-wwBZwYTChkLNQnmBE3_4_kV9uH0mvbK-loA0QXBCSILlQmEBQAAfPpr9t70P_Yv-qb_NgVmCR8L6wkdBrMAGvvL9uf07fWZ-fT-lQQCCRELOAqvBmUBvfs09_r0pvUK-UL-7wOUCPgKego7BxYCZfym9xn1afWC-JL9RgMeCNMKsQq_B8UCEP0h-EP1OPUB-OX8mQKfB6QK3Qo8CHEDvv2j-Hj1EPWJ9zv86gEZB2oK_wqwCBkEbv4t-bf19PQZ95T7OQGLBiUKFQscCb0EIP---QH25PSy9vL6hgD3BdcJIQt-CV0F0_9V-lT25PRe9l761P9PBWEJ-QquCdwFhAAP--v2LvVI9u75KP-UBMgIqgq-CUUGKwHI-4b3gvVA9oz5hf7cAysIUAq_CaEGyQF-_CX44PVF9jb57P0oA4sH7gm0Ce8GXAIw_cb4RvZW9u74Xv16AukGhAmdCTEH5QLc_Wj5tPZz9rT42_zRAUcGEgl6CWUHYgOB_gv6Kfec9ob4Y_wuAaQFmghMCYwH1AMg_636pPfP9mX49_uTAAMFHQgTCacHOwS3_037I_gN91H4lvsAAGQEnAfRCLUHlQRGAOr7pvhT90j4Qvt1_8gDFweGCLcH5ATMAIX8LPmi90z4-fr0_jADkAYzCK4HJwVJARv9tPn591r4vfp8_pwCCAbZB5oHXQW8Aav9PfpW-HT4jPoO_g4CfwV5B3wHiAUlAjb-xvq5-Jf4Z_qr_YcB9gQUB1QHqAWDArv-Tfsg-cT4TfpS_QYBbwSqBiMHvAXXAjj_0_uM-fn4PvoE_YwA6wM9BukGxQUgA63_Vvz7-Tb5O_rA_BsAaQPNBagGwwVeAxsA1vxr-nv5QfqH_LL_7AJcBWEGuAWRA38AUf3d-sX5UfpZ_FL_cwLqBBMGowW6A9oAx_1P-xb6a_o2_Pv-AAJ4BMEFhQXYAy0BOP7A-2r6jfod_K7-kgEIBGoFXgXsA3UBov4w_MP6uPoO_Gr-LAGZAxAFMAX1A7QBBf-e_B776foJ_DH-zAAtA7ME-wT1A-kBYf8I_Xz7IvsO_AH-dADEAlUEwATsAxQCtP9v_dv7YPsc_Nv9JQBgAvYDfwTaAzUCAADR_Tn8o_sy_L793f8AApcDOgTAA0wCQwAu_pj86vtQ_Kv9n_-mATkD8AOeA1oCfQCE_vX8Nfx2_KL9af9SAd0CpAN1A18CrgDV_lD9g_yi_KL9Pf8FAYQCVgNFA1sC1gAe_6f90vzU_Kr9Gf_AAC4CBgMQA04C9QBg__z9I_0M_bv9__6BANwBtQLWAjkCCgGb_0v-c_1I_dT97v5LAI8BZQKYAh0CFwHN_5b-w_2J_fT95v4dAEcBFgJWAvkBGwH3_9v-Ef7M_Rv-5_73_wUByQESAs8BFgEYABr_Xf4R_kj-8P7a_8kAfgHMAaABCQExAFL_pv5Y_nr-Af_G_5UANwGEAWsB8wBBAIL_6_6f_rL-Gv-7_2gA9QA9ATEB1wBIAKz_K__m_u3-O_-4_0MAtgD2APQAswBGAM3_Z_8t_yz_Yv--_yUAfgCxALQAiAA8AOb_nP9x_23_j__M_xAASwBuAHEAWAAqAPf_zP-z_7D_w__i_wQAHwAuAC4AIgAQAP__9P_x__X_-_8AAA","other":"eyJhbGciOiJFUzI1NiIsInR5cCI6ImNvbnRlbnRkZXNrLXBvYytqd3MiLCJraWQiOiJmaXh0dXJlLTEifQ.eyJwcm9maWxlIjoiY29udGVudGRlc2suaWRlbnRpdHkuZGVtby8xIiwiaXNzdWVyIjoiQ29udGVudERlc2sgc3ludGhldGljIGxhYiIsImZpbGluZyI6IkYtQzczUSIsInJldmlzaW9uIjoxLCJhc3NlcnRpb24iOjEsInNvdXJjZVJlZiI6IlNSQy1XTjM4LUw1SksiLCJvcmlnaW5hbE5hbWUiOiJ0b25lcy53YXYiLCJtZWRpYVR5cGUiOiJhdWRpby93YXYiLCJjcmVhdGVkQXQiOiIyMDI2LTEyLTAxVDAwOjAwOjAwWiIsImNhcHR1cmVkQXQiOiIyMDI2LTEyLTAyVDA0OjAwOjAwWiIsImFuY2hvciI6InQ9MC41LDEiLCJsZW5ndGgiOjE2NjU0LCJzaGEyNTYiOiJjOTJlYzcxMmU3NDUxYWM1NzY0N2Y3YTMyODYxMzA5MDc4ZjljNmJhYzBlMDVmM2M2MWI4YjExYzA3MTJhMmE1In0.Wv1aw0iXg4rHIyRGWUh-2DNEmAtnhzrx0nhxNTAd4U0K2H9mHRrRivixwS7_Bk554oX7Nn7iPIgsMu6ipF6nwQ"},"video":{"proof":"eyJhbGciOiJFUzI1NiIsInR5cCI6ImNvbnRlbnRkZXNrLXBvYytqd3MiLCJraWQiOiJmaXh0dXJlLTEifQ.eyJwcm9maWxlIjoiY29udGVudGRlc2suaWRlbnRpdHkuZGVtby8xIiwiaXNzdWVyIjoiQ29udGVudERlc2sgc3ludGhldGljIGxhYiIsImZpbGluZyI6IkYtRzJUUCIsInJldmlzaW9uIjoxLCJhc3NlcnRpb24iOjEsInNvdXJjZVJlZiI6IlNSQy1NWDQ5LUJSNjIiLCJvcmlnaW5hbE5hbWUiOiJzaWduYWwud2VibSIsIm1lZGlhVHlwZSI6InZpZGVvL3dlYm0iLCJjcmVhdGVkQXQiOiIyMDI2LTEyLTAxVDAwOjAwOjAwWiIsImNhcHR1cmVkQXQiOiIyMDI2LTEyLTAyVDA0OjAwOjAwWiIsImFuY2hvciI6InQ9MSwyIiwibGVuZ3RoIjozNzkyMCwic2hhMjU2IjoiOTczZGJlMjA2OGRiN2NhYTExZGUxY2QxNzcwYjllMzlhZjhmMTRmMzk0MGIzNmQ2NTYxZDM3N2U3MTYwMzBkMyJ9.l-mcKxnMF0NBtm6m1fNGD-2QJrOIPIJQpto39XwfdnO8Bdib2taOBxxoAXh4bnntV4khX3T4JNQ28RlvQOGcXg","content":"GkXfo59ChoEBQveBAULygQRC84EIQoKEd2VibUKHgQRChYECGFOAZyCT9RVJqWa-Ktexgw9CQESJiECfQAAAAAAAe6mNU1JDLU1YNDktQlI2Mk2Ai0NvbnRlbnREZXNrV0GLQ29udGVudERlc2sWVK5rp66l14EBc8WBAYOBAZyBAIaFVl9WUDgj44OECe8hq-CHsIIBQLqBtB9DtnUgk3_ngQCjS96BAACAsEMAnQEqQAG0AD6JPptLJSMiIaNxScigEQlnbuF1UPnfv-V3e_fP9P-MHs7850Dlybl3_d9NTzAOd95gP2X_XL3kPRf_n_SS9Jr_oexb6IHl0ezR_c_PA1ZbxZ_fOzX-z-Dviq9C-3Hq4Yi-nnNF9s_2n9j84P9d4O_Bz-Z9Qj1d_jfy5_qvCxAA_Lf6H_t_7l4uGoF349gD-R_uT5PXhlUAP0z6rP9d_4vu59rP07_5_8d8Bn8u_tX_I9cb2Y-kiO4PJIJYRZUEfAt8bQxcT3MuioVirloc2MnEq5WdV0V0PZUQnqm7xgCJTV9_l9nOfZIC4TimLyMRteD5kejRXBkIsqCPgXCcUaK3FQNH6n8PX8E1yz4pMSleVW71IqZ1Yx9c-oHn6vkqaRqjTY9LMlhlPdz0-XGUHKFjhewwzdD7CK5H44lDXBo2hsDSCqzdITmQNdUazYBeVgMZoXL8avXeAuNc6WJYJs2q621KiMXLnZihmYbO20II2p0Eo-1Oor-urQBfElB26cDFHCqzY6TBbGFDX6AV6k9h6ehRqMwZCLKgj4FwnFGitwhGxTpk4y6ZyH6CeBv5kdTFPo7lhFQ9F0dKly0ekJrQkcEhwn62aElZTKuYeU0AmrcIyllrCGOpPFkw21FqwwPm5PTj3Ni-aBGMocGD-CLlkQ1eE3lP30oKL-Dw9f_aMoTeBmvwi6u5XioPOCJECDcVwZCLKgj4FwnD4AD-_2IViUYM0wPagBFUrYQABSSKM3z8C5s9NTOaU15EIcahrcm4pwskeY9m4bY46iiV0SVXj7i2c6KvGHJPWmiz_9fFH5SmBBG8eSG_AXeqB4JytE19KeXYQp-PAQXIthbAq8lVxD6PkkDjPyIzPHJduSrRyxMP0JvI04NAKtW7yB807LAieeNPWDYA5UEh_R4-08nHT_LGkXyaFSNDWHC_ZETnuzJkrMH2dUJwy_7x4sJymvzEE2PDHYJ7G2pQLVhlfSkqDo1SPaw08VoQ8spHDdMw24o_cResHLZiwZ7D3PPluC2G0mpz7h4ikrftX-qhIuG9e9Kjsp3JB54omjg6htqwOSTZ_nNIB6QdrFFnv0SAW-K06MV9d7CRMBLLy7tojo-dysGgXefoVLiJVJDgNSTywvLjqEQHinpPXtGbN9z1f8vhNcwtuix0zhe7IQHGwpn6H0F8eYRcXX6CqQWrMCe524p54cBt5jeHEfqHP-e5Tz-Oq-5ryyweO1oQJO9uF7c3rVsN3WK4ikB7lkBZCsOofxK-XNeIUTv2OVzrTYnai3nHDphesSx9yF3KbGLXWMATlDPJlnfKeOL0cUGJmv3jTvoJgbbJzc4ZFIpgzMljHL0AiJBmZoov7mvRiVsxX4lHMJwmucUT38iLt8lLEN0T6m2QvuFr06tehxXv4ur-_hYYCM4Pu8fm_wcDZBeHVXckdCiWlh96O1VrYuwPm30amYO18G8Skf1z5oawAAAAAAAbKxbuw_5HnHEo5QhioDSTch2Hb_jCjju9Jyd6Gy6T_jq8HIiBRH8ZHAhLtwwEIqLLdbCl2lN1NdlqlffaGvsB4ShLRzwHdi7q6jJD4ceS6cCeOgaaHmtcXfrjD1O75udAOIca8CJ9vdnMB_Fl2wi_Qofway7n48jfFX4ivab6GxIijM9KZhxLUT_jnzxcuMPjZXGwofgZjKkLA2zrOJW9rTlzZWRwXtJ0_V-5jYZzcrEXFfaqzQIxEU-5d7-j3uKjE_Fm1diHsx_FVz3ZPDsRqAdf9tub1d_kJZzQKJRvjH8865bBZI56vV3gsmDiyx9kTVAAZ0wS5yEMDXcozIooye1y6bVF9v-b9_p_5WWieHMsVK522y20NCD66YV1PVndBKd3eH4CWw52QOOSZEFMmzZz5GBFOPeHir04tHB5P2OOcUzShCtJFzMJzcGTjq7Y7dlkTi4eDgRCmoKji78SwCecTLkjXw9Q1zzX3lt8hp7Bjt9bm0GP6Cgu68g8ph-AwH5Z7vimjtcZzBh7RDFg2M1d5uwwZITDV6lnTLWGFvGoecazblN-Ku_MDj541jcUi_O6O9_RNm57fTTyQ08-KjMa4pmxsz2iSuUx8wUYmHknmQibe6tLlAloMefvH47x1Q_GZhWQFZ9lPcEfox4kyn7BlZISovcMpaKAICwGAb-xexcTEezxLPISbkeDy1s69OR2oHrP-aanuPy1bFA5EcS4oYEQDqTn5x1-un1l4tFABRiHnGuIDWJrEqz1fVBJRtgvDINLBDFb3bVJGPly6edZX5k4fsSVyVn5a-iOkxu1zpXzhCnyMIsZBRL4K9J6RlC5jWRFZkRCaIf6bymF0uiok3JvtuAjKxCNRHYFoAiJWCZtwp0HXV7_p04wzHwNEDzlve3BSu79ecMhrFm4vpyDbLAd5b88iHaAQzXAPyntjhrwbvNg_idAo2U204PKUF12biV13g2CPp-y5ahMtjJlXd76RFZg_b0SmyDvdHNUdPV0-4URISaTDG0LrS_85k5YAaELMhyuo9pIgEsBbMsZVBE2jwFJF6wEFrOIRCULdLXHdMDnziHJ4JATobVpqF9k4YLXXmXSd_KfP0QarI-jp-RmBy0YLzxUFP7JEbaGkHlUsADINM8eXb-LV7sqmf83SaZhAIvS1GM1YEcsAhD9FJh35yEZBLhtD6W1VuoSFTYZFQOwXWlVjfYwjn0FGEabNni5-LkbtyqylYPS6UDcUiL1OBAGDw1l1mIfcrk-JElxR_WBHYrevamFUsnMLbcpXFgqTkaM8w7QANb5W-9BscAyCfh8cbHWfPXNHRMMaQGgfOeJrYSPf_FmGCToJzx717iRV_hDKGKC60uHNTYrckiJ09Chblc6v6oIYJJ_Ve8aIiEQKJgAtcXP-8N2vs9BL8K8ISa6OgQdomOinsD3F-L7CNXxIimff7Zj7xPCo2Sgi-uq3_OYZlRmcxGvjguZQVQmeKyJKWXajtqzec3QaZxds6iSEH5FCptT_8kDsriIW1v1ALaMhqBQRfNHMLPA3Bqq0hmLzFs03QA7z7zUFtCGAiXzDXjU2-UPooiKFpXj8BR1ENkVUdK0JDzdatN1NK7JaZFUD8QEbnyaPWvf4TCsBKPnCARiBxIAXWD83X0D0Ash6NZZIQVdn6HG9_Av1cNE_Uh3y9BESJOvS_7UyLHdMWB4-IXShWUxnYyn_tVaEr_SK7iJ9VucNfIl712oS3nKDlpH9KRrLfUnUJzkovJqD_cvsSx7oEPkkxOOeuZH3gM0VfzBKl7qw70i6LHDgclL0lBE-9_9RqlfEVK8VbnGdjr_ZQ38zK1wWrOqWjipSTOq6FRuW5J69ehVzGgu3nPWDBCpBKMkbB8pFGW4oIp81_gxf6SMOpAZzPMzAO9WTpX_McqS8wKKtBxh3HuzYamM6Js9u4EsNE4PYTSDxRwT3je7kkrA27HZBTe6wI8cJDjNfUH0WH6OXTR-1_fDTxB33ON84u9RJbkv4EowU1ZEit0qMzdkbzZS-xRYyNj3L4pSQiSdSqyHUo7v0ft5cmP2xx5fCjJqPavrhtWruhQjcaARMLzrkhVTAAW9mP7RQKvzo89xn-QVNTO6tS7wAAAAER-BH3_jF9Sj4L87IezOMIF7woT4qInz_gWGg4Ft_xwWV-OASqi0wIAoAsg6g5TF5StmGL3NCxio0Eb3NA1iLLNKNZohnPWu-WGC8XKieRqTxAND2xqXzJ40Gh_A9kIXw0eajjeiGSYUMR1DIskeRK9sci4BJW8IeMo2oE7LQFit0L3U-AKmNJnqvWek3AnQ46iPXB8sDUZuaCnzz9aXQdSHOTwxq_5G2IWAot5vJ9lVtGvKJ_VkyFq9vbreOR-eNzyJvEXCskReWg4418l6JpcEzUtEfoQShvL1rQoBlBDTaMdx0OVOMBtRPdEpLtM_3q5TyMfC6YdKiGxOHh72DW8lBL5Nfc_wGc459MAaLCbpZA2FBuLOHD4HLkfX2BI5xHHIfGbwJekDEyMhRLLT_Wg41wxJU3oAWAwEeog-RAAAAAAAAAAAAKNMFIEAp4CwQACdASpAAbQAPolAm0slI6IhovF54KARCWdu_HyZjuTOYP2m7wb33Deosafs9ns-YBztf636APN89GP-b6aL1KvQU6WX92vSu1avyd_YOyz-ueE_g68jezfrBY9-o7M_9wv0X9l87f9P4T_ED-o9QL1N_h_y4_rvDzAA_Mv6N_vfA0_yvQD7DewB_Lv7F6R_53wmaAH6e9Vz-p_9X3M-2L6g_8n-R-Av-Z_2f_h-uV7JvSUHZ_BkIFwj4FwhRjuIW1w7GWCtdLGIOz09w41AguDzGBFgf2i9xSWVoxZfRGx2wLa099bBCjRXPC9Nk7WUsPfw6Fwj4FwhRorgyEC4QaXEZBmVKknR5lnLT5xyfJFmDBJco0JtCdTsQLAUVVKP8JrSvxbeOvkxuTW75549hVaUfY6n0YnCr0-CJnSnSCYhfqL3R_3DRacNCKagJWHBuLdk4WwiACFc4mj9jCOxMrQPvWZT60eX6mYFPWjwAyiKoUnj-WdxADEkqmrlzTVxZli2wHzyhT4G0hCAcqEdr0eXCQqo1BHwLhCjRXBkIFkiy2MgDE_qkb2aK-wrooZB-WtEfg0gS7Y6-CxlGDh7RZIzCT7BU2XpjacL9NYeDaph4vkAvVzAnC92DKLRfo5ht6eJk1bQ9TWjSZDLW8YCbk9bb_gNimUNQWMZJG9Su5hCVQLhCjRXBkIFwgAAAP7_YhV3u2h2358eMPjDSoAAuocen0DJlCDDAQHnNZZkuVJAMJvtBaT7HB9VF9HJ4fO_YRag8Ez87hsu7eGNnq2lC0fwnL1EwOV9foxgXmUIn1JWPe8wcKZpkOSlb814C6jXr4d1r_Y28BTExUsbU8joferORun39YBOi49pCWt49NaEXSWsAouZmEys0gjuYkkgznBbSc1I821GBGTe78YwGzA_lXw_fvIWec6wio4OhjOLxrcciK9TrGkglnYgZFKI05B6Vv2_MGV-u2Kejkfx148-FkCWKxZSmn9f6-5npdoDJ6hUPQBtEL5MptPaJenQ6tp9cTh-WaM74lstmHkqxg9jWbLBZnRxjWnh8EbnjZkDQ4MIDPSdLLIpE2d1Gp9dFBCXyUwsFelQkpOE9u7NspXHJ4KlUk7aMMkXtnxiJaYK_bMPX8_BWvBRM1_A5M9IIIAMoDbQCK5gt_iCrrk-_0jdzJ0kakDVb6ij59Q03njbMBLlBV6vJMr5InsDi0s6Cv4oXsL5pAc5ZQZJvvp-836hmZGSee_wko6DMx4ixQAqRez_9sQd_USNnTWShbAkDH0iYAeeoWpVlLkAtPGm5JKOH7XyrzPntZsCaKVBykhRwVs1_KTmIP-qWFQ_LT10UtzDwaCw0QRwDgodFqi14M2tyzc6RRFQOTMJZ-cWgnEuY-fQvn8peoUpeGvAwQwFfdHDjY9HGiLkBVmYMgMUS7VIIN6L55hb4XAAAAAAFY0SS1L_ejvGNE1ZjTuTr_nlo8_xhR4_YCACPRiwIui4IsT5sibd4rU5BtJog9DBkSv5gTDpnuFAyW2w_c-zLs8038PTe9G8gGGVWrBFP37UOcE8B115XOAGL6d6NrnuxO4bwjIvS0aY-hFb3Zk55nxdKsKILkei6M9y-19W1hobVQ4em_lWOqj7ywBZ49EtBUlw610cdRqnOiExdFqSLldSNDL2NxqWCsODFwt3lm7vBVNX7-8uQRHT35Dxdg49sKpa6vdYgqJbINV0QtslzFi-rQuuqp3hjLSq7od5mvUefLs7OpcOkcuVy68BJtUfDVwPRV3S30pMsjl12o5x5Tn3oWVkDg6BZQBzq_UNSpKnag3heLKRxhndYc6O4bjpaPTSv2kWMRmeMtBef66A8TnNO0reaVKo8nf52YV1an8cM1frID09Jnjj-a9MTxMtLKtch6aEUXIvKNrDKEuuzblCuk0jp4CWw9mjBAAilY7lMe4nTvmXB_jkxbom2IPfx12bSlz9YsxFD4f5jovDJFYHXbFqS---k5HyGuURruQJ7kBjy-va9N4Nq04omPLg0R5UqUp07WJoRetSxc3WQ8Uuov9tS2niTXcp2K2IMUbEriMbBGJWvhOdD8PzGOcOk_4TScjEFzIzyrg3-kniTJrdq5aeam07c8YlVufDzJoTN3N54QnmYVVJMYIf1Xzw9Pd07fh4UJWFx2jM5PTX28BITeWB9kJY7JqNz4dHYMtbx9PBFz8tsq279WmRXSIt-O-rNyHQzuZJz_o22ZzwXzllGJd3TcECgK6DM0GEo5nco3ltQRlPx8M-6Ip9ECxe04nN6s1brUzGAp-fX2Y4RS4K7swV1ARPYYfY-TraVf68wcbce5DQfIoT-c1OV8cbjIM-mo8L8NumpOo1TBVLNK0Iu3uGZWkpzwRDTMs3jDUKCmRD0bsqYVjCWs4GEzJMl6iqndJ9xjjZwRw3f5H37gYxnZY_AaDAnm6NQjuSMhJN5Hr7_Xelcf_46FhzW2VBU0O8B3YuuGhY3frvxb-H9QfH_CEaj_YfD0xGJoFMxsxspljLd--DAIW0ndEpvawFcDw_DxqHjZnFmI6wCzYOF1YOkjT0_ph6N9f4CGrEBvHI3YBDUz_EpsK4XYowTB314oBxXBm9EhLIeUFLYN5r_h1xkhCMVmFdQ5ZPBDCffoO-WUX-EyOgeGYzIAP8iQjIYII1oGpUuNGB6BpMGaOpHL_jee8HlKHsJhsrj-_EiNWz7rLrViZTDYh64eBfPZmDDCGrlCjyU2_5lmWUI0WiI9_5G8XyRl6piNp12uX3H7kf7CE1JXF6mo9agJ-b3uZh3Plnrz1ri8u4NHNY1aV8LWaQT6MWyb6kfKiiuBSg9tVOj7vav0YfUHS18QpXgaJISGLI8ephWzytooZlEz-rg3Fw7ytjdfIna_TzLrTs4jeproMU39l7pSz0HbKubZDWkMQefLM4TPn9bokYqKP_Nbuidchy73j8C8I0rf7Ljlr1lMENw8RLulRZvEn6nYa9cNCZHP9IyAmtQVk5pOV5ZOfcI8SNxE3tH90VkP0XN2PbTGxVZa1auRUiy13FZ_DaytID0X3MUXNb-E-dV9Dynx6qCJr-gMh2GIQxWUvdNppX-E0mSAP3NV8Iamm06Vst1nN2_-11MHGvywLggqy7Ymf9TExfwTKQOFla70Pof2nXZ5HOz-t8NG2KjBIGfSMNRn2Qajs-ttYBbPnN17vh5t9saJDnX34rYWxf-J-lLy_-9Xj3gVJFwHpZKKaEcilgyXimG-A2gL7J8obo7BStBtGgPTPM_DJe-a74m5IzzyOmzzrJeAvcK0eI8VPyp5GW3OViNf9g2cRSo6i4yLQk1bZr7sd9BgejQ8bcLpLYMGmHdnKxy6I420OwyCBQT3-ZIREumno7yWVwCzmOmZHaANHR6qd26U774x6O73iu556HyGQ_VJt4MoT-rfPGw7r0nv_ND9A1xH7Ymcbwglu_aRcwQ83wlT6yHmjvdmgASh4-PhLdXOamcKOLx2x81NALrebXHdwOLUWfNSmIFlfZbNS3XL9jmf09REX7X1xaeVHGU2KDzrTjKu0yJUywGbAV56U0phw4xjkm6-QqlXYHLgAAzFtyP4Xd5gR1VZB0dwZODwsAAAAD_-1FVrlUDhcS3lKzJD3-BtWKcauunn1r8f_L-B0P8m3cnYh_9FS9LwXGNcv8TtSMsSI37_4HPwMRV4pSeJiSP6nwkljzmMNbz89W5J22d5GD_q2rg6GM6uzTuicV3FDtCnoUgYLpPCXO4rtkuSJRRhEoHs0oaO47qZlhhH6gLiqr4FgkuL_UNnuKRk26ahSBguk-tEJY00C5Bj43wzuOnRbLmP8qJ1jP6IuTnf0SlQA40N_MWIpYwC0f3EtL47MpbtZaVE-l7cdpg4TNTVH2g3T8cA81suq2GgXsmjhdPdvnr_xTT_pBRxYR6nsfLyEeIAmWw6zwEevg9b6vCzGEG48TVVpR9KmDBC6CRF9UqmKfuz-l6DIfk2qgqY4jEhC1EvYrohkSD2FPnX8axFnr4PW-rwsxhBt4yCgQQM0aofInx-zEUQiAN3_WHnvc0ngKsOSW-FP8QJL6ebDBs4kuvsFynqQCScwOLidsBAIRB9rM4AAAAAAAAAAAo0w2gQFNgDBBAJ0BKkABtAA-iUCbSyUjoiGi8XngoBEJZ278fJmO5ZqXIgfY_kPhR3EPMf-w6bnmAc7j-segD9bv2A93r0W_5jpoPU_9BTpaf7n_3vS01aTyf_Veyz-u-FPhW8h-zfq7ZG-o7M99s_z_9s_cv1h74fhR_VeoF6o_wX5e_2Dh8QAflv9I_3vgUf4voB9hvYA_lvnJ_mfB9oAfpb1XP6b_0_dB7XPpz_xf4r4C_5l_Z_-N65nsr9JEdn8GQgXCPgXCFGO4hbXDsZYK10sYg7PT3DjUCC4PMYEWB_aL3FJZWjFl9EbHbAtrT31sEKNFc8L02TtZSw9_DoXCPgXCFGiuDIQLhBpcRkGZUqSdHmWctPnHJ8kWYMElyjQm0J1OxAsBRVUo_wmtK_Ft46-TG5Nbvnnj2FVpR9jqfRicKvQDsyUzYodwd4vdH_cNFpw0IpqAlYcG4t2ThbCIAIVziaP2MI7EytA-9ZlPrR5fqZgU9aPADKIqhSeP5Z3EAMSSqdcoF9NzDOP0PjbYjolnnNbQSv7yShXCrijdGoI-BcIUaK4MhAskWWxkAYn9WTglwLsFGrih8z0oXLBiihf5tUySSaPnGgO-lAdFMNveJMUwHRnu6Mmvm4btqFiFv6HaYzTNDRzMlKiAg1w6pBKqFLDk-xUgYj9-HA8DBrJic5v3RITkVXMyJVAuEKNFcGQgXCAAAP7_YhXP7UBFf_mFpFpHF4ABzq-b8WviFdNnVRusnKDqt3kfQcagVb94tF9Kd9TyB-rk3IiEnBk87loC-TdYr5PLi9PiTUSXf4xCfJcKA_0hxEB6Rs1zcxdDr3YYumrGR48guBS8X7HWNND9PiUHGdaYX5ja9p_Iat-ki4wqPkqoutmnwE9bEfYWa8gLOM_P9JmxtWipH81IlIfGpcC4UgU86lARoqs135PM9GkAGamxEIt18lm1zJjScG17WUUmJ8rYbPJ73jkRpRVSiOQXGiG8OiovYK4RnG-aSzqddjXiG1fUIcGdxre7s1gec7q7eaNlsGcolIaGICTne-mTfBfrzIjD_uAlPB6IL6ZnQlKBHX4wvrKQecDh1EVtxz4FIu6lMRy1qRytHGYXy84yL_H-3rw829s4RzGns9zbJ4nRPwjDfOm0MQ9wb_g_Kkv58hRgIhqLOYMFziLwQsb-Xl1378M9QM8HQZ9gLPxY4v1agxONurTvLV-S0nQEj-b16D0s2ArHGmfN2wBC4SgyY3vUB5chf7u91wfrjB_AN1R92UPLfLKcJJDddsEDJ1xgshHlyCWrqMdtFIrvRy-IAbqNtRLyRkzV535Z2UMaHmsTAhf_j7BhZG3nTp8qZbELu_mo1wlDOUJXZeoK2fcJlkFeogLYHcRgiHeEG44OzrA7mqdZ2fMGZ7-35QmpmP8NywDRXARWeF0ddS9rc8jJe-jLz8XQzbNbz_MB9yngAAAAAEXK0cwv_hD7nljA3DcQ-0Vib20_4wkBTOQ5b-rftDigrn2iuhpKScVsT3AUv84RpHXsks-hFntdKRd3TpnF9mO6hm_4ye1eN2TyLiCtBbcwtWY0mONQCDVT74LZBuQvMwy7ZUP9Kk6KME0Ezw6HoOmZZU4E8W__VRv4Idpp10lNBOZiS5cR8OcLiGuC5Gaj9PUVMKZMBKS1DBCtQ4FPswxQ4OlHdt6B640Xf2_h0IFqzZOp_9Mv6XIpoBuUUgB_9Wl5uOp3wiI68k4r-rZWfarHb5iI07d_5QUjtCDhVhWLM7FG-W-0tBgiowTtIMs7BPHmMfeVbQbBilLSWu1W94SSUCiyp2LGMJrR8_oei9WyHVwobQgMptfKaLa39uzqw8R5XiuzaD19xguYN0COv3Xel_CtxYtlrdUVtVvh7KXSyU_jimVQWWdZ9Ri3z-anuuNvt-B15snGVcjeqiv7qm6uALinJ0erk-S-55q1VdkE3jewwonyk5p_oK99BRTdLmotI0eUkRgT_hCOlahGCrHzuGDV2d8qf7wYcYqNBKZTJ1rGwg_cCdHrd6opbm3LNCQdd64bO5m27dZcgQOwrh6udi9nLYTrGAC0CiouTW3VE0F-oCInrlMNebxkww74vyUBOS0_8aqmyPPS1W2dU-OkjRiRqTXf__ayvieT3IfGwbMwCIAoiBW3VO3GdvoWAIqfDzk3DsquoHng8p-snANk0HCe4M4xtQtn_kgUdpdyuxt_qyMn35KcINq6Len1BcUo7Fhwb6sMk0zc6bI2D-VQK5tcRDxifyXMayGaU5yi4sU6czlEzpFY_zWZ4wf2clAuKsTvogyPQr_rfIjwT9-1I20OP2qrkbHDpXZIq-UI36SGJA5ezawLy5H_OanOfHLHLRNIAjEG24-_-o6jXIoUucRPVTPw9zC47cOgUvBivEwxMEb8q_XTubuNVw7GomU5P9orpTjc7YE-H1ymq9PHF8mQ6jfOW9e0yXgLAMYPk3Wo3n3AXH0xOlWf_p0KvoFbKt-IagJ2_9up1InK_Qcsb57qkc8nWBs3KXS5a86gTzh6I1uQzqI-IOAGDyHKSM25iqN2i66JHIzW5H7Qc7nZkO0X13lDv3ai6oRxSgMVpXorHCknFLRZJ13ljwUzdpKtlxshr1vYnQb3MXPUl31C5aPIE5Z9Q0XQ5WQgT4yiTV91efBxM-kThd4uf-RlVrgve5ytS9bzX9BrHmDbdh23nVfLje5kBxBUfaDxvriINabmIxHWKwllOmLNvq1HCdfglPDsIR2wp1QSWm-x_EfZJqbB3VX2tKjZgnqOBQ4cOwEoKf159sJUQKchtIXxEYB8kXuzZ3sb8OMkdWLEsATKRYHBBSCceSMfYU6He3c-VIhlEx2aF7gIa6A99fD5a-AshNBgTerJebzCKrFnuJW9X5pkZ-ASib18yJa5n7O4W0B0buGbxN7ew525dcYEyc_VotR51EaMghIJULhCGa3fiDRInNkPkNEaXKfJWBz-X2WPTHTU5srH-WqBPjglXdM-1BELPrQQo42F2y9570IpePRCfhrOz0eefLLc0I_K_tbb2RLUQQsl86HbXe1CF_7JzgzjlqeHcPR5TY-shGG-XJ_M7_YPLPprbpHv4_m3ageHiDfwmikD_e-zd-tGbHgeE6D8DYF-qiL-bNmwSPOrV0I2cJyQnvwTBbZXScfc1WKWfsKKjyMaxo_5GrsEE7eeEvwGuSF_6bDpJdi01Lt7MVlj_md9QoluS8QUMNIy0PMfFSJJ5gL5cdUVx1cwTHEtkrsQa7R-_-rnBASd-f_amaoOU9u1Q9KvvfD408Tk9wuT89Inky8zO6cp5hk_CSZ7yVbn8BTzdjTT7ZXRvPLstJBElyKmaMscgjGPldSI-4xhlwmoFeEwylQOkp9DgDjM_f2WqqLO2lpm-W8iGjuCP0C-9U9MQYBL9zjDA64Tenuz91eEeqsH-_J-NtYnw_TCLmYiSocOVqFZHdIeqeQjecG6MDcYc9kgHvSpdmTO7v268N073Swv4mZ-aaXSQrMA4ZJzAsZ6b2-2GmRbX7MbsUYUtm6vtLBqLQg0EiX-QdoGzQ-D0f0BGvrdp2MPt4zb-7BJz-lMN-_XiC1xcIAAoVsVKFF_4eR1nwsXA0FEC8KgAAACs_G0HEc00TNOE-R6kHv8Dbf7lcH088oo3fuv_8E_6XgV0rgecT8KYT6AKuudp-J2hv-di04n_v_k36GT4xJ1TwNJT0VvKyf9Bn9T63I8mMnnvEjxXfxCDDI_wZ_ktRTvWb1RkJXHlbVvQRsadAtPIZ2ypu7mJ0lh8MZCI3tJQFjUt-R_35J1aKYDDDxTrCSZ_H53Ws94GgiWCocZ0nnstg_EUXA01DTp50YKU_P569Q5Bqf-BV9goW5xOMeQmb-9AGZnODbtlmRzelRAAs8l5hL-4U57hGjGK52-9s_yPfMEd3zaUeVIjb_9dvLIqdf-aVCL9zd--FKiQJUdO556aenq53iYP3vPxiGOsG3q12_YjplVIQO4II_OenOGi8vzgQKuhQSkEbX-dHGJPrQ3uBlReo-UvNWxShxG3Mo8v9JGvT-kuZSefKQzaQQ1FNaaC0ERvCtiwTtm2qfUGjJOo17bbuRm39YcT6qAXYAgqGPJ_XKoheaEu8QBuC6eOhIU-8Ofy7KuaA3wFMewuJKloAAAAAAAAAAAo0xMgQH0gJBDAJ0BKkABtAA-iT6bSyUjIiGjUgnQoBEJZ27hdVD53ludW2f8i-zuEudOer_e_UA533mA_ZH9mfd7_ID3V_5T0ZvSM_5fsoehL0sH9p86fVlvFf9m7L_7V-T3m_4qvLfst6buH_qCzP_aH9R_bfNH_T-D_wB_lfUC9W_4r8vv6dwtoAPyv-pf7H-z-Kl_i_YB8AfXn2AP5J-5Xqt_lPCgoAfob1Wv6v_y_6r8tPat9L_-j_J_AZ_Lf7P_x_XQ9lXpFjswkgli1lQnILTfHbO3z4LrfQTOlQWacY9jRE_KGVy0Wczi9xSWYEARKavwKBH7fGyRacJxogbNalECWz0aK4SWLWVCcgtOE4o0NbJvJjuQ-45IWnIa1o2x6fbyewJp08LIhgAXBlUS3O6C8M8rq6WC4SU5ZCjGjYIPBJuPmeXkJXveQRSlsNdLoFyx4imxs884aMUbJX0EohqbHQiQx3d9edBZSi3nG4RFfm6mWDHF8Xq2y3WX0qUfanUWAewLlgYaCwNLLcVB8MVAHSpwsXE2bbrJjOhyOiSyV_RJYtZUJyC04TijI9XL7kDrIT6yKLcyHsK2cpwOH0dwwiqZk3DxTpQ0dXEWqvgpl_Vkk63BftIg9ffVRaQ-00RZcDNDQ5uHcvJO1MxntVLhPYu2-_ea-fvS7eBSf9K4awNuIvMrulnipePElcYXO9Lo8Brx4c2_U_WvquGOcUaK4SWLWVCVAAD-_2IVy_87ts_5g3i2TuCAAg5EWct4FWnf-CBa8TOWc3XQQFEVTBNuaMmBMYtzUHt4pdGiaP75w9cbnbIndlTOiW-4eacbRuComWWJllrPOIfVm73T7BT5RtILj9LWGRb8JcKQyvnpPfl7wgcSdEqA7i9fAxPz7-8KCDGe51Da08neF9CYPuUHES2XqxeWqPwM08l3sDyqx6_nR1tZsP9bhd-0v0OtYK5J8jav8KFoLqcf2PBrY5IdQj-lxUXLA9mmhkmT6ItLMe-1EropcNvvVwCGAppYNh7Qyrbbi-SicF4U7tbDmG2FJHkZDFSVFgzgmvPVBpZ0KMMztktDkNTVck3wlSEmT7wUKawo97c896sxWEKhrORZ3AuLHk0cwFL9b98reGVwhG0vINeK2S5FiFqZh_YDxT0B7FtHKvh6wN7Xvr12IPx2g_CxSKPNRhpAgjYH0oH9dGVZps9GlEEFpg_qkd8JqBbNtf18dLs8kg-N070uP5aNUaWlY791t7dZMcSYwQP03kB7j6BqsA-K3rppBvHK1SXZeJSxGqzy6cPHiIy1VYEsUept7bAxkXcH6LTEDo1pOHKhTxLNpy5aRm1NW8HmXhx0ADYGDVLPhSntdaxQOfquKPsRLBgH-b2kPadE2ijIMqbQr9F1mX5BcvCGnfwsBdZ6BCs10wO59H5LxMuyg_Vn1Q-Fg1w501CQmn2S3_hHPVqs6A3kIjY4EXVyaP1JmUXLMoZAAAAAAAAtmiGGS_ja7ZFWB9TcK5EynZulfxhExE8Jhu1YoYb_DzDWDEhShsCjcqOdoOtNKT9AAVBSg_fiW6s7BT63_wFQ3JOelyh8AawHFnEG9REjNC8jIvnKoH2TmuO2n48AkLS5KKBe0meD3Hvczu8KFCu0Bv9vMc9KStz0kd3o66I4ggEHG_NNb7pV4H7lesj29OVhjdYeamZh_DYOhjbObQws9uRmqIhSQxrp-aHH7pRNEyynoqUU09J-l4lz6Fze2cAXu2dpExGxpJccUziIQ_diOKCzKArDhOSKI9e2U3YoZrFz7X8UUaZfAcK7CoILQGe1A-MhH2z2C_mYG9N8XwqPzYgAlk7GmRf4B9SDiw7iXoLL2cEqJMXurgIPiVmhqmzU5XsEM696HiSpSygrd_IwohYF6KXjrtIm-dImEBfaEc6SZGPZ1gAS5UvZFjUfyGAkoCWpxAzoXqYGEpZ-BQn5WcOqWXhyF0ClxyrGPtVoblb7pOWQoKdhaMa-NhV-u1V8xu76HhUjkbRZU0G7QjleaAzvpH0ABuKwI_tr7LQ9ohZJ3Viu5VMb0GjOEidgcFwnxaZJjBPtZWrLXITVaXmZ5jRqLGSIAy9US6HXE8vcZqe11sUhzWH1UpoSXC7rfq0qooY51wcMXhitYrVVpsI8eCaCKR6ttWP_GEvsbdClBqlWIBt7qIIoD8AYXRQTg77PA-HzlYTjnSSX7VQ3ZSkExbt0yHssS_K_F5ZIyHZyGPagRLKBZ8qaQHp908FrEYsOoNzFtpKN6cCCab7xx0LmUTaZzxOl6GlDkQsVKyKI1IfNx3-SVP5qT29gzpgg_UWd-GqqhzKOTLT3tdHO3rZEfTP6QN6Oh-XTe3oEhaqnXy9Or-c1O7vxwqIUr6zn7d13lefkN_O67weY4Oe-mIvRjpvULWLyiaYxN3_yLqfz0B1KHai_F8CpumHEeupe2M6_43BuPlwepSn3yZ9gt_5t1QtMkv1irsAUBgXgr1cA4BXf2V_UBf-OhRd6fSc8qmsVBKodBZQ7VBOMY-bfvTg_w_ok_PECupnsAlbu4mwrehJNmPLmdbQBy_hqUPsTfL-eLkRNzkvAcb_HI4zqZ_YvyIqurVs-JF5ZQYbCt8w6uTTB5RwuHtp8ZKl6eryd9PH1mBclr8pL31tXmjOJy4HGpiIx438mOkOUOSSdomJNe-OfImr7wL0xUYHEDawHruAIpxFaLfYUu9bk3F4kwKDO-9ycSlL5IoSUZkBb3XAMuXBkCmmO7Cly7WkfexmspvLRldp9kv2J7NniwW-IFPSr8mhY3Uz-5Zw8FM4OJuCGYU-77Cr05FqNRxhNIA23WU5B05_F-NJFJqEUGXid4enWuLxynaQ3ykh2y60hTxdH_OYzudWLzxq2R_3VDK6bF51XgXRo9L3sG3Q8vCwPXXxf1fVI7_s9_SW2nWXNRYl0zZvpaxC1uZpmZEbZuKg4qddnGnp84YV5tDPu6Yg9DEdQMtBkHzE1OaJY6kzFfa32sLQvovU90BkiOvd0GQx2pBDmbK-fg4O7VQm16sR7h5mtduqiPpLPmPHYGcC4hurnCMS1_us1KoHXAf-3AUPq49It8xJ3nYswlpEx_yQiUSwPmqLBMNRu5du_dL0Mw01CCHA8vA-ExOM_a8Lw6zX4t1EUmpZ8yVZ5kDWc6CWDTIeUQDqUUbYdW_dMccd1xSHQzrzz5OUWDtEBUo5o982G7CEiwRUxQ4OoY5h6PYyFcxORSq0i9gOelnMJXV3WppZEehDuNwhCYIwDI216fULmEmMhIBReGesm08yyzh3hePaHMfWZk-_72PY9tO6X1L90n3xSORw_exa7YrHoo9mC_zAZOR5KiMSnlQMzj7XtfTqyNI22FT0UELFxie5z-LHKt_Mqh4TKj_R6mJbcjJg_3nh4cGuFAd0JTyLN2hUFyoT_w6za4X2cLBgsaoF3QIXwA7iPPNYfjnDImq2c2kGimNQoSxoBPcl3Ur9bWkZqaH-5wkIG03eV4wR9DVtpAwcgya_VfZfMKEti7APPWCb4ChiEpWbKl3OyLETmZsOc3hkL3Std4WFhcm3oFe1Bcl65QIf7U5mnjS4pW6PblkPPb0frjkvrZGzoGvFpXdlU2AKk3F-uR9N-49SU7nyFvwQi_flp4nXxXp5WiAASwwi3IFns5o_IYs9ddLaElnAAAABLfgeHg_nsV9Lh0iZkf98DwImdIfp6OpldXIP_gnvS8O_12r82x-LZ6APQp1-JrWCs7JKi9kfX8D_pZ6g89PWrL_44z6JtBn0q2FDKfhH9fel8_7z_AN8WSJ6Vu-yJHLuVvPESg-avmZ_jnEEzk8O1j_Ne5YOLivP-lYDehBTkuNbNkC1J96yBx9K_3zM_xziCZIAC1eyyEjby5CS5HisVud0U_gVLkhgqPso-FMC53NeZVZKzMJKipAX3m2AM_tK-eY3bkgkRilojBEQhEI5VCH5FlKoC-2Mg6m_LheTU5THq5nbC41-QS3cy9BiJ9AqCEuUb9BM0qul-7zaKjrZzwMsB0v4wbKvHuTRd-VJhUv5ff6wxIOFGmQ413l8NVPWQBx9wGJz_5bmGZD1yUKlSXsJhyE5akdBQz6OnW6tayLcPOAUiuakNA4UadWT5KhdkBTTIiWth93sBD5ZaJwTaLu8tJHiIOkRFjj0Sjmrq-tJ_xvlDgIQZ6723AAAAAAAAAKNMPIECm4BwQgCdASpAAbQAPolAm0slI6IhotGJ6KARCWdu_HyZyOWakiIEp7F2OdVAe13---oBzuf616AP16_Ub3hfRd_iemf9Uv0TfLm9nH-2-eBqzvj7-pfiJ33f2bwp8Fnnb2b9WfJPWk-2f5z-2_uJ6s_5v8jPOn4Lf1XqBeqv8D-X_9i4fEAH5f_Sv-B4CH936AfYT2AP5V_YfR__O-EXQA_Sn_b9lz-l_8_3Le1z6d_8f-N-Az-Y_2j_jeuR7KfSOHW05FrNwj4FwnFBtib7iTeUOjOScSCWocfFfEEd1EgwXqvkEKUyYDCy1wiEnq3fodVJdti2LhYuJcDwIKZNk4o0VwZFrNwj4FwnFGhp8NH6n8POPUte1EsquCcfjs0aOZ0XpDI-lNVK4NeGmxx7ZpX4tvHXyYYVUPx14PHGhaOrMNOM_gYtg5_Nzv0QX8Pf2_VN_cjNrlhGLITrPpVN_4EjJ1gEcHMRCnaEdiZWgfesyn1bcv1MwJp4KzBlEVJSu4QP3DaFRUREqx5DqqXZRJW5OXR6kHm1VOjquwo2pWeSQSxazcI-BcJxRorcAE98vUaE_T4wJUCo_MXz-wrEv_klQSEJCm76QVFCCyF47XR7WCLx4AgbLK-VcpTThuqdjfVzFtra7atgAAEvyukOXN3iytWBiIzFlHUKWHKC9pAmK-VZ8H22ouIlJIykJyKrmiFxGK4Mi1m4R8C4TZAA_v-xCugDZBj_8B-NfTWBgAFbw26FIVwAKcgfPLol4lEhBhPJvMuYsN7BRyu9l11zxwZFt9IGqc79KYyGodIVHco_vr7Szl0XAmxGtyADtw29_ky__oQR8-OibkqyKoaAP5_g9rd-K_0x_iHaF3FTo0vWKhD9He0edpxyYVHauB9Wi7UYdWIy6bOyeQ-HBRf7DPWIEMOHmXuaUJNHJ04gZWHEAYlWFRycu0dJAAcMZRWBVM8aLzzXkHBMX0P1r8eRHmuPm-C-el9avYA3nR_NmFKnIshzOLN31qbdX9VSM86RF5Iek7WT7Y1pIfJEpQkKiYwh7zK1-XD9VjZ4VE0_dVQ_DGvonCDU2aBY9TW7s1ePB4b3BFs59Rz77cQlx1NSgivrTE3DnhjoqJqG-auXKa6pFHZXEPmy4_msezLNLeA5EgX1IfamIS7sFaY6K7yIl13Kt0ExRAN5PSOSZH9yCC2B84-Ek0MbgNhf2enb7sPmXG9aBahQMYG95H02kWjpQ0oaBghW53zCAIdZ4HbTR-Kvs0YevIh3SZE0KCf9F4vjm850YDp-UTywBba-v8zQeFaffJR92ZVc1MsrArmFzkyO2i-GAEFVOkCI9LBLj2UcrhwByVDdrYnNEEy0oe-smB1YpmYjf8ZHUlO5fsMONfF1SINlu36YhRp5DtcF4UPZQ38Ydjd8_Tny7Dpw1v3xiy0mKtS2vV4CcCpCWdX49z4eazKBeYN5yHmj-AAAAAEIaCLO7_kFphrc9-ywBeLVw5xE_4wrLy0y_gKi0jnpC3G_j7AwruInZwhiJBIDc8iG5XMYA13eEskFuG4pFj4WyAhh_thREqI7-OkHo10isYAHihXej0qGdZrzMRs9fWF5bDOOL7xFOblP9Yi6EmAUcovtgPhP7XGB-LJJ5k_v0odhGLOCRBFaeGz_LxkcTvRiM0agpWp5D0IeiwTktj2Ggm5qqzZZG6Mr-H5UiXm7D1YHp6XVeBOUevqNGhmIGatDfQi48fL5D2Y-b0LhXCmS9wFusRImxNNePlhRhd6oLDLF36cyotNKEZAWUez7-3KFMZl-FJnPu1sXslo1Ywj0-8bimleWQUDoIotewu89BU6uyFYiPYq7R1MWLmXeY8WpJoxUmXV4cw-UgZeucQD4b2sB5eoPrufdoAUsOT3Tm1_HFLdnIJOVbU7JYklVM8ZROOIl4vYLeAXolT95D3KZx2KcqnY91WZd7JrISJLuiWiGMkQVJHPJbb72SW7-Xx1qiR_jRqT_g8VGcTDmGsQY-ec8yokLfbYUTblNkL02PrwVb_kB5Zbq3RgQUHQdg35nigqnw6mYLvXz2tosP12Qz9X_bHrwxDQxlnM7Wh6CLqbUwAkhT6ub3awAU0QbGyABKCSN9q8bGGJ5fmCORbGHbjLfp9ZqrSWirYip9VZHYSS1GqJbpeZJqWC4wPDcNfh5vcxqCpKFg7LVTqNzfRBZ7xujNuEqGhPZ2OOfKK2t6hZahyftZMLxjx2uMkx0hC5qhN08J_nLeB_fz4m_K5hJoPewpgCPD-yTx_C7-pCwzDw1nze_LIvud2c6mMHSTvu3JyGvRcQh8gfmoyY9wPt7VyCPpwAK-utDnGcIXoY1et7Ow3QGVDvzmIv_x04xVP0fPLtw66DRjLvSoDY0vz3PeJEdf61EvNGxz0grXJSjsH5MGiUNrIDpYEUTnx5Uv5lGLbfD7kg6_ckOyxp7fknFtGdRX6LvNtpebF9w3egn46FVxnNp0awy93MCEisplKEvIGSBn_cc0n-W4yfYLU4obvX2jXfisZKD1wwviQAzp5DmCZD5fuOwxhsuTdxFNPyci64-IXYgWb4zT3kco6loP75T6H8Kajb6vDkRAAluEBoYh1Ifh4jHqiBP2Gg4SCUuRce2u8fYIjgV0qlTn3_G4c09APA69N5BcObjCTUL3AJnHM58JCWTtI3AviRCX5Pmin6YZZi-lGLT-EXPFh6kmt8wayq-l73-JIncXIKgU4YLEBwi4GWGoF-HAkxJkzJGM9EsHMRDjSMFyD1nxD7Z0gmYj717_Ud6NP8zpcZXuQSqm3IHe7xlImezbHT3k2MX7n4RaWWboEpPFcnGtzyfUZ4q5CfwOenFRvDJy3oCLYfM7oi9WfUxHq3gi8_6Z9Bix4uP1crqNxVPLy2CmEaqNZ7qtPMJ3HQK31TemluHvYZ7EmS2Y3R7S9L697aH23n3P7KTsZ2TfcXEiHP8C1ljlYlPaT8xKc6fzO0rmTkvco40ZW9TWmLyS7Yj6mllkOsV44XI7agtFDpwOIYO-eXWZq0LbUXk7PvlLJQ5cI-y4pXtn4Q0JRoOHwJwQpm6yihJiV4DoX_VAwgaIBwN4_phbg9wWwI4fhNOpZP9_eP-SMA3hDjQf4V_7esDNIY1xIMur5qAnxsjqFn-FsrbMfZ07YyywkveSKDe0m2C_2nAwiJFUub3KSdcWv4AQO1p08Wvjl--EgOWsvzMrAZNFt8-0jI4R2voO3hqL1zFGHCQUDI2SIBzctH4JeYSf-6bwyO1ni1PdQGdGVhD6NqO90MxxRcv_w0fuCYwiPz43Cjni9o_JnvNUmfyzDMNsLvhLQ9jUIBrI1PnsvSV20RdwzmbiHzJDNJytzCDr94PmjQWgYFnp-wQSodl1fsu9kKtTg5cbNCFPQiYbAPWG0OyU7seBSDhV6rZ_cyuKafeGww8T8Bl-OEiYn_JQesQhqKlL_RDljMfCvc4PzjsjvJvEitFa2jrXKgCVXvgR41v2HXaMvXaOLS_izVwfgWwboIfuch2WQ4BhKlzgYjKbkBPmPvGNFT5JTyRy5X5JTIyx7CWO92mzRsP_tEyUVE-eviEpCAAbSJ5Rz3hgTm8ZM1WNWWPg4jQAAAAc3G0BRXeALJUM8k_H3G2-Oom0qot1DZF-__Rj-l4kKIrJ8ZncFT0AexZwCbvytkciODfmpuP_C9xg7wF4ZbiQo3MoIe3fE7l_9ds__nab_WP_qDEo4r7TDVYTsOVPN_8ZB_J8y65KnRNyQ8_lz6gLALTmLtJmgsj3gR2fKDo_Yksb5_ubl0usKY6i8IVjYOAVVFIGPQyN7NbbGx-MUQ71kYhySHE5y_of0Ii5aQ8dVutJMnJvdzKlM9MCTXj6m8giyBrQ4AwG3UCH07_8lgDb7mCYLTBP897d2dO6qmkxQFXdWUxS6i3cqzlajs-R0Wdv00dTzQyrHVpHL345kNnHYll5o9nzrPmsJs7YNvP07P7J7A4wR__PPgvs_k3-hvUo_keP6JHL9N_gLQkbjMgZYvEYJVLsSgiCjq35_cUSdu6QZWekM9CZljyFxNHG2aSocoeNxYMYqOlC6GUj4birQJF0FfDZJnJCigSdl4nI0wL-ptNGflYx6wxMzoICuRGRhPaVLEYFCcXdgmBHps6rbcwCuuhqQC_NSdsAqIAAAAAAAAAAKNMWIEDQYCwQgCdASpAAbQAPolAm0slI6IhovI54KARCWdu_HyZjuWafh_XXP9dvaFw1jqdu09fzAOdt5gP15_YD3fPyA91v-V9HL0mPVJ9Bjy5_Zs8sjVnfGv9Z_ETvs_sPhT4ZPKvsx6s-Pvq7zPfbP8z_a_3D9Y_9B4R_Df-m9QL1N_g_zB_rPDigA_Mf6N_uvAo_qvQD7DewB_L_Nn_SeEJQA_SH_V9lz-n_9H3Ie1_6Z_8n-N-Az-Y_2n_jeuR7IvSQHZ_BkIFwj4FwhRjvSb7iTeWsNtMKV4Br0Gtnirk5Egx4H6vvPlPYy0ZYi7Om_02voTiwiEC4SFV73mJHfvG_auKNFcGQgXCPgXCFGhqQNH6n8PVfUte1E7XVychrs0aOb0XpDQ-lNVK4NeGtxx7ZpX4tvHXyY3Jrd888ewqtKPsdT6NvjFvKzRAIbM3ORX-pH7J2GOy7ZR-1xSw4NxbsnC2EQARfXE0fsYanD-2-olToB-qMtsDBa2TinjzKvVCTUyMff8HJbR1xP93dlJ-rtozh4HM4dJpg-JufAquZIlHYhAo6Fwj4FwhRorgwxSH49LHmwl3mUtAqPzF9U1gMWLPMMvRG6LqKR3bdjtcq_JAz5G6uJFb8HizwfcklvPML1laGUFbfr19Viq4R1a8Jwbelap5hXViPyR7Senbb5hnlK8EEZOzQNlR_qhU3m9TKGo-hFiVxRorgyEC4R8AwAD-_2IVzRzN-P8zLCi_iiEABHNvvzjDIV37xVxklL9iELdRqD_0us51OUo5Zz353QiR0qb-H9pHzulo3rpc_5rQUNR-sE-O9hvq0Ze1xkhtW2hbf_tBfbHcMhyeNbzUnVqlNygZ6v2PKPn2TB0SDi9mR-tJIqMuagMP3fW5QDIVPcojkZoTzokJaPzbX5rOdiD_SbPJQ9bdLD-579sl36hGrYoBEeSnfaomuZtTZEZ5b2jDx8S-Wsmkhum_1pKsy92kiwbfXYwfjDB6S0rvk_Ge50NFpX6_WDDGwPLFZ7NFNYd1ZpAhQq8FUB45t8zDGdNykKwgmkCnGHpL536Oz9wLdlWexX_TZHVruBmm0sI382EarE_ttfi3A3rDZZyzFcesqlfwD3piGpBwMkq46asoyUOsq4o4jf1NE7fE3FS90kv-YMIVloYhieFKBkqjpoybkn-HRnuDnR9X7acSqDSehP9k3d9aDTXdEpfrSSNNYeeONwsvvonQBK2dhOUf4zvVu3R97Nb_pfYgcrvwOVur4pe6HaZr3MDCfbcD9UCjqtRsltz2PvNdSdqKZ5xcV-3t5_FAGvXcKkWF5FmmBoBeoIiWxSL7FdGulDDtENO-bBOl4xf08SA9VNHlcmB_j4BQ5xSN8o43OZ7O9tKQjcy8xvk4pHpEoy_0rtZedeLfDZWvXYeTKW_t8a_QDcnDfIX_E-oTpLcylTOp_MsekwRiKVOz5HFLaLrSl67aQAAAAAVeCX8Cf81zX8TZrcF_yLTyjITF_jCSbzJCKU_IwZrg6objhu4qpXNO4HNzU86IMhUz16Jy8y04GJmcGVrf8KYyuG_1eHziN0WjriDLtRl3whulbkVWeHH0L4dAxLAn-__tEzJ0Sp6UJ9BoiRaaIVg2N3_s2PKfwHYyr_eGjrsocrVxipX5BfdiWWWJ4eZPY152x_uGde7X1uG3H8w7AcBfMF4ijw5iSzBMuNpSqOzg-WZxuBtTazdYoE0cAswtjEc6hL3DzCgAtmDuR9JBrijn-MmnigJ4ZeiyQMTaQVUjmuB-5tNyaQvU7zBYoRdNzyYmkzSqbShOrJ9S38aZENP7yeWJs-w5da12w_yTvOVMMbl7jn-rE98Bx_HuetheFC1FSn4T_IvbHSZqQW5x6gw7vU7kt_d1XKEHLWwqvbwIv8cUw7SLWddq1BYsX0HgKW5KOuDmdRJ6reqrRCDE6qbLWYA-Ih3GuZzZuNDipMF9dkEDMM230xYTj9CPQ9PEzE39MuOVOD_g6iKiwdaizzDclFYzCc73DyHvt6FHQtU2fvR-9FWCQlue9O9kAcTu1s-uevjEgmOEG_vkI2iwXXBRT1gdTrHJuZbO1RSH2vPHJy-nmqiABWYWdxCBvtZaPEd4v088AB50touGFoEb3_fmQupHsh6_enHWdUPcKqSrpT8DU6y1J-C-gwBJiUb2cQeHlsU_9KznH_hX9V_KxSy8X-n6L7N6_Uh6VdRrStxJPpgfQ7kGG3GjQA2u2n1BW76Ml4EepSxqPtVvMH2cLy-Hzri6v0MHPHHVsrfKkOWaAi-1CXJLLR3vHJ076ysSTOycr7exrBRhcjIYgfAfHl0zO5DfFysBUd7s1Q1FHO2cY4lqE6gf-cxYj-nZJ4V8ua6SrcWsH_iN66nLtMmCr_G9rVohKvjKSBsm_ONFtoc_65dxXMg3gyCKwm5_r5CX5kF7u79MkrPVR_6coB2syv3yS0S1P5rx4W2FNyKEGW0-f2NGJcv9mYKuf_joVfIcjZ6BJulUN-swN6ec-yNJkC_WkbiVGW208dqRgohe7aJqcn0g21LAvYAA0rCNF9tHHm9J1y0uQdVrMg_MLGe94u3QbJNWzSpDgZeW_3Vs5wjchH0kM8qTUw75AIOrxEKWOx8Nb41RXP0DjS6MJoJovsNatfbW9LDaPH_8i7Pb7V_cw9yE985p-C3JdeKJmTgYsISqA0G16BMakwGjJ-gcajICZV87a4YPFcCzrOPOqkgfaSh1sG5TgiKAW8ENwl6pPFHa7KeZqSrqMNUR1ji_Ds2P_hyKrISX9s7GmS-FWURZC5P6p4lWa3MwTAc_i-6I4xc9JMB9jnbiau3NziuICJS703ZKhVI20QJakZ8SznSDuvDrYrTHMvaujlukVXlH-6acyovSBoVSGWnPHgHiF_1b6Acwb54-K2ML1Ubm_V6Pe4-aRdUBpN2FTCYqbncDKso7k09kFcimLqTxDdvxUOEos4BrE43bfebPUIsfO7vMl9WSBASs1eok_5c-FyEcO2iF16z1NcRMtXLRrzgsAIZzEdnvOF6X1kbDuHAcIsl0rwoKs-mUFnkkVrSuCO8GgZb1K2In2D6QpJICsr9faknBZSRMMH_kZYGsx4fkKvUCapHX4TWp89_lLLGbE4FWj4zET2GD_I9tR4HxIMWfftDQD-CrCnqUfW2YJDv0eU4NK5sWuT4SbCA2_IESMd7Ur85PHEyubZICaP_hDmFd7hx0zt7gK_j5AvZJmc9ry2SoT6KSmgcfliJnXzO6XvUJj7vZakbiOEhJvXZOCWaScMzVAASvxVLq_gP6AbLigKAxDg_eQsPBPv1ibPEiKbDXLa0nKqtv8XV_irAvbxVbkP15RPIIvdnNM8oUWN1YQuFlh3rmfT3O-YLccVJRCmUs46up3iPv8hUl7MkZGT3ZCSfcNrNeSN2i3KjXkrcj-ZMohitdp7de11tEQamlXgRdS7kzTmvVWb6kohbZAvebOL22npuf0lmgH7V4rhQS4qV6RfiEnS5c-bzlysPtebuFCxAVbKFTFJGSMoRHa3Tb31iq4K4LnJRMP_ewvh-CG961meED2SA0fbMKaYBjlHl9YQTWFNGS_j0LM-t_U8AAgrO1OLM9LvI6znY2HgsWxYFQAAAAevA8TE-3g7WfZ2JIe15zdHHtnCbAWhdV3_0Y_peI_tNqQsJ2xLvQB7FbMw8sJcEMH3UK6cq_4XtMvc-XqHuY_rRlUr9z_16F__-7Tf-n8mo96xe4m1z6jPwL-A7jg_zr3fA1_yIk_8fj9MFKQenjPWmhT-TuSN__IqBLjMBfCRrm3PCCsKt0K2g9r5m3puXJ4wdsyJQdZFoCPToRuM9w1jegmq3u_Mu3t42vl6VLJLkA3VOz1V0dCs_-aIRECiYfaltJDEr9ffc1qqqifR9ljwqZO1G6BgvhbkY8kLvpAjJi1GywJ7L_B5wz8NES3e5aWO9cPllXfbkDKT9ZpLKU2XSnfGGnCyP7-wmneR1YN4bTSRJJrA7vgwYZDi972pbSRi8lC7YFpsGn6OlVmy6Ip2hHXcozgepA3PZDdZLm7SoQnVZTut9sqLYuEAMdwug3WQCU2SwUmv_TEqXjzmhU8A-Xckeeeu3pMGiIIRej_Bv4WBpDG1rL-f7nir2kLGIfCcIH8QUyMvJeMPQNkRyiYPvbpiW0UeCui8GJ6YLIERoP5oOLASNKy4U_wAAAAAAAAACjTCaBA-iAsEMAnQEqQAG0AD6JQJtLJSOiIaKxqeigEQlnbvx8mY7lmlYfkDU9xHU_v3pD9DTzAfsz6v3oq_xPqAfsZ6z3qq-gf0uX7vemBqy3iX-vfi93y_3P8n_OPwdeavZb1Q8ZdZ_7PfnP7d-3_q5_pPCf4afzfqBerP8V-YH9b4h2w_oBeyX1D_h_3DxJf6r7FvgD69-wB_MP6_6If4T_d-L7QA_RH_U9lz-i_9H3S-1n6X_8f-Y-Az-Z_2r_i-ud7KfSIHO05CBcITW-E_HbO8W1w7GUsNtMKQYBrz81xC13CnqcwH6vTMJYYhcZYi7OiDKJCjfiuIclJYwSVDK0QNikcDifjwZCBcITW-E_Hgw0Vo8mR-8bVO27abx3Z4f0AORA4Kzvgjf-NCNhnWkH4SktGzrVsXjvaMqX5zwlKDNo6FssgmK1mIBMqscEyp-YAebiALcLZCIm2nAlQAyixVPJbY4FsZVPcn8WW8cIKanNi7kzn8tqWoatSoYsRlOCMi7dYqyhlWxEAJfFJVNXcaLkgKyL7hyWZBvHwaUl9Ux_auMzyksTW_DfjwZCBcHeb5yNaqq8DuVFNCcVkhIKNvd4h-lAOALUSY2ShKhFqeTeQCz0FIGJmY7uj9X8Mj684XGy4KJARb48sFgdL23YBlsHhLVaFu7Bws3P04_i6zwQ4jrVH6UFJZ8BmVAoPJB4DiMBRICrvz4VzMVzHcDifjwZCBcITW9yAAD-_2IVyDKs57_M7mf04koABA2DzGe9_RB3UkQEStOH6-h_QyN6jCrkxgtmMX2DeL_mxv6KiGHed2rEbVwY19HCFy29crCYPJHx4gKrimfH3FG98EBFs-3Dkipj40gKc6Wv8IPknfFgCGJSw9iUM8LvxFkfTKTjBWKDz3PwGLVF6NHs6bQeaalbp4fyBCrTtWIcwgp77u0c-AovR_J1YINgGQwNFW_U31SEfQkk4nyaG-K8hfZWwuVKYpfpee5tq-Re1GhNSTK8-56rZdue_-JPLmTqRt1ZCm8bfDAbvAdXn2k9YOfUPtCax0dGKBU7uZtzWT9VNQ6-IFHzzt-JPiA09mJ9fsZ1R85Gf9NE2FlP9SmMUccIg66qOuJ41HwYif6vpO-cEPkkC4OqStyQYkiAaW1VxqAcJK4rinQeWMt2ZJ37fUjs5PfxCrqLZcTCqin7XMXkFsHKInmrFmFjKJhmN-QoJppmFZfHc8jsmisao7xuV2-D_m00Jeo9p55u17UuKFRWV9G9BwBA_8A5cXf1B5QzuLUe7JSdqlQAWDvDnvJDMyByNjqTi6YMs5EOPVSZfnIOF_b74F_cHpaTYBznwGuiRjeoNynVnrNW7Bc03Djzf2_pSxxi4vEJKkuexjI3v5vZrD187BhlK9oSrPeVh0stYfa6lRncJkntPT5itbjI8zRmNz9O5ZhgPDVfFVe9rBrmD2HHpb3zAal8lgbUw_n5K4NSiuDFFbZAAAAAB0_ioyZ_GS7QxzQMLCDjfpz2jH_GEbpl2F0hlV8vGfz0vYjO0qdMovT4V4qkim0dm1tleUOts4GFu_ABXv8EAGbaPFBaWm7JVoyZfwixSBKmNaz0fsoD5f3L-ya2ymvj3XsdXbmZvbCqczlJT8gjvwOJMMRmsq1pmga8reKe_gjZV3Uc5J8jYx3ywulMS78lZYvRXMxQMNTv2Cuq4jUWfRoY2jvhINSgemEPo4FU18hXAsyWnx-ZP2WROqaI1_CeNQpRB6pAgfRe6DRqtOUtk58plEdgXtx8Tf5gP5uhzVBfcu9aS2XqiTCaYOW5ZsNkGAJILanjT6nRVtq2ckPG7R6oQtb7E38clObQbcRkFawQ-oWZTqU7IHBu8Pmo39nCBfBoxk6y300Zybul7uwM9vGq0WBevpZZk0i70zZXxxS_Lkv_31G-XlilNjk6Yj1WvOxhBW_YsUTZsua2rR2bRSwLbmW7BmbGOxpxgsK3iSgGNRQ_oj67s18vezNd-AN4btYPi9dO7AThjrK8S--NP6xzVhJsMe24KOKxiEY6ndMkcakrfhqzqM36eWHdmTt5cNPuMGHPTqmMrcSV_X39P0DrfG7CWO4TDB9AEWSBHfCB1WaVX26xO0R8fq_eGTiLoyOAPrkOCQevI0zuTbKeVdlj1FGwNlHMtoBQtQfSoRI0nJzhaXc6HfT9v7CB0sH5A2fo1vg60XRjOptwW2YlnJcWBFZiWwgybpq99O-zm2ULg-zU3ea6b-N76UTaMlYB612pY9zVMXT_JHozhkIeHjY7u1P698HyiZ6b-ipyf1ibg-82YP_3AASsNe0Ksa2yug8BErFI0CCUnxJtyszYTLMxfnTjmpV56Lm-L3tWlIW7IWM2vQO1z5dKQkVFB_YDhuS_jpxi3z_MK6PHMycA7cFUTq6XlBae5pXushtVXqkPss2Xx9FJepRHxQ18N8UadO0Q452vriZ_bszCUBw0PpIteRkVCdgOAHpJSyFfLS-VlZFj_joVHSbLfwmI6_tWVT6CsTMZMUCtKn2I7r7b5bO0X4GvyII2_lcskA_nsczME1AGn-EuuFf_e-ROrzoA2_cqKjBtiu0vG6OVJa-GF62gKy-0Vr6zzDUQRLzlxVbvF-zRpah45H9TArBlVMHRrPTvheoxru1Qpa_W-d-SumLml2rTkMmXrszZX7nTW6hStQqPmK91aAicRJ7QHBH29xYaKE0YfENz0ibmTf6zUiR8chIDt_MO4A3F3jJPoRd-0sYrPybKHf_GZoYktTGrB2AsKaO9Ns97rgQevhzGE6SyYvTPnfcPPZpXZ_XxaM7maIUuhwHpDaQ_PPFcxn6OiY832F4XlLwSv9qQWPCbpSSQ8u72gKXeyEQsb4vdpOKyn3em3NMydPCfhm9_7qqQOshKBcv5vzizb-bMTTnCepPgGdmtZWC-aDNxhVBVW__gXm91FOJ3QjxpZMJqa329gG9ud86e4VR49QsKs3bmZW57TqzPTZsmU-82odSE-I_oIPOJCmMV0BhtIT2c2kTiHVUj9CT8gF-Hjl0HohhZDcafQ3P0rW_Ol5iTozdtYfPSl33CgjyKbKhuTAn8n5Hd_6BPb9_J2jJ9wkmnuHsHmU-y9yf1g3pQvCbObAv16hHXWXGtGHDd_EGdxa0VgggkQSRPd1yzCL_e8rb9CPpz05QBbn4LPKNHhcsXbW_NzmitII-lvCsn-vkvK64db2ap1GovquX7IVEhehOEneABhvrWKcsTUO0O0EZuovvtxnrKl60bUClGWrtQX4h1IXQPDUf4gXYj0Z419SZ9DDAVbcZjZ6c3jvCUYeYvxmP4-hGE9eJZp7h7QaeIOD9JV9PjaKmarXUmEqV2KwE_DO-Tz14hHAl2hTkn0SAM8rBmiAV02MXihW-ZY2feVDaGuF4TIY94Ci4KA2YCx-9sM_s0gvAvNsrv1GK8cJJVt780fIcK-D1rwm4Ge7dOVAXTBfnFRB7U8FDM8sE2Kt15qzAf_p6Rpbk2vZ6qwqxex2ADnbTT6LNnw8GcPySlBXifpYdecc35cUvBBLES1kuaBM859V9qxAAHYvyfVCG6FB-qyJ8KkpS-I56KgAAABLdqKSDTNFKDsiQKX-YlmfJUUB3DjBipP_5JI6juzwmnZscyHAXw-h5TfzSjya7o2GgX_hexU9M2DR0vKR06x5On_4ew__-7ThqCgSEF95e6ZaODjjM1tZk1uPch_8kkeHBqKFnFZHJkJ_n_wWCs2w8t_j_kEDO5kSNIGiMwSmFTw4fTjz-_VmRQwWLH6XhlQHaLWDMMSpWOi9txiAiiLe-HYy-vpl0_kAkcbqZKfwKtNJK9XgkCNpCkT1ojW3QGVDQXlrov6b6Dgh437LNPY0qNVEnAYwrpU2nOA88kdTQQaKpVwcV8m0tzpxEI2Wh8szuP9VZu-AFSSSii2n7yAry2Wt5ZMJ5-RUt8-5F6qUdjOvbO_lvbm8JUDinyMTtfSG4UcZ4gbGsjEQk82wzypwJNWPjIbuBslphNEY912DFiwRRQhXAusGiHk0kiYBOYAq5l9X9JyTuw341b3fDdzlLcOykBzODjuYqCWQWXDqBjIiv8QkBTxT2A0FZYpwUWJAh1GDoGKRYH-topfgpppF-UsgEyZNd66HsAAAAAAAAAAKNMeIEEj4CwRACdASpAAbQAPolAnEslI6KhotJJ6KARCWdu_HyZjuTOMx3e27CLuF31PSV_iN1p_WPQB-u_6S-736L_9B0zvqv-i75c_s2_3DzkdWW8W_1L8Ue_z-3fk151-Gv0F7L-rPlz6u80P3F_P_3D9tfVnvf-AP9V6gXpj_HfmFwlAAPy_-of7r-7-Ih_Tegn1-9gD-X_2b0R_0H-V8YugB-h_-n7LX9X_4_uv9rP0p_6v8h8BX82_s__H9bv2WekKOD4FwnFGiuDItZTRGP-IqRpq10l47KgH41cQtdwp6rMB-r4zSNgOtHRBhEMg7Hw9XFqSLYuE7ZcBPNCFDKPRorgyLWbhHwLhOKNFbhw93cuZPsmIqm-Fg0BB4dQdNRXmjtQXY24PthYINIkRfJhK52PC8XCAAM42w1Uwa4fVcLo1OOIJ8E1N3bJUCIRGoZ6fXN0Q2iV-boutZRMUyL3M6oMqdjx0M0GtyQWxlZXfLGqZL1pKhGvomYy6S_Eb_86Py7MVIEZqFZfpInFEpYAeWtZrr9fDBZyTC5sKhdCbMUiRLFsMIFi1m4R8C4TijRW4AJ75eK-yhm-cU_W3Xu8lgp17vFP0qCm6EVWwVLpMhHr-YqPPAioOPliVu4dH7XMMwkWemVwsBOSU2hoiiA9tHgeSLUF8U4ZLFxKQcK_ILn9yOWOC8TQmLbQa5eTwl4U69dFm6gp5O2xa9In_ZQo20IaquECxazcI-BcJxRoqIAA_v9iFbj2OD3-YOENrUatgAFRp2rsiSBPb9Pbb_qEhLHGbz5t_LEt3PJH6_5F3Kr1xS_xkDag1254Zs-uPiGfwsokpfZtpn1kFEtBtY3ay24MhBxcN9NDHi1HWiSsN9tNb6KC5No7_sfOeRbNRx4D8VS7vDUKvL1ItNIelqlTTDMf99pZEXq6yrYXMJ9MX61rjTF5gCFpViaOz9GmGpLiu2OyDX7qurfpj6ufTzF9YrefHp_2cG0M6Jhp0SF9jjBWt5sQREE1oo8q5tro6jNMdNzcU06iCqhFOmTQz55Xe1s0kJoTaOl_cFNN1onoWr7bWB_mk56Wz0M3aWd4E3EH-IClVW6vd7rhH_R7VvoLGmoz-r2AzHi4vVd9KiHhSIDdiQ0GkxmR4Ge2ANm3ZN1QzJUKo6H5bJxzo22TKtKtnf60_peU9iQWnQj12wORbM9LFlBLfZmFAIW3Pmy6eBgkJ5PeN4aDtcnksYF5YkUnPDdgu4YsJWborisq5fqxKhVSwvplxAJNMAFx97enH4lX9t4h_eltwq8zFZfw7_NzcEcrVc0V34ChwZTkAEPnSQQbgmFoLxIcS3dlgd49OZVFAotX7ZmykVtNNMCTmZtRZs_LhT7qfbdvahKwL9gP7Z4m5tNMyx8pYHM8Nc9jTI7vWW3MNWW5a59u7O31x3kUezF8_n8Qjt3U-HOUpD5Gd0l-YZSr0Ao5ASdES3acP4kxdMSjucZ2CAIAAAAABNar7Se_mgrKdmBuiH_a-WWSX-MKKL2lfvTeLPJkkrsNfFkBsh4nRYzzC30Ln4sgDTqlHz4k4M0qDB6wuPghbjGh4y4GeDeYKMB9fQRpuxgp7jjagIiNCBNwzYsfb4Xerkp2gwrIILftgl80EIYAHOdHNvgCcpLO1W52AN6QiGiIa_H0BpjJs0OLDCDr8AzSiuZfJ7Rb-Wl5GT1V4qpk6fYM_xx_BdrgGBEha5-eqzYyjBOCu_tOHM1STy5TYxVl7piOeaNutzF6idk2DFeoEEcvQOQVjwyARfKf1m7pXI9vctM8KT2KV12UMi5lc3gbYG9BmrR6Tx0JHJf-oRbro-W7cyZRqYqgilWRK8Wz0tmNQzL0cUf0TqiuU7Nc2OxS3wp7aR9L6Nxu9PyC0dwdWnTS7aCs0xLsMC6tdZ099F3juYhm-Faw7EFUb1UD3yDKmDU1czuyyH70KhupwGaf_D4-gBV0GQoa9x87ujJCuQOvb3ySGglrCyfbxixwBA1Qek_g-9-fD9yvyogTsTYBi-9y9IeN6PHrGfzGoKnOu6Ae60EX443HzXUfnlnt1Xyv5h1lEy-99VFsuWLGcuzFtymGkWJNDd_8B9fsyNun4KJkHHqORzVp-AA9ql6RllmzjMhAVEMtjdueWKxq6kwdbLHCzMZowq_vNU1UArS8TdmHF_93QRC2ofnPB2iUo9t-f4ygh-J7UqvoHeCirnM1r9jgc9RW0ohUBQQLVNHcP4XvKbZnNl5-mtEgvPfy9kNIGwUcpvYOWKmRwIaQOuwqsazsHbw0h_DHkP2pqSqFE6peDgG0Bmy03CNnr4MNJGXBpdHUNE_JThKgP1NOVl3Lg472UWJDh8tlfPwOCMpb-cxW3-NmCrH77KR9rEPc89Lu7d5jaS1aPUg-dyjncNWScaQQGp772iJI7Nk1jlKqqWxsASPnJkuce-HQUcuMFdrx3HBk2tp9sfZa7UQ3vm2_RW_XLtv7as73a9jGZGUpAWh-VR41_NmN2FY1P3FbPe-sHFwpyJwPX2n2I79o81W0CdjFuiCjcGInjhkYt5EYMwNfSSBv2GFrDcPyuc7wa9dqIIV_v1v9YpvsL7cw6u1rusCay3RkOkfKLyMBfqgDFeMqvZgQOCdKLwWL2OTZAVwPDJ0qcGBKSx3OtmX_Uh3UmR3fsP3O4I0xOtmwu4eauoWm4j4bpGh6c1bem0SDa9qMdPz5qIyNd_iJkc1sWu8UESy90K3vmaGenRokP__y2dTHmHrtYFkOrAF8UfTdZ35sbb7NbEdGctsFefQI7ZEKMLZah0fOK0M-K_D_0wGbakilaGb5VEZTYyQOXOZLvwojntBXwxauTsAImXugSltHw5Yn9DrlZ_krKh_Z0klpNqkw3Dc1VVVvlXbrMlp9fvB0GWDRX5AwJZiwavvQAz8khKJAlFrf-B_2dIFPP7wIoy2UzR-nKVVQjXQujdVZApz7-9bL-mcqkLswcf11U8Fti-DJu2YxmERd1v7BLw9rCsS18bqfKHTWPsbbQ6mVBug4_oqe0rSRzTASJvLiPyWqvBqeleuDzi8IA4_oPp--NxxMwpBJdoGlh6LSd26khevo7VSMIdcUrgmGZc0PrvYyiUL4lvj9dqNaIoRHaN-lKyC8zPAs9rfZgfjFPJCEc8IXxXLiFfSJyvMkyp-YBrW_hrd7GyHlpRPn19F50urAvjSXsOruyewrhA7Z1i22enH93Tx-CupeSPdZMd-S3BJMw7GObyroERfCgY2glKPTQycLIIihASD-aL2ZGRu73Fn206muT-gC6bJTWiYlx88Xvxn94_sXruCkQEV4fYmD9m1afsX16jlcQGFsbRPAEs2aLdIySK166gq4PNynRhwUfc0xJybqGhJ3drRUWQSiEm1OXBCtjstHr-yQQcyRSsCKcM2-r_rztV-ZDrbEmKwzna9eC-Il0WPZGGVhaL_l2qQJVIo_6ZuqSfg0sGwBszjQmffu7smZ6_-4Z0VaVSM43icnBoYCbhulIebSd8pUJsosoelbqgsB9pKWiOpcdpWjc_YTiAPfCQskPaIamGiCJcdhrvzM9nvqv83a4UFdPVdtDPG3EvmNtR8PFJvu-giZfKAegJ1jAAGwj3dA3VXvwvjt9PD6nEBwuCy8AAAABV9GshG2oWMoTHMHw6vWg-3JNhyWEg6GMA0b_9-8tg7StMmUKnlPy8DAY8-lPyzA6HGVCDdv8LzZVbDP6WUdIdhPnHcv_4ew__-5ItIk6K9J0muSzu4sBxzjXGffDrTOIP_RTta6TFR3VYtxrFhF5CiZsME3LHNmUxf44zCcVJHn1_-Du_ld-mXv-8PTTIfegxp3_zBBzrHY6AZjc4H1FosC1B6ycNPN99lxBrRvyUJI8TtQ8vLlZZwQliO8_QjD-1JvRV8f9DbPqLCfpY_lmcwOpPjYAdoxNbd0Eu5B3o-qfr-XtcHKsgvWgJZiccAicsT2g6O3mwLQCqwEKNZrcdu4yfyJZTPVSCjhHmj7YZBOl_eaSr-J1k-48oCuNOlRf48qjgQFWtaKtL439v1FwpgeOIElR5k7J8EgMHbIxXyz4ttCAYCqE9hKV3lfgpEgxYWAeBWwINWhHkgL2ISkzX0gF83tybagneqzaSMXkcua2KhOStO91LkEVVNjz_H-_ec79egIZK6ZHH-Nzd7zPPuCV8rxh-eNKXpipvQqAec6N75wf44bdc-XHl-KpSNB1AJqMEVipSTptb5u9AGEh-kVkS0AAAAAAAAAAKNMiIEFNYCwQwCdASpAAbQAPolAnEslI6KhopG58KARCWdu_HyZjuTOViB8pTBKNbbN9Kf-P9QDncf1v0Afsh6uvom_xfnAest6t3oZ9Lh_dcmW8Tf0f8Pe_f-5_kL5v-Gvzh7OeqfXBZnftt-j_LX1a_ynhH8Af4f1AvUH-Y_LzhSZgPUC9pPqH-__sHiA_1H2KfAn1-9gD-Uf2T0K_0v-M8YugB-ev-p7LP9R_5Pu59q30h_6v8l8Bn82_tP_J9bj2T-j2NxOYcT8kglHJUEF0Z5BbCKTwTPF7pW2M81pFstl1nL1Xv8kTToMyOiDCIWB2Ph6uLT5sWHFTFfw_pBN5uuxYcT8kglHJUEe4sOJ2GBo_U_h5iZ_gDORFrGkw9ipqDpluU0vRjMqlwFTUUR9y4F9eHlsSxnZVRtngiUGbR0AJMYskOnzbG3vYeCZOEGTvXDQ-WdjCYTsUGsIZVYDGbLVpcNscsEPRwmsi86bnD4-0JqSiqIj2Dt9rTSYPv4YFuLNrkvilkCAe9UvqMLSy8poj1xSV6Z1ph_O28rB9O4Mi5dko5Kgj3FhxPySCAGh9s0hpBqRK9U_G0-ozLQJITd3Hn6ZN-1YciS0l6Y5rv5TUE6EpInmvMfQYf2xdTlHgo2cI7mxQmk4kSyNSasmCR4uCVx0q7q3I9SFjqRGWurZPX8xp0NFU_3ZGk0c1rWfOdJaAIknIqgJJyKrhqBZlEhPySCUclQR7ioAAP7_YhW-vGW7_f7zF7-WZAAJxR-bdQYm2SmXkLJAGOAAP_zLo_9zcZbMzNPZftdN1HhOSFk9jgj4nnFs5jl4rEHoycZat_wj9x3lXxPG4w736nKrUhlWdhR1Xef_88Pg16HXU177hR5Oa6V7PZnUHF3iP2nAmFWGsk4CkD3OsUZFIzQJhaLrsXo1Cyk_7PW-M07zGYvFENvgV_P0aVYLM79QwMgVqk4CAHP4LGJID0MkXrJqUczNxgnqUZ35eWEWWukJQ9hULNdk9f4PsdfW1IbiatK4WJgLg6GQmLRjqjT8_dGYsnAaUAqj-kQ0-s6VPEIMkAnjcZa-AkzD-RW-nzuSXqM90yo5QgVVHSCGjRX9O_ooKZOkT6lz4BHRGbO3nvX--9ID-w5qJY6uMmvdapHxEKqr-vorYnKlyOq9UWwAUOS2_9QMxo8Te-Hsh2zzHOHGEazZw0kumOIUA_lFH5t1BibZKZ1f0E8ZNN41W-S-NcEkDTbnF28HRP-1nXYHXf3ULtzBuF6EpYZ_EwRgnf8T8Wm63TWVr5UvNSJZ-SOHmeYddGu1QzK2hVoV2QVa9Xs8EVapK34EF9uaUWhNRxtRjl5DYvMXZpW6YvfnvTrYXfdF_NGktiI_JGUIZ4PIaPzGWTBllFc3kUGwlkhPB-Q3z9cUJcOO60EmXRS1yvhSqHhdFGsOEz6Mq9ofw4ESiYN2LOrDiL8KrBDahnTGixu5QHGBa0UmHTpMOGAAAAAAWZnvKiv5HM1UrrX5kSKLLvfhfxhCyA2BE11_NE8PlDqdjR4tAj3sCQ5EFgAGLLW0ICSsRag11QkVoA4_r4FqNDO90FFlgbcqhQPT3tXL6_Ks8o-XO3R31QsHZg_24rsD5ybhC8cLNRcFua1E16TQoT4Bb91r7S1l8ihm7pkgQAyCVbQjG6S5XmJfcHD7QP5WRZrDar3vOt6K3eNBE9MtOKRV-ORpb6sG3SdX5oLrG9Bds5XQxK5rM3WO3coGHUivKVMd8gVs1HFbqesHvjwy23-bSyBGZIPqkAVLbaoznzL4qjzDH_-HfnPqxS5b2WHVDAlARqZ_vhhKcI_pezgZP90pPZIyuO0cUZrzeQ6XW3o4DGtpsJQlLvTwCXnzjIcXVcCE710a1tucJ8GPTxPx-QJ3TgHjQs-llclxElNogcTA6vl9rPZKXM_2C2O6XGHsDWouS6vYJDXj6mC6hSP_SAhH2qBhWpF7qXWqnMY9K6nsG5F7_cpPKHePXdG_aIHRFMwyOjtRn5bzUjLAVBOaTy-luVwXIO-Q1TZA5plptGwsDtES4IeSXRGhrrs1GhLgvei5BDSVcTGAmdFdUmzxbyw5vrEKKHa56sHWs4sZCrxAvUxcVQR47U_vdbZjwgbs6mJ4Vs3cWeBRB01Vt45-3dqXhXYHdfoKWIYvLAWeA1t5-vZDwc0cZn_6E8cMML9w8HaVPk9xRkWKgDvcZaCTVgNRrLIZa2BzCEpsLdOYSZjCrIO418QmhxSFti6Y6xPdZ9wMPHXE9w8MmVM071GSNa6WwFTEA-TimeOAG5poeMrBeHXm-476mYI4_HKPEa-1Jmcmnc2TOYi1q2gsKUV9GLW3D7OuLisougZ-WWyONhtCSBXzyKhf5zUVl_j_p_xt7sF3wwi3Q3NaY1d35nbzljHDZO9OCMGsf4U6kc6yLizSwIAUHyVB0MFt9NIKjcoSEdquOf8fN-7HIf6apoIfm88_ghj92yPvmnOTz8YBwiWq_2ux6veNiHPZAu4MfQW8J5NnmlNj8flxGyIEhnXzumsx-0whD-D32vejbrkH6SlXuzVBVdu3hPQHl4zElPwEY-FBYc-bYr3-ZdiCRKTRZJ2Tbe1RJlm8PPySNIThSi43M4EfUf75cWv8hnhsECFbLnJ0vj1jtXakh0npkMOdh-PaX0LQAWA4vJTmdHY3UDQYPu2MURl4_udOD_0lxwJLzKkrbJ0YeREujIVgk-fiZ-mmnHS6G6ZFHSJJwpv3YbMrWVCQYRjLnY_-w1H3eTBEqX2BzXyBWdS7-PpGQFr-XQVCx2ydbnMtiZNyrI_l6WtSHN8i818PcbOOsLhqPVLmP9IvkDwQje1UN4snxuLU7kgyMsNhVOzkQSJiCJNZmRaKtaxCJVXR6Mc8om4_UBFwdiuQy0EC201HeHPUlrPWgHDqlZsS76xn7u0G2KkPzc_RmoAYpB3-AJoPT0_5OsKj-S9N9s_lCr3lby7njElfUASwDwF6Kbe19tKvNTvyTypulIgcv38tkaSLXbveRxJiQ1UFxaryITrGwMr_tZw1I_WIHEw8x2jH4HL3CMyv_nQWbx6x71StTnfbIWSs89pio-yhb9GfkSBwSwFhwKM8m0sJwHrAikf0rBZsHIV2uXSPSXcMQYO4IgSTHmL2-6yzYgsvUe-Vr3mLPxHpSRYmbTXGIod5V_1_JSjUFyIyISrqu8_svciaERW74rMO2kTYpge7Yd6mHYrkE02O3wc6luN4PKyBm5eEwJkv4tUm_RvsAd3bD4j8fWiQRO6g2z1OVOi0AJyZVvzDalwPnMfYiDFQ3FhN147y_wd6MPxoNv8oXK-uHVOgZXcHX993bDgNE0cF97rug6b6G0e9gLkvzMIHTvFBW7NpcOk_uueeAt8_FryhLcoBBZIee-JLto5vHQMb5i1wRL0IYDkamp-bFm4ndGa8y-HStCp1vWnj_yE9I5thmNPrq_4YyM6XtzA3_dif3OOPFBHZL781_uzTPMeckp_S9MxJ67FfO9g2a6RVOKjLckKpwQh4M2t3SIzSyHQ9k-8KtBY7XvYiwfZ1a2JjkzsUqk8tOnBs7pyFmPIbeqgWj_3m3RmtfKtAya83GYZnidh9KrbW6U3j9IpAAHZX49OKhstaP2Ol6XXCDE3HhWAAAAAk-XnGcuj5V79mIZN6FZp2njbnXp-RmwBG3_0U6Gr3mTGSeN41TAThhCeO1OfHwKHkcRP-F5sjqGlCr-uXl-jkkKJwO9qbkwd05QSHPOrw5ObHpwrku_1yf_j7eS6kFjuBmmMlWhao6PveGHsrU9ESB3P_hebI6hrT5mpY6A1LX_wP_LzPUz1V6jf4wQ0DbcKx44gM85fjeUnBKNhVIMcCKswb7VvEHO7uZxD5YNve24G7gKQocl4-A3YD0OjRsS7R0RSpDgLIw3QUUt3k7cgseHTzQMTM2stQxUQ20IqR8B5-d2YwOsB2I71dX1VaVgdQHUerjlqt4xgAnPFa5sK7OztEB1ePwj2E-LvxP35y9akFSzobF6CA3_JLj9oHgsmvYnz35M7GviAcp8ITVO-nE0XqsyRj3YQL03PZjVdrvYESHYR_r9AXmVQKbOxin7wc46mbruhiBjdk3yCfiJT864ydMswozS_ccM0J5ZocSDKztcBLk4AcUUGfNGO1bH7T_4lH_EBM-pVOe9bxImZR_zAclnKqzBqqUwZ78M_ipx1OMgyObhZ_ALKwCeeU28YQkSywVdyM-yEDUN2xblibzOK2TMnp1SOD9LV7HxRYAAAAAAAAAACjTHqBBdyAcEUAnQEqQAG0AD6JQJxLJSOioaLRidCgEQlnbvx8mY7kzjgeF95-SntUYaxquXfrS9Kn-d9QD_D9Dn-tegD9Zv2A93n0Z_5z0cv5n6xPq9-hF0tf9r86rVj_E39Y_Dbv__uv5KecPgl87e13qtun_tz-h_LL1V_0nhD8K_5n1AvSf-Z_LvhPpcvUC9pPpf_D_u_hx_0XoJ9ifYA_lfmt_jP8l4u1AD-g_3z_n-y7_Tf9_7uva_9I_-j_IfAb_N_7N_yfXE9lno-jZHaYamHZUVHkH1X9uzcnsj_JOr-0CmetdCqgoObO8oxZyqr8IwMvZ-lFMzzLbKoPinzgoqPJarKXIM_WNnZCAoqPIP7gyEBRUeQfbTwVXZt80DRyA9beaI6vHNnvPSxp6L1Sm8Gq8I6tbHj1Uq9PZGmtsaqmSEfd_lsO6h9j-vLT93ovLzfqbpO_eIh_WQPYGaVO0TgAJ-SX1jHrAYV2g-GHL0ZIgkfvfRi86nNerhwyvVaOwQ12bMhXhhGuH1Fbq4-9XipfO1-ZGvQALY1oDrN07Ts16kIvDsivKQ9bMxZ-bUw7Kio8g_uDIO33Pe_8ZYG55fowjmRcL9FeNW9OJ6tngfoRMiS3Q-C5xes1IZP8K8dDKjJEMh2bL3ciQyM7UlfAX8V4QBgzxjT-mmq6y2nAU4W_MDDGNn5RHwXYPLhGnLBMrE6XVarVOPDDETkzQjgA8A_KvsYMxBUP4a__-0w1MOyoqPIP7geAAP7_YhW49BJR_mD5lx-zIABMLbmNn1ujz64WhqcaJvw_SmViy9-KRR2P4E5SLvTfg2zmuicG8GTzygW1KVYMkQ6gEWvPrHgbJxzgfpqHHvrULjFKoFtFnyXU7aZJ_lSVUFNcgu_i5fv3CSG3joeNwxQRtjM5wbxZ5wU-sTrb7VoCbay38qArL3bmH0peJAqPKozkR5QNc50af1DA9B147DoBIb0p3dsFzD6de-mcLnh6PDT48r5BBR-IWEG3AFpYQucErWevm0Sf8yWv5kueRrB1l_ZVIPWb7nsxo83CMlKyekd6YSiGhTogGCNtLco0JtlWK9UU3rxBooed-w9EGuOZQeoT3GLSDvws7qQgPD6l3wgxM8199_aZWyP6B3-ikDGmtPTqu40Xt98vuz2ZLKok9VOe670lPtgkde5XbkEampl0RgZxSTbiKxIQKdURBgJPFUv3hVBViflsNn1vDZRXu-WmtZ9-8lo5lmiiY35LQU9QEjh0fH-LNHlfFsr0jGZZ4m5IH30eD75Pf02409GW7zKu74QaGyw2qdTFcBR-vFtKqxmf-UbUxu33Ivy3ogFqkD8XDhjvM8sPjWybxnWMgNpciKA8sAYoLoGLDZw_IuPk31I_dHxhK9IvCmf7KczTXmE8glABF-5QTH1iNI-Ee0LvvR-JpjvWv4cAivrZQIWIp23C8gLcNITXCFxcIDdUr__u1efPAruqfR7W7q4rudKksJfLQAAAAAAhdqaiNfwnoBofq9794P0IE1g_xhNloMLLJ3eOu__W2KQXJesiCevsD8eSM5Al7Dh85NsSfDXVSPT3Z9pfQ5buU52l714yQOYDipqh1-ussN28_PsDzXTpR1FdnCjGr6gWj0171tKoQ0dSHC8YuiRWSEf8LkrX4qvmLzzt3hhwkqrKUJ-HiImtTAy9MvZ530FfYbHtxdUe267Jgtmsoy6nJfPfjkjZvVmIbUcy0JnvDeET6HND0tiYLLUplxEwjxc7tEjLoCGHB4GK60xln13K5CmDuE_9DxIi6_8bNdEOKYf8PvZDjMHJf8WmWoWf8icB9_o-He4D6X15NAZyz1zur9U_VW8zm219RJU7uzsELeiszE3-jkClAUZyY75s7pRWwZQqO7NLtNfqXbp373nv6Bk9vsCHO666K6W0W_DPneR8ZwknNaRaz5qEjJ5cLHq4s2MOUhbinY9Nvf-se8PTrvNuPkQRIU_DoFSqIeMeXQT5ZDXD3rzD_H74hPIKe4PslaDHn8ThFKmZuS6irFj2o-X0uNJ23_sH9DCwKzCmb0kuAeibXQzfCPg_sAg-zSSdOfFXVaOWWXhxpN3OiqEdozxFC1mBgs7MdfGjGti8iygW3r-GwLLV23DF5nQo9a-Kafk4dRo3JV4R648FuxO527G05qq4NeaWf3Ix9YXUbN9-bihCDxoeZoG__0IO01-b3B8HZEHBTC0zOtEb-2X--yrqHim2Y_9T09BwKhF0LakeuNvUq7w7SYKeI3emDFz4Cd_wFXXE9W6MNPXOKws8OpcgNkIDO_RwgGJGhuEl61ZjtARihWWT-BHyt_GHg3IZ2puDGxZjStltzWzKED_8q1lm00P6TQa5hGerlxh_xjSi0_X0GKwR9kxC6n2oHVUHaSnm46x2B_-QfyUj867DFh1b8aXD6smncMjJM-FTKcjlFT9OJg5tof2duilJhmzNV7Gi8yp-0Jr8vhlu33qBwKjRo_clYp0XmBlWBn9QKzqZg87WTq4Siof2D7Ey-74oELp53ab_jQK3O-G1NQjM9LOxq-1PALTqDp2qG-iUyb385BUKye7wRZqJ-5gEO13Ng9o5eZm5LFSHamriYLQDcGseQ4DAeLI5d1cCDgt7Y34y__HNP49QZY9kYEoVvt0xXIeMvYYCR3a-Rmb2x762k7vPtsMfrO9xIH0769KRSPxEKrr-UKrY_Um06zns7jpXGbmlsoA1uf_D-bazc0rjRsWCDUFOLgioGcYum1xJHVk0o3YDi1mA_yiCN7EKYC34thIveuhpTn850_v9TvZW9HUgdEpwtvx_6dNa8P6e4ghxuPIip6vwJn5JgZKF0jyK0aPeo57nZeCNw9kd87dC9c0TTw8I4TwbG8nbnoSVtQGIFLJc6D0BfTjD-9GxTrNUipQzu_kEYASx6buNQl4ywuTQZVwxqL-Jv7ws9gLrNbYj6FD6mqLXuBSph7rj7oRBOzZN4_pu0q6ujm75IwY2clRp3FTiewqcMrnrfASuTyJN_6xjvTIO7aUmen_Aqs6ctyW9uzvFx-JFlOwR97UDunHTsrlbBDsrhYJmQr9-EkQgrf164Ps1qOvnQBqlGYVTeu0cavnLvF3bXtJbLaaU69yCPtpKSpMdXdsf3K6As8hQsGy67lHPTlc-HfoZN6IhmerI39iHvHEWkeaWENCTJAIzd9LAzYHVwPqFikDDEZP9IhQdAJb8ldrRr-YWg9TiQSvmY0k6Xv9oXQBJ1mRV8IN_aEcaStCbxffDPZfMNtSZqwOGSFdLmaZ3Jx1vGl2rPUPQ6feUcGdd0vtzBcRJ_tbZ3Qp_96SfYxhoiJH4gClONR8i9j3wCvcMJXFB9i8i-KREDTdQfg_eKqAZysi0M7xdRy0ur4o-_L3B9ooDxoY49blxFtMkzMjszMPuZ4mAdz37BztLSHLNwUxrCYqjHtXKae_qGSG-brV5sRo7xOk4iN_1PQSEqWxGdiE7jQ4wtpC7OvyeCTZiOReLCyZffsCQO7UJWzCv_qSYk9ZH75-IizURMSSDBnNcxPef8H7y8suvJfXuwAAVakfpYr30fmcrPcuWqt0248rgAAAAB2bUUC5iGmSqCC953j5DFE294kykWwdH92H_4--fjpK0zTkh3oeKFlEw446dgU9aBjjYo_-F5ceQ4UkJfjW5PYKP-r_w9h__9yRABtddBNH4WRDlP-ZseNoqS0z5gN9_9FRGHcG3JWM0xAHSNWjJ2vtJ17MkLEhT_heXHkOGTpSL2VG3xvBmhISwE4M9_keIMRoHzFdZV2WTcd_gmpP-YN9zkF7dAd_20xOIXvYJYZhOUsn-J2Svzxtn9_8E_mLJJOXhDleEQhJUdK_FAk9-UCPsHITZ91bAA-IZTZf_TFoSH6bt5rCKwV-WVN1KeKZOKW8MAIX2lgBV8jzovDgvUxkBPm6wATHfbm8hhHvi6OvzZ7iV3Fz0cXe9CcALKJkESvMZMwnncDgbabR9qUmDsHygyMLSWjft0VvjYe5K9POrYR2oJ3uD6TPos-Vs5noKRsD8fqdBKDcgylcGMx-45gMFs-kcEpRgBlnuJXbawjNL1w3KudAJhqke_467L6Iz35QI9iesEMK5JnuW85zumXXLfoTXSEtGwNNZQZWlUQGUWhFUat7yZRrIHyjrujZIPpoVCXZt_m-35r39C5Rj1OMBhdWceggCgkD_PdYKG4HjsiVru5mPx25JKxQiOlDx2d_MlfYzCWnw4dLxgAAAAAAAAAAAAKNMOoEGg4CwRACdASpAAbQAPolAnEslI6KhorDZ2KARCWdu_HyZjuTOFSFco--WNby39aXpV_0W63_qXoA_Xf1c_Rr_ofSS9Ib1iPQ56W7-6_93Kj_D39L_DrwK_u35Eec_h582-yvrBVqWaP7hfoPyk9VP8t_PPwg9Kfep_G_af8gXpn_PflpxDUwHqBe0_0z_e_2bxAf5v7EfgD7AewB_KPNP--f4jxi6AH56_5Xsufz__j-7z2s_SH_n_xXwH_zf-0_8j1u_Zl6PA2IP7gyEDBUXwf1LvUxOrGoUTIYUYEtLlQ3iRetQ1cFP95RUv1n88xscfqVOx8PVxZ2nMqGTMS1-KLgFkMw7Kiovg_uDIQMFRfB9szBVdm3zFtHID1tdN9WGVEqag6ZesKq-fzKpcBU1FSvcuBfXoBfKuM_f1IOhUHKFjhclCgjpr-dM4I21MIeNKbLO9cMCg1pOABDmEHtpLoSaMa2u3NnsEsOHejhNZC86bnD4-x7PBtwUE9UGLKfhEvcIqpeX1BAoLU7FRwNJYoJrgL31sEnDT74dkV6yH4P81lWXBkIGCovg_uDH9qGwxfTOMDFslDvwUXBRmWrE-Gcn5P1VWyqQQGqZ6PLDFsnIf_wGQg7Kk8fDErZw6P1bX3JIHxMowoCbZfIbMJ4LOCwugczvwBj9grz4MmO6FdTa9_WK3ApjFi2md5rebXgCMRgNNXkbOJs0ZXZ__ym1GL1VgilcH9wZCBgqL4P7cAAA_v9iFbV-muf9mvGPsqRcAAvGivJr19wulG1axOS4-pT3Vj5B1zZnrMImw1f7BLCBXe-G4FpR-_Qzivcx4TACF9Gqpgeb8JDK_Y5PurdAo1_SNVT-RgXx8CuqSyBKaGzRamw1HfCUpeO_HO3UISIimIEZ0QZ79Phz7V4HlXdUBcl1R1h3zByHoszyFNkBBg3ptvZrSC4zQp3726LceC2LVChpS4waKVAxId77RpRUGLspbPkC-zbF5Y_n-tRp6g1BbRKYoxa7ba7C4e4sO753amd0cEjhNFxBAJkiZ4aG9mtn3hjxN0c8vPyZvey6ml1qRRW3N-h8jndUCLkYvkM8HyAIKZYCKkbgtsyxHjwEHUCNMnkp8QNVwY-CdXJslTGQoUYgaOYGlxSl49e4Wu0nDD6ev_7IqIx0jRU2Cgm0JIVy66x62Vk_6Ld9KIUrVBkfFEwFqTvBgLigcINw1Norya9fcLpSTP-mAarE8dPPQu_BVVkg6GcC__Oi3aspt0TEOkWne0VcOx_IH4okEljr-nLDf9NS2kiiTsbE5EvhPQ0FWpJKcc8urW0fU8YwL0ij2bn3saG5PIDg3Z3s6Fzl4dzfVUAJKHJQARbu4NPekE5-cGxMNPGbMLsqKOixNQ7Ivq71jlij5wehnloEY8RrLVCLqew_KwKgL6ydonh1x7-XQOE4JVfIU3lZXOHP7x06sUxB_3fb76sDKdXFn80q55tzDAObWSHUrRhgAAAAAFfHOXlT-OaJlBswNYLxpGrC01-MKW0s9Py39mMdNAuGlyTt8UBIKTmVWodqpYCAbYcbkgNtbmlQNK0EaTXwMCWIp8EMIusurfnZ2mmtP30Rrrb-CmkW9i0Dgh1L5hy_4H1Yw7l7paBvInS82I8T045KOUVomBQeQ7IlCV28BzhZzD801QNkJKwdGoxlYX7DUVnXmn5SsP0aftHkmWcbPQG0RVc_jlBXqYl28hq6GMgrdsH5KNDVkSmPfHZt3fbrcoV12lM6hKKPg2Pe7nknGxeXtuOUIuETqehrK019tPW5VZS_lXxVaeeZlUFMw8A8gTQWfHdsEozSAlkzeWd9OX4vMGvKjILzVl1SDn-rotOH6JiWf5BQi-NraSShZ4fQtUIeADQa4kDneTYWGL9znPode3KPoLvUGStJZc6NOiXBIsCqmNnFXus6dpOMwY5B8YzosNEdy2xzWEOCKepPPjNpptHVMZd5ydUCuGhdk-_MSd2RM9PGp6DrSH9vx9Mj2V5S4OqAwDvmqyy6WNHiF4IGbn8vsgVC8oVNbB4h766naZnbioORSZDVUUny-P_LX04I_rbehAoy5AowP13Rs_b4FQdxl6VgenUYLaIvdXtnKzckaZeo79AZP9M5OHBW4WMwrlbcX3u37_PQzpGh9PKa0_lSXdygy74ibKUQQuqU1uUM1Q4713HWprXc_-g-V2AsDYfB2dO03g2Wo95HiEJCM5AIeb6BkVV1cIS9oAtNxSxjgvhZ4xcRbklFLXJklF27Ex7A6A2JPKW4IYr2kYHOFJvLNBuRlAlrG_mtlltMZvraPp_q-Nyr-zzOOiFsPFehVO1u4KmRGynaEACJ__KtVjkYX4p-O_krf-yOIVSXeYYGUx-B7zND5k_rOo3r1OLxP6379XDyDzfUmWz5UOmWW3YmY3IwlKxz5oli_oboeRScCeZFOf6im5D7JHwk7Os7K9l8rzH36owb4XI83QAXRBY42Sqwp5A3fwFuVAQCZsXH2vqUo37EmTVdwlCIUdvWV5k0yNxSHdtfGj-v0jBn8M-YxIcfyvFzKsC4-ghIxxvcxyJn74zcnm0xh5u10UCs3ljRjt2RxJWTxUXtM3ewW0-BLKGcf3N9Qr6W1pj-tIFqCNt4hzTzZq_FSmNQWyi28LyBXlSSSbl1gcMEqtU1z4HHSG2rUKAT4DJJVzxlQRHmfhOFNLuwTxc4pgieHpLjDH-4p4lP70R7EwDOu36NU_bTNdN5fKUQVmuk9sQkZmoRq-NoHEH4_hNmW4Xu88eNFiipAaey6aBuZkKJVCh7BuVeMmGXvx3Lq-uONa4jcJBTkRDezVPiOznQpCajkON5fyMfWFlnzFjpkDjsEmTxYS0gy4P0vHh6Mcm4HOntyKEK_sUqPYbDFgM1uYvWG6Sygx_hydLHaiRQdbgmNvRRJgBfQunL9AzdBl713kKCjOhcytkciEcmfeiwRPnqWnPcQn7ZCfgfatCFEA2NVGAd_o-amBaitxsqvEdGfXQKXusN1_OjpJR6CDRTF1_q2KhILZ9A7QSYXBzlbIccC8hlTb09tbqp3L5BvdncXeznAJbxZuxaYjlRjKSS-dxWQwQ9nrjtzD8JF2dFgSVdiiAW7b4R_SxqhZ2QlUZcEj90m55lQztN8uF3uo1ENfQNEHoyZxte2Nde9Z-N3oPwgD47C-2q7QPX57WvvMrDKaeC15_CkDtECnkOc7Zmxx1jZ6LmVWDsxWKAMpjV65YYgSdSdE6YA_Bc36LPhZ8Y_UaDa1D7FDvSmxVBfgrDhDfNVrTb1vOQr0qomwc84iap55OSxd7EFF7u4Zq5wDehUibqgDiMHkz561Gr8uYvax4XdgK6FzzeIn3vQBj10zHZ4VYUgNo3fwonC7o8kpj5WApf6riGQxSMABINfqCgOgv-cvo_N7ja2n8ujKfxofz_J5VE_R1xW_OG9ABjTBT_sxyWXR-hrenAAGXyguhBNCUajsEXgdO7JlxWRQAAAAF3uvKNl8ohPNscDbJNu9szhVS5DOlEpY-j_6KcOlfHCAvxAUzoWWAgRSOYiq90sYFltn8LxRjTSmDAE6r1EpoX-9qJMhZXvtg9qtXMLYUTA9ftHMnthuqH_0U4h8wX-hSDcDaO_Ngttxx0nmNYwLLbP4XijGmmTXUsq3AVsCbWOwAcntwxKUhsYiuT7pqLb8qpX4LOLmCP_x93y608X_0aev7Mdn4pCi_E7gj9BP6vU1-_-Q01uwSOiOkTjH49Z_b-qOFdWM37EBgg7j7iCd935Pp4whhvmJle-B93B9W64PYto0NsHuDwLngjllPBPvN3Jqs-BBV96JbmMR1D0bpe7Znz3ca4mAMkdaIzFj-hOB_DdkRYaxRDbPv77R-oQyfEYWc6NCIGwh0jdqvoN0EvjoirubewDxCqbjFgxuclavIVgL6Wy8leHXau_yrX0DUUeN_KBRMc0XIU7_HNjkJhmLegIFaWYBqaSidrCrGD38mSudr9gOLKhlYXiVXtKFO8VhCPoiruYUKMT5UlAUWWuQ6dnCjFFH08-PtXDVYhtEd6JQmdwg3jyF-KfAZZ3CLI_rXtG2uV2dryOnR51vv9x_6-tM7FP2I5TRRE1uXtSqS-dp53sMTJ_aipglR7hHuMvsVaJoz68aBrr7VSe9imSGAAAAAAAAAAAACjTHaBBymAkEUAnQEqQAG0AD6JQJxLJSOioaKQ2eCgEQlnbvx8mY7kziQe9-T-QHtH3exsLanpT_0fqAc7n-m-gD9Vf1r93D0Yf4v0t_SG9Y_0M_Lo9mn-5f97KlvC_9L_DrwH_vP46-cvhk8t-ynq7Vs-aH7c_n_yj9V_8b9jvpH79f4r7QPkC9Mf578s-G3mA9QL2n-m_7v-z-Hr_I_Yh8AfYD2AP5T5n_4T_EeLtQA_Of_H9ln-f_8f-t_MD2rfSv_n_xvwHfzf-0_8j1wPZd6Ow1rZUMhAwcjkH9udlPpPpTIUTIYUUQDSkuhPzwdbvQWaUf9e0U5Zo98-052MokKN-J5ByOQiAaZnQYn1NjKhkIGDkcg_uDIQMHI3gXEZBmVKaqPwHX2eIpXYjyDx-gcvovVKafJci0wCMO8dOr09MRliwAev1IOhKHKFjhclCgjpr-dMHV9HIpISQz1AAIUIv-oFZnKPlRXKjrWnObH8XxuBgpFw-3wQU1ObGNH7GvhaC5JPeI6i67vpNcVunni8VR51LGmrukGYeUY_w4_ZqZkCXQGO2V1ODIR4HwgYORyD-4MhAwcMfYlkUM_eT4ZryiG2I_n9F6QSCu1dWyv-KBtWE15HHdZU8vdEsyVIzMDipwSwbjoQ46lfetWN_BaFD8HMCw9Sq93t0VWTBJiKPtK8whqTUtTILHkbeEqQ-MK_01kJ4alnzY3nxntKZv0faEhmIKnz8OEYnBzMQpSJHmVDIQMHI5B9QAD-_2IVt0w02_3-5LjIzmAANMI7fqJqvoJ6Go2UfQjSsLD8shG5sOLECvzGfEY1grxdd9lqfBegPzguXw4Ourpg_JjR3f8JBvl5GwZQOXdUpb_pUfieFgUy0FtKC-Z7O-GvujCYs3Qjkadm1kIDVxz4ai-XkVdPXcqHx-Ga7g-9cJeMIFyFOOx-geJMxN_SJbkFSb4MxvXIG72Xm636qbrzCQbxvElYwqFZkrQr27YrKEVl8NDa97uXu_1BuCgCvOvB3oPQ-_gZU60rwgndZ1Ty-ItGqa0wtHJOwXf1KHgFo2GApg8_9acfkyS1aPA3_uSsNd4p7XMTA8RuRf-Szvs6J__JLfrf5d8s5bqWPl9IIMwZPwLHSaH_iyKSavJ1EZCHtSCIw81cWFPO6vmPtCKGbg7fsO26_Bwhz7IOQbYxOU_rGqKILTIwQHpVTIiaoeV72amsWwvENJwSLxuEt3r12Pz0qRHAHeYE1QWKisWFTExH7xx-oZc8KZuQTRABSq9kGtsFS2zjbA3jDAgiON4laymQPA3JJ9gFNTCw2yNC84TBnFcJ1KC76LfMdPEc_sOZBogAzMGGdtxoKbr-TvLjFg0o6JjEuRCnLsRQa9B5yUZxGYqvkYC_ngHbD0CvgedPxrRg7PlwVvRsOV18c_1zDpo6mYzQlh9ZzxFKDnFg9990xRQm06Kxga08N9TA8zzV2hco2W0SdPzW-Ge4jNgmD7xdAzjpLhdvmAAAAAAJIVBYlL8sFPtm_lV18EI3G5HH8YTeJu5K8_BO66YpJaHc7GFyQDxIrd3DS52auT7WqihIVKucGgN9LLIofoPW-iX6LIsjgtWFFhH0zkNUhjoLui5rCx6uX4dQVhmISqS5bn7dszSh8UGSdDEpJykDCDRjCZAnI7P0CSk45vN8wm1RYd9PURkqgV6ffOtL4Zfxe9XkoSVynWzbnDXThUGodmNR-_HJYpVPl4QW9A30UrnJBJnFykS21TW7FF-zcnQwnkVbVIR7DsNVCZ0M_dr98wgRipk6Mx_-JhsQA0ZSsfO7P9LdiH-Z-zoEq7b1d1cfjJL5w_I65BL3HneyhV_kqiLmmMc4FcZS-bYPwRRZAGX-u_eKwchvy968FNe7eHC4DDoh_7s-LwT1T5NlfRh9uZwbHNk98w7SHX7qMsmgys5nrA_8Yka-qySyGlSz_uKyAEsnSfQGWIZ2mVK-dP8X504dwrrK0CgXWctxViQ9kdv6FwCK1bMDcZm_l-W6-GT0mqb2eWedtB443SZ8_y6l5gdfL6pkoh_QzN_srLCPgRPKQXMKEgzhI1reue0WKWNpnq7Y6Laf91E75wvv5ksILHJ5Z3jTdv__DNn7pOiRFpkgrd4BSV5Bc6TJFiSE4_LR66xuDvBmwCVFZUbhKVBVtta-310B-FHifWshmA4yWK4fIzgVTXIzqDZSdS_7t9hJzFiI8HYJdY2N5PG3VKFjotCEA-lJWgx0xsKvnSLFMnFJnqZIh1f1mWlNhMfMw3fzq5A57M3zsMkOQ6PCp8ed-S98Svsc5JCzkMfRdBce-tKE0kH26NrzIshf8TZ5fQ3wTudsgjIltmBFcDr_8q9dtEf_FNBY86_72PqG3Ls0-hzMZm4LIwaXn8A5SIPKGEQOFqFo8GtS-8XezfHOiEnO9JtvoM4QdEnod9_-_B2QfTKpsOE-UfsmY8SSmHAdQGrtT6GksSD_hIWNacq2CtWOEuw9R9rWgaF2lYL-DISmohyq2Lelk0EMlgQEbXr42XzPNznAjhy0EEGcJKMdZyeFr7DSkQVpWXwtgB9l_3uKho-VlIOnVIBf-PAU2_SJEwb9plg5ddRM1L_MKq-MYbOaYAkTf8q8ctz39G8ThD_MTihJDoYzt9lVVP2CGuWR4M-y0hyDDFa05VRzGigobN6pLF9wMVWkfp95K1TxkZz-EP-38vOqjt1HUiW9N-_6Rlv6PuYKVPtM77jxKuvQn0hUdayGYBVtuYcu2qRbfatXC_VHlCziIviRZrnvQYxBpf8J7rZpc9Xn7imT1pU9KdXZC_c7ouwDH_IAkQo7cToEuj1C-l1oxLgo2VjxEPps3yq3TFf97b3Kxggoot_4QTt1pXOVyxC61qXB_enBZ1OEbg-wbe7JNzwnT6PiGm1IjOMTRwk9ulFyNeTT1WIJQXi3jZgWo6P57gxwGU6fFYazpaSCTPB9HlwkfoWGsVg58yBOAsqJgyoJjWqJseQxC-h9FctjZBKYHO46Xv-fRIHXIUy_hUHfSbSobvtZFTLq0Q7gURckn5peQREOK_iOwyUWoQiKC1Vk5wbpU2a1arKwox0701imqcSaWPYqXFDiYI93X0QrKRKorN9wnOYgY9Bx6ygRoWPG1q812kEsfhDD0RSJHBPJ5CUAKBlTGf1wFyfNsE68NGpLnOKubM2lsit1ztnOsoY-SYphkrbTgv_j-I0DFrYpiOwl0PgsFQkxaQszxkoNZIHrTSwwLA76c0wv54QGN9VRh4LxgpndqaEDjV6c3KDR4SQXkAcdtgHyOezBw9SNEzfVosMnbBDNyrWQCSc9NRru3qYrzQSBfg-D4e2a8VjQ2CEQQKkJ9kVAL6eTcqexsxblaQYUgCe_TjIX_lyuT8LqO8vFulr9oBguRUVkCC0EQBFhMTjidlwQ9LW_n0Y0IXv7jqKrmHkRsJgxlTm8CLQp6a9xS10Kx2RbGR75ODeCYPruxO-Rs0Tddz9o_hBgy2KgncwRuMefycqyQaNF_2vwS0HSLiAAHyIYFaAd0ejq5rP9x_bhJsbVYAAAABsbUUimvropJRzoDYV_Ndy-nyWCKK-cupx_9FNYCiocsw2ZJFLUjURrdUg_TQYkeksTv-F4T0u1mKm8dIquOkWS21Ek1Eethr9k-kT1dccsB560tj0bQRB_6KayOT7xUjCNkq_CCMqeocdJ48u816H3-F4T0u18lmARPLD43j-qruBoGTXUKEqLF_OtJP7LAeesOCNgpF7_6KayOT7xUii01afOklMcuzkafFJSjvyCHIboDSlGfh3zp9K7_Ox6DUJpVsoY_9A7bEULn-AbNQQbDx5XXNfJ2MGQiAdC9abRrDFJvNxf3FpW9SfcAvhz0PbZ2F9r25myYIioAc7Q63c2KQx4_g_SHJNAEJhO5iwozNfVx7YxOUYwru6FV9wJfKhrXdzSrkjdMthzccU517DcYwe6IpkOAUAjjLNVFCE94HC0rAqUiaDKyEPktOlbYk4veJlzoNVrwjYxOhX9RGoA7Rw2xiwAQnZVCjsy8em9TYSbfT2He31KAsMas7sG-VWxEnK6xIfRFMhq67oU0P4SARCY1hf6eEJ2fa3jQ98EGZOm8MgjkgpC5lqDA1xTBMGYJ1-ck4it91WICO9OLQnIKJU00K2VWREHHGEoWL4vuOnkkSXPYKr-8YgKCU5CXCj50aZaD0GzNb9vGcxglQwEdkc-vBrAdevnY7p7xwYfrK2AAAAAAAAAAAAA","other":"eyJhbGciOiJFUzI1NiIsInR5cCI6ImNvbnRlbnRkZXNrLXBvYytqd3MiLCJraWQiOiJmaXh0dXJlLTEifQ.eyJwcm9maWxlIjoiY29udGVudGRlc2suaWRlbnRpdHkuZGVtby8xIiwiaXNzdWVyIjoiQ29udGVudERlc2sgc3ludGhldGljIGxhYiIsImZpbGluZyI6IkYtVzg0ViIsInJldmlzaW9uIjoxLCJhc3NlcnRpb24iOjEsInNvdXJjZVJlZiI6IlNSQy1NWDQ5LUJSNjIiLCJvcmlnaW5hbE5hbWUiOiJzaWduYWwud2VibSIsIm1lZGlhVHlwZSI6InZpZGVvL3dlYm0iLCJjcmVhdGVkQXQiOiIyMDI2LTEyLTAxVDAwOjAwOjAwWiIsImNhcHR1cmVkQXQiOiIyMDI2LTEyLTAyVDA0OjAwOjAwWiIsImFuY2hvciI6InQ9MSwyIiwibGVuZ3RoIjozNzkyMCwic2hhMjU2IjoiOTczZGJlMjA2OGRiN2NhYTExZGUxY2QxNzcwYjllMzlhZjhmMTRmMzk0MGIzNmQ2NTYxZDM3N2U3MTYwMzBkMyJ9.ViVYZO-kn3wsKrIUksY-ANbjaJGU84Qfjr5rBPxlN6V42QVF3XxVMXjHwh0jMfiHPtAVC2etFzBprLXCuxk8pw"}},"internal":"eyJhbGciOiJFUzI1NiIsInR5cCI6ImNvbnRlbnRkZXNrLXBvYytqd3MiLCJraWQiOiJmaXh0dXJlLTEifQ.eyJwcm9maWxlIjoiY29udGVudGRlc2suaWRlbnRpdHkuZGVtby8xIiwiaXNzdWVyIjoiQ29udGVudERlc2sgc3ludGhldGljIGxhYiIsImZpbGluZyI6IkYtOVkzQiIsInJldmlzaW9uIjoxLCJhc3NlcnRpb24iOjEsInNvdXJjZVJlZiI6bnVsbCwib3JpZ2luYWxOYW1lIjoiYWdyZWVtZW50LnBkZiIsIm1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3BkZiIsImNyZWF0ZWRBdCI6bnVsbCwiY2FwdHVyZWRBdCI6IjIwMjYtMTItMDJUMDQ6MDA6MDBaIiwiYW5jaG9yIjoicGFnZSAxLCBjbGF1c2UgNy4yIiwibGVuZ3RoIjo3MzAsInNoYTI1NiI6IjU1MGJhY2VlZjk2ZjJhMjhiZTBkNjQ4ZGFjZGYxMjhjNjAyMTU3ZTExNTY5NjZkNzE0NjQ1MTdlMWIyNDdjMTkiLCJ2aWV3IjoiaW50ZXJuYWwtc3ludGhldGljIiwiY3VzdG9tZXJOdW1iZXIiOiJERU1PLUMwMTciLCJhY2NvdW50TnVtYmVyIjoiREVNTy1BNDAyIiwiYWRkcmVzc0F0Q2FwdHVyZSI6IjEwIFNhbXBsZSBMYW5lIiwicmVsYXRpb25zaGlwIjoiQWNjb3VudCBob2xkZXIiLCJyZWxhdGlvbnNoaXBTb3VyY2UiOiJGaWN0aW9uYWwgY2FzZSBkaXJlY3RvcnkifQ.7aklLWyc9tXhOqnAu3kP37GlSBehTwBH55gIhtwZ7WlbQoQmf3Ol_Lt7v15JMQ5NlUe-b_263KFNNYAwXxed_w"}</script>
+<script type="module">
+// Fixed, synthetic fixtures only. No general file reader, sign-in, or signing key.
+const el = id => document.getElementById(id)
+for (const table of document.querySelectorAll('table')) {
+  const heads = [...table.tHead.rows[0].cells]
+  for (const td of table.querySelectorAll('td')) td.dataset.label = heads[td.cellIndex].textContent
+}
+const hash = async value => [...new Uint8Array(await crypto.subtle.digest('SHA-256',value))]
+    .map(n => n.toString(16).padStart(2,'0')).join('')
+const {key, fixtures, internal} = JSON.parse(el('fixtures').textContent)
+const enc = new TextEncoder()
+const dec = new TextDecoder()
+const decode = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), ch => ch.charCodeAt(0))
+const encode = bytes => btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+const header = encode(enc.encode(JSON.stringify({alg:'ES256',typ:'contentdesk-poc+jws',kid:'fixture-1'})))
+const algorithms = {name:'ECDSA',hash:'SHA-256'}
+const manifest = proof => JSON.parse(dec.decode(decode(proof.split('.')[1])))
+async function verify(proof, publicKey) {
+  const parts = proof.split('.')
+  return parts.length === 3 && parts[0] === header && crypto.subtle.verify(
+    algorithms,publicKey,decode(parts[2]),enc.encode(parts[0]+'.'+parts[1]))
+}
+const fileInfo = {
+  document: ['text/html','HTML identifier','F-4T8Q'],
+  pdf: ['application/pdf','No native ID in this PDF','F-9Y3B'],
+  audio: ['audio/wav','WAV bext · OriginatorReference','F-NQ24'],
+  video: ['video/webm','WebM · segment title','F-G2TP']
+}
+let file = 'document', action = 'intact', run = 0, mediaUrl
+function preview(bytes, filename, type, original, token) {
+  const extract = el('extract')
+  extract.replaceChildren()
+  el('media').replaceChildren()
+  if (mediaUrl) URL.revokeObjectURL(mediaUrl)
+  if (file === 'document' || file === 'pdf') {
+    const source = dec.decode(bytes)
+    const days = file === 'document'
+      ? new DOMParser().parseFromString(source,'text/html').querySelector('[itemprop="noticeDays"]').textContent
+      : source.match(/Give (\d+) calendar days/)[1]
+    const mark = document.createElement('mark')
+    mark.textContent = days
+    extract.append('Give ',mark,' calendar days of written notice.')
+  } else {
+    const media = document.createElement(file)
+    media.controls = true
+    media.preload = 'auto'
+    media.setAttribute('aria-label',file === 'audio' ? 'Two synthetic tones' : 'Silent twelve-frame counter')
+    mediaUrl = URL.createObjectURL(new Blob([original],{type}))
+    media.src = mediaUrl
+    el('media').append(media)
+    extract.textContent = file === 'audio' ? 'Two tones · 1 second' : 'Silent counter · 2 seconds'
+  }
+  el('filename').textContent = filename
+  el('size').textContent = bytes.length.toLocaleString('en') + ' native bytes'
+  const label = fileInfo[file][1]
+  const source = file === 'pdf' ? label : label + '  /  ' + (token || 'erased')
+  el('carrier').textContent = source + (file === 'document' ? '  ·  field = noticeDays' :
+    file === 'audio' || file === 'video' ? '  ·  original preview' : '')
+}
+function verdict(state,title,why,sig,hash) {
+  el('verdict').dataset.state = state
+  el('outcome').textContent = title
+  el('why').textContent = why
+  el('sig').textContent = sig
+  el('digest').textContent = hash
+}
+async function check() {
+  const epoch = ++run
+  const which = file, mode = action
+  const {proof,content,other} = fixtures[which]
+  const [type,,expected] = fileInfo[which]
+  const publicKey = await crypto.subtle.importKey('jwk',key,{name:'ECDSA',namedCurve:'P-256'},false,['verify'])
+  if (!await verify(proof,publicKey)) throw Error('Invalid base signature')
+  const m = manifest(proof)
+  const original = decode(content)
+
+  if (m.filing !== expected || m.revision !== 1 || m.assertion !== 1 || m.mediaType !== type ||
+      m.length !== original.length || m.sha256 !== await hash(original)) throw Error('Invalid base sample')
+  const bytes = original.slice()
+  let signed = proof
+  // The known ASCII fixture markers are illustrative, not a general metadata parser.
+  const find = pattern => new TextDecoder('windows-1252').decode(bytes).indexOf(pattern)
+  if (mode === 'edit') {
+    if (which === 'document' || which === 'pdf') bytes[find('60')] = 51
+    else bytes[bytes.length-21] ^= 1
+  }
+  if (mode === 'strip' && m.sourceRef) {
+    const pos = find(m.sourceRef)
+    if (pos < 0) throw Error('Missing reference')
+    bytes.fill(which === 'audio' ? 0 : 32, pos, pos+m.sourceRef.length)
+  }
+  if (mode === 'claim') {
+    const parts = proof.split('.')
+    parts[1] = encode(enc.encode(JSON.stringify({...m,filing:'F-0000'})))
+    signed = parts.join('.')
+  }
+  const name = mode === 'rename' ? 'copy.' + m.originalName.split('.').pop() : m.originalName
+  const nativeFile = new File([bytes],name,{type})
+  const actual = await hash(await nativeFile.arrayBuffer())
+  const claim = manifest(signed)
+  const sig = mode !== 'bare' && await verify(signed,publicKey)
+  const match = actual === claim.sha256 && nativeFile.size === claim.length
+  const alternate = manifest(other)
+  const second = mode === 'twice' && await verify(other,publicKey) && alternate.filing !== claim.filing &&
+    alternate.sha256 === actual && alternate.length === bytes.length && alternate.revision === 1
+  if (epoch !== run) return
+  const token = m.sourceRef && find(m.sourceRef) >= 0 ? m.sourceRef : null
+  preview(bytes,nativeFile.name,type,original,token)
+  const output = ['Measured SHA-256',actual]
+  if (mode !== 'bare') output.push('',sig ? 'Signed description' : 'Untrusted description', JSON.stringify(claim,null,2))
+  if (second) output.push('','Second signed description',JSON.stringify(alternate,null,2))
+  el('fields').textContent = output.join('\n')
+  if (mode === 'bare') {
+    verdict('review',token ? 'Source reference only' : 'No filing proof',token
+      ? 'The source ID is still in the file. An authorised lookup could use it as a clue. There is no signed filing to compare with these bytes.'
+      : 'The PDF has no built-in source ID. A private catalogue might find matching bytes, but the original case is unknown offline.',
+      'Signature absent','SHA-256 computed only')
+  } else if (!sig) {
+    verdict('fail','Reject the altered description','The filing changed to F-0000. An unchanged file cannot make that new claim trustworthy.',
+      'Signature failed',match ? 'Bytes unchanged' : 'Bytes changed')
+  } else if (!match) {
+    const detail = mode === 'strip' ? 'Blanking the native reference changed the file.' :
+      (which === 'document' || which === 'pdf') ? 'The notice period changed from 60 to 30 days.' : 'One bit in the native media changed.'
+    verdict('fail','Reject the changed file',detail+' The description still bears a valid signature, but it belongs to different bytes.',
+      'Signature valid','SHA-256 mismatch')
+  } else if (mode === 'twice') {
+    if (!second) throw Error('Second proof did not verify')
+    verdict('review','Same bytes, two valid filings',m.filing+' and '+alternate.filing+' both verify. A bare copy cannot choose the right case. Require an independently authorised filing.',
+      'Two valid signatures','Same SHA-256')
+  } else {
+    const detail = mode === 'rename' ? 'The name changed from '+m.originalName+'. The content stayed identical.' :
+      mode === 'strip' ? 'This PDF had no native reference to erase. Its signed description remains attached.' :
+      'The signed description matches the original bytes. This establishes the fixture identity only.'
+    verdict('pass','Verified · '+m.filing+' · revision '+m.revision,detail,'Signature valid','SHA-256 matches')
+  }
+}
+function refresh() {
+  for (const b of document.querySelectorAll('[data-file]')) b.setAttribute('aria-pressed',b.dataset.file === file)
+  for (const b of document.querySelectorAll('[data-case]')) b.setAttribute('aria-pressed',b.dataset.case === action)
+  el('fields').textContent = ''
+  verdict('review','Checking…','','','')
+  check().catch(() => verdict('fail','Verification unavailable','Use a current browser with Web Crypto, or run the offline Node verifier. The sample has not been accepted.','',''))
+}
+for (const b of document.querySelectorAll('[data-file]')) b.onclick = () => {file=b.dataset.file;refresh()}
+for (const b of document.querySelectorAll('[data-case]')) b.onclick = () => {action=b.dataset.case;refresh()}
+refresh()
+
+// A compact JWE for one embedded synthetic PDF. Keys exist only while the page is open.
+const freshKey = () => crypto.subtle.generateKey({name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+const protectedHeader = encode(enc.encode(JSON.stringify({alg:'dir',enc:'A256GCM'})))
+const params = iv => ({name:'AES-GCM',iv,additionalData:enc.encode(protectedHeader),tagLength:128})
+async function seal() {
+  const secret = await freshKey()
+  const iv = crypto.getRandomValues(new Uint8Array(12))
+  const clear = enc.encode(JSON.stringify({proof:internal,content:fixtures.pdf.content}))
+  const sealed = new Uint8Array(await crypto.subtle.encrypt(params(iv),secret,clear))
+  const compact = [protectedHeader,'',encode(iv),encode(sealed.slice(0,-16)),encode(sealed.slice(-16))].join('.')
+  return {secret,record:new File([compact],'example.jwe',{type:'application/jose'})}
+}
+let sealedRecord, generation = 0
+function reveal(state,title,description,detail='') {
+  el('privateResult').dataset.state = state
+  el('privateTitle').textContent = title
+  el('privateWhy').textContent = description
+  el('privateBytes').textContent = detail
+}
+async function inspectRecord(mode) {
+  const epoch = ++generation
+  for (const b of document.querySelectorAll('[data-mode]')) b.setAttribute('aria-pressed',b.dataset.mode === mode)
+  reveal('pending','Checking…','')
+  try {
+    sealedRecord ??= seal()
+    const {secret,record} = await sealedRecord
+    const compact = await record.text()
+    if (epoch !== generation) return
+    el('opaque').textContent = record.name+' · '+record.size.toLocaleString('en')+' bytes · synthetic'
+    if (mode === 'closed') {
+      reveal('closed','One encrypted file','The file exposes a technical header and its size. The PDF and its customer details are inside the ciphertext.',compact.slice(0,132)+'…')
+      return
+    }
+    const [head,wrapped,iv,cipher,tag] = compact.split('.')
+    if (head !== protectedHeader || wrapped !== '') throw Error('Unexpected profile')
+    const decryptionKey = mode === 'wrong' ? await freshKey() : secret
+    const input = new Uint8Array([...decode(cipher),...decode(tag)])
+    if (mode === 'edit') input[5] ^= 1
+    let clear
+    try { clear = await crypto.subtle.decrypt(params(decode(iv)),decryptionKey,input) }
+    catch (error) {
+      if (error.name !== 'OperationError') throw error
+      if (epoch === generation) reveal('blocked','Cannot open this copy',
+        (mode === 'edit' ? 'One byte of ciphertext changed.' : 'The example used a different key.')+' The authentication check failed. No PDF or customer fields were released.')
+      return
+    }
+    const pack = JSON.parse(dec.decode(clear))
+    const pub = await crypto.subtle.importKey('jwk',key,{name:'ECDSA',namedCurve:'P-256'},false,['verify'])
+    if (!await verify(pack.proof,pub)) throw Error('Signature mismatch')
+    const claim = manifest(pack.proof)
+    const bytes = decode(pack.content)
+    if (claim.filing !== fileInfo.pdf[2] || claim.revision !== 1 || claim.assertion !== 1 ||
+        claim.view !== 'internal-synthetic' || claim.mediaType !== 'application/pdf' ||
+        claim.length !== bytes.length || await hash(bytes) !== claim.sha256) throw Error('Record mismatch')
+    if (epoch !== generation) return
+    reveal('verified','Opened and verified · '+claim.filing+' · revision '+claim.revision,
+      'The original '+claim.length+' PDF bytes match the signed description. The customer fields came from the fictional case directory.',
+      [claim.originalName,claim.customerNumber+'   /   '+claim.accountNumber+'   /   '+claim.relationship,
+      claim.addressAtCapture+'  ·  address at capture','SHA-256  '+claim.sha256].join('\n'))
+  } catch {
+    if (epoch === generation) reveal('error','Verification unavailable','Use a current browser with Web Crypto. No record was accepted.')
+  }
+}
+for (const b of document.querySelectorAll('[data-mode]')) b.onclick = () => inspectRecord(b.dataset.mode)
+inspectRecord('closed')
+</script>
+</body>
+</html>

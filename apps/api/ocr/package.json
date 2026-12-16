@@ -1,0 +1,20 @@
+{
+  "name": "contentdesk-local-ocr",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "onnxruntime-node": "1.24.3",
+    "pdfjs-dist": "5.6.205",
+    "sharp": "0.34.5",
+    "tesseract.js": "7.0.0",
+    "wordlist-english": "1.2.1",
+    "yaml": "2.8.2"
+  },
+  "devDependencies": {
+    "pdf-lib": "1.17.1"
+  }
+}

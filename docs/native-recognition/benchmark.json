@@ -1,0 +1,4279 @@
+{
+  "modelSet": "14c58d00c7e298d14373726807f4aec3247400e48eb72a2e3c052294a92c109e",
+  "engine": "ContentDesk scan 1",
+  "pilot": false,
+  "records": [
+    {
+      "mode": "cursive",
+      "page": 5,
+      "variant": "Segoe Script",
+      "quality": "soft",
+      "rows": [
+        "update the invoice",
+        "cancel the renewal",
+        "extend the payment",
+        "verify the balance",
+        "please confirm amount",
+        ""
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "e0bbafd79189f1c46793edd8c6bd211844183b4d2b0a45963a2f423f8530845c",
+      "height": 720,
+      "fields": [
+        {
+          "value": "update the invoice",
+          "readings": {
+            "PP-OCRv6": "update the invoice",
+            "TrOCR base": "expediate the insurance"
+          },
+          "box": [
+            120,
+            20,
+            596,
+            85
+          ],
+          "agreement": false
+        },
+        {
+          "value": "cancel the renewal",
+          "readings": {
+            "PP-OCRv6": "cancel the renewal",
+            "TrOCR base": "carsced the renewal"
+          },
+          "box": [
+            77,
+            149,
+            527,
+            67
+          ],
+          "agreement": false
+        },
+        {
+          "value": "extend the payment",
+          "readings": {
+            "PP-OCRv6": "extend the payment",
+            "TrOCR base": "extended the payment"
+          },
+          "box": [
+            31,
+            263,
+            558,
+            75
+          ],
+          "agreement": false
+        },
+        {
+          "value": "verify the balance",
+          "readings": {
+            "PP-OCRv6": "verify the balance",
+            "TrOCR base": "presify the balance"
+          },
+          "box": [
+            94,
+            381,
+            515,
+            81
+          ],
+          "agreement": false
+        },
+        {
+          "value": "please confirm amount",
+          "readings": {
+            "PP-OCRv6": "please confirm amount",
+            "TrOCR base": "please confirm announcement"
+          },
+          "box": [
+            49,
+            505,
+            641,
+            75
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 6,
+      "variant": "Brush Script MT",
+      "quality": "soft",
+      "rows": [
+        "credit the refund",
+        "review the request",
+        "check the notice",
+        "hold the order",
+        "",
+        "return the deposit"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "3881f0162f4aad0c05b02529112ca0d0126ce4870945e2b3a67c538386491fea",
+      "height": 720,
+      "fields": [
+        {
+          "value": "credit the refund",
+          "readings": {
+            "PP-OCRv6": "credit the refund",
+            "TrOCR base": "credet the refined"
+          },
+          "box": [
+            47,
+            30,
+            328,
+            76
+          ],
+          "agreement": false
+        },
+        {
+          "value": "review the request",
+          "readings": {
+            "PP-OCRv6": "review the request",
+            "TrOCR base": "recentness like engagement"
+          },
+          "box": [
+            70,
+            149,
+            328,
+            73
+          ],
+          "agreement": false
+        },
+        {
+          "value": "check the notice",
+          "readings": {
+            "PP-OCRv6": "check the notice",
+            "TrOCR base": "collectable the settlers"
+          },
+          "box": [
+            40,
+            274,
+            259,
+            53
+          ],
+          "agreement": false
+        },
+        {
+          "value": "hold the order",
+          "readings": {
+            "PP-OCRv6": "hold the order",
+            "TrOCR base": "should the order ."
+          },
+          "box": [
+            105,
+            393,
+            243,
+            53
+          ],
+          "agreement": false
+        },
+        {
+          "value": "return the deposit",
+          "readings": {
+            "PP-OCRv6": "return the deposit",
+            "TrOCR base": "meetiness the disposal"
+          },
+          "box": [
+            107,
+            633,
+            319,
+            67
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 7,
+      "variant": "Lucida Handwriting",
+      "quality": "soft",
+      "rows": [
+        "send the transfer",
+        "approve the invoice",
+        "update the renewal",
+        "",
+        "cancel the payment",
+        "extend the balance"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "8eb3f852f06d1f7f1e71441f1a907a04be6a202ce0973797db87bce2e0152bb2",
+      "height": 720,
+      "fields": [
+        {
+          "value": "send the transfer",
+          "readings": {
+            "PP-OCRv6": "send the transfer",
+            "TrOCR base": "send the transfer"
+          },
+          "box": [
+            30,
+            20,
+            526,
+            85
+          ],
+          "agreement": true
+        },
+        {
+          "value": "approve the invoice",
+          "readings": {
+            "PP-OCRv6": "approve the invoice",
+            "TrOCR base": "approgressive thriscoce"
+          },
+          "box": [
+            65,
+            136,
+            661,
+            95
+          ],
+          "agreement": false
+        },
+        {
+          "value": "update the renewal",
+          "readings": {
+            "PP-OCRv6": "update the renewal",
+            "TrOCR base": "update the renewal"
+          },
+          "box": [
+            32,
+            257,
+            630,
+            93
+          ],
+          "agreement": true
+        },
+        {
+          "value": "cancel the payment",
+          "readings": {
+            "PP-OCRv6": "cancel the payment",
+            "TrOCR base": "carnell the payment"
+          },
+          "box": [
+            56,
+            499,
+            588,
+            86
+          ],
+          "agreement": false
+        },
+        {
+          "value": "extend the balance",
+          "readings": {
+            "PP-OCRv6": "extend the balance",
+            "TrOCR base": "extempt the balance"
+          },
+          "box": [
+            109,
+            615,
+            634,
+            79
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 8,
+      "variant": "Freestyle Script",
+      "quality": "soft",
+      "rows": [
+        "verify the amount",
+        "please confirm refund",
+        "",
+        "credit the request",
+        "review the notice",
+        "check the order"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "912ec7df021e36db88a1fd5a691a92e1bc1a59318e048a649d9f994103cc9cfc",
+      "height": 720,
+      "fields": [
+        {
+          "value": "verify the amount",
+          "readings": {
+            "PP-OCRv6": "verify the amount",
+            "TrOCR base": "exempology the assessment"
+          },
+          "box": [
+            28,
+            30,
+            272,
+            74
+          ],
+          "agreement": false
+        },
+        {
+          "value": "please confirm refund",
+          "readings": {
+            "PP-OCRv6": "please confirm refund",
+            "TrOCR base": "spokescence a confirm trafficked"
+          },
+          "box": [
+            89,
+            149,
+            335,
+            74
+          ],
+          "agreement": false
+        },
+        {
+          "value": "credit the request",
+          "readings": {
+            "PP-OCRv6": "credit the request",
+            "TrOCR base": "ex credit the request"
+          },
+          "box": [
+            41,
+            394,
+            266,
+            67
+          ],
+          "agreement": false
+        },
+        {
+          "value": "review the notice",
+          "readings": {
+            "PP-OCRv6": "review the notice",
+            "TrOCR base": "services the notice"
+          },
+          "box": [
+            102,
+            516,
+            260,
+            54
+          ],
+          "agreement": false
+        },
+        {
+          "value": "check the order",
+          "readings": {
+            "PP-OCRv6": "check the order",
+            "TrOCR base": "check the order"
+          },
+          "box": [
+            63,
+            634,
+            243,
+            53
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 9,
+      "variant": "Segoe Script",
+      "quality": "clean",
+      "rows": [
+        "hold the deposit",
+        "",
+        "return the transfer",
+        "send the invoice",
+        "approve the renewal",
+        "update the payment"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "c31483e756f0eb09c4fb0934e1a78906e15105c86e72332d2b64616c8ab21917",
+      "height": 720,
+      "fields": [
+        {
+          "value": "hold the deposit",
+          "readings": {
+            "PP-OCRv6": "hold the deposit",
+            "TrOCR base": "hold the deposit"
+          },
+          "box": [
+            90,
+            23,
+            488,
+            81
+          ],
+          "agreement": true
+        },
+        {
+          "value": "return the transfer",
+          "readings": {
+            "PP-OCRv6": "return the transfer",
+            "TrOCR base": "return the transfer"
+          },
+          "box": [
+            111,
+            259,
+            593,
+            86
+          ],
+          "agreement": true
+        },
+        {
+          "value": "send the invoice",
+          "readings": {
+            "PP-OCRv6": "send the invoice",
+            "TrOCR base": "send the invoice"
+          },
+          "box": [
+            89,
+            380,
+            520,
+            74
+          ],
+          "agreement": true
+        },
+        {
+          "value": "approve the renewal",
+          "readings": {
+            "PP-OCRv6": "approve the renewal",
+            "TrOCR base": "appprovise the renewal"
+          },
+          "box": [
+            113,
+            500,
+            636,
+            85
+          ],
+          "agreement": false
+        },
+        {
+          "value": "update the payment",
+          "readings": {
+            "PP-OCRv6": "update the payment",
+            "TrOCR base": "suppolate the payment"
+          },
+          "box": [
+            43,
+            623,
+            596,
+            81
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 10,
+      "variant": "Brush Script MT",
+      "quality": "clean",
+      "rows": [
+        "",
+        "cancel the balance",
+        "extend the amount",
+        "verify the refund",
+        "please confirm request",
+        "credit the notice"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "340638430138973c2620eb6fb2ae51145f5205876441add0268172d4546b96f4",
+      "height": 720,
+      "fields": [
+        {
+          "value": "cancel the balance",
+          "readings": {
+            "PP-OCRv6": "cancel the balance",
+            "TrOCR base": "cancel the balance"
+          },
+          "box": [
+            72,
+            152,
+            341,
+            55
+          ],
+          "agreement": true
+        },
+        {
+          "value": "extend the amount",
+          "readings": {
+            "PP-OCRv6": "extend the amount",
+            "TrOCR base": "extend the amount"
+          },
+          "box": [
+            54,
+            276,
+            301,
+            49
+          ],
+          "agreement": true
+        },
+        {
+          "value": "verify the refund",
+          "readings": {
+            "PP-OCRv6": "verify the refund",
+            "TrOCR base": "overrify the refused"
+          },
+          "box": [
+            68,
+            393,
+            294,
+            67
+          ],
+          "agreement": false
+        },
+        {
+          "value": "please confirm request",
+          "readings": {
+            "PP-OCRv6": "please confirm request",
+            "TrOCR base": "please confirm request"
+          },
+          "box": [
+            50,
+            517,
+            376,
+            61
+          ],
+          "agreement": true
+        },
+        {
+          "value": "credit the notice",
+          "readings": {
+            "PP-OCRv6": "credit the notice",
+            "TrOCR base": "credit the notice"
+          },
+          "box": [
+            115,
+            634,
+            277,
+            53
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 11,
+      "variant": "Lucida Handwriting",
+      "quality": "clean",
+      "rows": [
+        "review the order",
+        "check the deposit",
+        "hold the transfer",
+        "return the invoice",
+        "send the renewal",
+        ""
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "dcee594a87b6c762d97c9d1708f32882117247b6b36c90b9ae2f55bd5cd286c2",
+      "height": 720,
+      "fields": [
+        {
+          "value": "review the order",
+          "readings": {
+            "PP-OCRv6": "review the order",
+            "TrOCR base": "review the order"
+          },
+          "box": [
+            106,
+            21,
+            505,
+            68
+          ],
+          "agreement": true
+        },
+        {
+          "value": "check the deposit",
+          "readings": {
+            "PP-OCRv6": "check the deposit",
+            "TrOCR base": "check the deposit"
+          },
+          "box": [
+            85,
+            134,
+            572,
+            95
+          ],
+          "agreement": true
+        },
+        {
+          "value": "hold the transfer",
+          "readings": {
+            "PP-OCRv6": "hold the transfer",
+            "TrOCR base": "hold the transfer"
+          },
+          "box": [
+            109,
+            256,
+            545,
+            85
+          ],
+          "agreement": true
+        },
+        {
+          "value": "return the invoice",
+          "readings": {
+            "PP-OCRv6": "return the invoice",
+            "TrOCR base": "return the invoice"
+          },
+          "box": [
+            109,
+            378,
+            593,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "send the renewal",
+          "readings": {
+            "PP-OCRv6": "send the renewal",
+            "TrOCR base": "send the renewal"
+          },
+          "box": [
+            94,
+            503,
+            529,
+            69
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 12,
+      "variant": "Freestyle Script",
+      "quality": "clean",
+      "rows": [
+        "approve the payment",
+        "update the balance",
+        "cancel the amount",
+        "extend the refund",
+        "",
+        "verify the request"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "ebca38804dfb970977aa787261ec7237b9cfbc3d8cf78edea0b83de3bb412a90",
+      "height": 720,
+      "fields": [
+        {
+          "value": "approve the payment",
+          "readings": {
+            "PP-OCRv6": "approve the payment",
+            "TrOCR base": "approreve the payment"
+          },
+          "box": [
+            92,
+            33,
+            306,
+            69
+          ],
+          "agreement": false
+        },
+        {
+          "value": "update the balance",
+          "readings": {
+            "PP-OCRv6": "update the balance",
+            "TrOCR base": "update the balance"
+          },
+          "box": [
+            28,
+            150,
+            283,
+            73
+          ],
+          "agreement": true
+        },
+        {
+          "value": "cancel the amount",
+          "readings": {
+            "PP-OCRv6": "cancel the amount",
+            "TrOCR base": "cancel the amount"
+          },
+          "box": [
+            72,
+            275,
+            249,
+            50
+          ],
+          "agreement": true
+        },
+        {
+          "value": "extend the refund",
+          "readings": {
+            "PP-OCRv6": "extend the refund",
+            "TrOCR base": "extend the refund"
+          },
+          "box": [
+            103,
+            393,
+            264,
+            67
+          ],
+          "agreement": true
+        },
+        {
+          "value": "verify the request",
+          "readings": {
+            "PP-OCRv6": "verify the request",
+            "TrOCR base": "overrify the request"
+          },
+          "box": [
+            99,
+            631,
+            276,
+            72
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 13,
+      "variant": "Segoe Script",
+      "quality": "soft",
+      "rows": [
+        "please confirm notice",
+        "credit the order",
+        "review the deposit",
+        "",
+        "check the transfer",
+        "hold the invoice"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "5883c98fbaa803d11df86aea7fc74425b45b8b4e323ef66f62f5b25db3abd78e",
+      "height": 720,
+      "fields": [
+        {
+          "value": "please confirm notice",
+          "readings": {
+            "PP-OCRv6": "please confirm notice",
+            "TrOCR base": "please conformance"
+          },
+          "box": [
+            52,
+            21,
+            616,
+            82
+          ],
+          "agreement": false
+        },
+        {
+          "value": "credit the order",
+          "readings": {
+            "PP-OCRv6": "credit the order",
+            "TrOCR base": "credit the order"
+          },
+          "box": [
+            117,
+            148,
+            451,
+            67
+          ],
+          "agreement": true
+        },
+        {
+          "value": "review the deposit",
+          "readings": {
+            "PP-OCRv6": "review the deposit",
+            "TrOCR base": "reviews the deposit"
+          },
+          "box": [
+            49,
+            263,
+            548,
+            82
+          ],
+          "agreement": false
+        },
+        {
+          "value": "check the transfer",
+          "readings": {
+            "PP-OCRv6": "check the transfer",
+            "TrOCR base": "check the transfer"
+          },
+          "box": [
+            34,
+            497,
+            567,
+            91
+          ],
+          "agreement": true
+        },
+        {
+          "value": "hold the invoice",
+          "readings": {
+            "PP-OCRv6": "hold the invoice",
+            "TrOCR base": "hold the invoice"
+          },
+          "box": [
+            119,
+            621,
+            513,
+            72
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 14,
+      "variant": "Brush Script MT",
+      "quality": "soft",
+      "rows": [
+        "return the renewal",
+        "send the payment",
+        "",
+        "approve the balance",
+        "update the amount",
+        "cancel the refund"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "bfedb7f546158a488652514ebc25888abcc16625311b68a8c0d43c70e839511f",
+      "height": 720,
+      "fields": [
+        {
+          "value": "return the renewal",
+          "readings": {
+            "PP-OCRv6": "return the renewal",
+            "TrOCR base": "meetresses that never reached"
+          },
+          "box": [
+            39,
+            34,
+            312,
+            53
+          ],
+          "agreement": false
+        },
+        {
+          "value": "send the payment",
+          "readings": {
+            "PP-OCRv6": "send the payment",
+            "TrOCR base": "succeeded to the peeragement"
+          },
+          "box": [
+            88,
+            153,
+            298,
+            61
+          ],
+          "agreement": false
+        },
+        {
+          "value": "approve the balance",
+          "readings": {
+            "PP-OCRv6": "approve the balance",
+            "TrOCR base": "appearance the balance"
+          },
+          "box": [
+            34,
+            390,
+            352,
+            67
+          ],
+          "agreement": false
+        },
+        {
+          "value": "update the amount",
+          "readings": {
+            "PP-OCRv6": "update the amount",
+            "TrOCR base": "suppledable the assessment"
+          },
+          "box": [
+            71,
+            512,
+            344,
+            66
+          ],
+          "agreement": false
+        },
+        {
+          "value": "cancel the refund",
+          "readings": {
+            "PP-OCRv6": "cancel the refund",
+            "TrOCR base": "creasseed the reefwood"
+          },
+          "box": [
+            38,
+            635,
+            294,
+            68
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 15,
+      "variant": "Lucida Handwriting",
+      "quality": "soft",
+      "rows": [
+        "extend the request",
+        "",
+        "verify the notice",
+        "please confirm order",
+        "credit the deposit",
+        "review the transfer"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "3f53ce0836db54bab4ad9716445efe2f73f6a94503f324498ce083df246c6197",
+      "height": 720,
+      "fields": [
+        {
+          "value": "extend the request",
+          "readings": {
+            "PP-OCRv6": "extend the request",
+            "TrOCR base": "extend the request"
+          },
+          "box": [
+            49,
+            16,
+            559,
+            86
+          ],
+          "agreement": true
+        },
+        {
+          "value": "verify the notice",
+          "readings": {
+            "PP-OCRv6": "verify the notice",
+            "TrOCR base": "serrify the notice"
+          },
+          "box": [
+            74,
+            259,
+            504,
+            88
+          ],
+          "agreement": false
+        },
+        {
+          "value": "please confirm order",
+          "readings": {
+            "PP-OCRv6": "please confirm order",
+            "TrOCR base": "please confirm order"
+          },
+          "box": [
+            104,
+            370,
+            701,
+            101
+          ],
+          "agreement": true
+        },
+        {
+          "value": "credit the deposit",
+          "readings": {
+            "PP-OCRv6": "credit the deposit",
+            "TrOCR base": "creditist the deposit"
+          },
+          "box": [
+            119,
+            501,
+            524,
+            87
+          ],
+          "agreement": false
+        },
+        {
+          "value": "review the transfer",
+          "readings": {
+            "PP-OCRv6": "review the transfer",
+            "TrOCR base": "review the transfer"
+          },
+          "box": [
+            113,
+            619,
+            583,
+            82
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 16,
+      "variant": "Freestyle Script",
+      "quality": "soft",
+      "rows": [
+        "",
+        "check the invoice",
+        "hold the renewal",
+        "return the payment",
+        "send the balance",
+        "approve the amount"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "3ec7a851d18f99b3bafa332d858d2b28a1fa3fe777718a3a73529266f34cebe0",
+      "height": 720,
+      "fields": [
+        {
+          "value": "check the invoice",
+          "readings": {
+            "PP-OCRv6": "check the invoice",
+            "TrOCR base": "check the invasive"
+          },
+          "box": [
+            113,
+            149,
+            269,
+            56
+          ],
+          "agreement": false
+        },
+        {
+          "value": "hold the renewal",
+          "readings": {
+            "PP-OCRv6": "hold the renewal",
+            "TrOCR base": "health the renewal"
+          },
+          "box": [
+            99,
+            274,
+            248,
+            54
+          ],
+          "agreement": false
+        },
+        {
+          "value": "return the payment",
+          "readings": {
+            "PP-OCRv6": "return the payment",
+            "TrOCR base": "# require the engagement"
+          },
+          "box": [
+            107,
+            394,
+            281,
+            67
+          ],
+          "agreement": false
+        },
+        {
+          "value": "send the balance",
+          "readings": {
+            "PP-OCRv6": "send the balance",
+            "TrOCR base": "second the balance ."
+          },
+          "box": [
+            41,
+            514,
+            245,
+            55
+          ],
+          "agreement": false
+        },
+        {
+          "value": "approve the amount",
+          "readings": {
+            "PP-OCRv6": "approve the amount",
+            "TrOCR base": "suppearance the assessment"
+          },
+          "box": [
+            32,
+            632,
+            277,
+            69
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 17,
+      "variant": "Segoe Script",
+      "quality": "clean",
+      "rows": [
+        "update the refund",
+        "cancel the request",
+        "extend the notice",
+        "verify the order",
+        "please confirm deposit",
+        ""
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "24841f016a8ba03922e8244268da4ebe9ad13d8b0db8e8cd7651c0e3ccbb74c1",
+      "height": 720,
+      "fields": [
+        {
+          "value": "update the refund",
+          "readings": {
+            "PP-OCRv6": "update the refund",
+            "TrOCR base": "upolate the refund"
+          },
+          "box": [
+            114,
+            27,
+            519,
+            76
+          ],
+          "agreement": false
+        },
+        {
+          "value": "cancel the request",
+          "readings": {
+            "PP-OCRv6": "cancel the request",
+            "TrOCR base": "cancel the request"
+          },
+          "box": [
+            44,
+            144,
+            497,
+            74
+          ],
+          "agreement": true
+        },
+        {
+          "value": "extend the notice",
+          "readings": {
+            "PP-OCRv6": "extend the notice",
+            "TrOCR base": "extempt the notice"
+          },
+          "box": [
+            102,
+            265,
+            500,
+            68
+          ],
+          "agreement": false
+        },
+        {
+          "value": "verify the order",
+          "readings": {
+            "PP-OCRv6": "verify the order",
+            "TrOCR base": "verrify the order"
+          },
+          "box": [
+            113,
+            385,
+            442,
+            76
+          ],
+          "agreement": false
+        },
+        {
+          "value": "please confirm deposit",
+          "readings": {
+            "PP-OCRv6": "please confirm deposit",
+            "TrOCR base": "please confirm deposit"
+          },
+          "box": [
+            72,
+            502,
+            663,
+            81
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 18,
+      "variant": "Brush Script MT",
+      "quality": "clean",
+      "rows": [
+        "credit the transfer",
+        "review the invoice",
+        "check the renewal",
+        "hold the payment",
+        "",
+        "return the balance"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "de0976deb44663aabd2e5fa2dccf0452f3626cae45ea9028aed35aaccc6284a7",
+      "height": 720,
+      "fields": [
+        {
+          "value": "credit the transfer",
+          "readings": {
+            "PP-OCRv6": "credit the transfer",
+            "TrOCR base": "credits the transfer"
+          },
+          "box": [
+            105,
+            30,
+            333,
+            72
+          ],
+          "agreement": false
+        },
+        {
+          "value": "review the invoice",
+          "readings": {
+            "PP-OCRv6": "review the invoice",
+            "TrOCR base": "review the invoice"
+          },
+          "box": [
+            77,
+            152,
+            327,
+            55
+          ],
+          "agreement": true
+        },
+        {
+          "value": "check the renewal",
+          "readings": {
+            "PP-OCRv6": "check the renewal",
+            "TrOCR base": "check the renewal"
+          },
+          "box": [
+            123,
+            273,
+            315,
+            54
+          ],
+          "agreement": true
+        },
+        {
+          "value": "hold the payment",
+          "readings": {
+            "PP-OCRv6": "hold the payment",
+            "TrOCR base": "hold the payment"
+          },
+          "box": [
+            61,
+            392,
+            314,
+            68
+          ],
+          "agreement": true
+        },
+        {
+          "value": "return the balance",
+          "readings": {
+            "PP-OCRv6": "return the balance",
+            "TrOCR base": "returns the balance"
+          },
+          "box": [
+            51,
+            637,
+            299,
+            49
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 19,
+      "variant": "Lucida Handwriting",
+      "quality": "clean",
+      "rows": [
+        "send the amount",
+        "approve the refund",
+        "update the request",
+        "",
+        "cancel the notice",
+        "extend the order"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "96e49f239f95ebb38500adad003781a4ed6169285b5522b8b3d6790474c51021",
+      "height": 720,
+      "fields": [
+        {
+          "value": "send the amount",
+          "readings": {
+            "PP-OCRv6": "send the amount",
+            "TrOCR base": "send the amount"
+          },
+          "box": [
+            93,
+            15,
+            583,
+            79
+          ],
+          "agreement": true
+        },
+        {
+          "value": "approve the refund",
+          "readings": {
+            "PP-OCRv6": "approve the refund",
+            "TrOCR base": "approgressive refunds ."
+          },
+          "box": [
+            94,
+            130,
+            649,
+            101
+          ],
+          "agreement": false
+        },
+        {
+          "value": "update the request",
+          "readings": {
+            "PP-OCRv6": "update the request",
+            "TrOCR base": "update the request"
+          },
+          "box": [
+            35,
+            254,
+            609,
+            95
+          ],
+          "agreement": true
+        },
+        {
+          "value": "cancel the notice",
+          "readings": {
+            "PP-OCRv6": "cancel the notice",
+            "TrOCR base": "cancel the notice"
+          },
+          "box": [
+            86,
+            498,
+            554,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "extend the order",
+          "readings": {
+            "PP-OCRv6": "extend the order",
+            "TrOCR base": "extempt the order"
+          },
+          "box": [
+            63,
+            614,
+            564,
+            80
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "cursive",
+      "page": 20,
+      "variant": "Freestyle Script",
+      "quality": "clean",
+      "rows": [
+        "verify the deposit",
+        "please confirm transfer",
+        "",
+        "credit the invoice",
+        "review the renewal",
+        "check the payment"
+      ],
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "8d6eb1805e28c2b58c341fc9433c76e1af8e11ba644d5dde299612fed7dccb6c",
+      "height": 720,
+      "fields": [
+        {
+          "value": "verify the deposit",
+          "readings": {
+            "PP-OCRv6": "verify the deposit",
+            "TrOCR base": "verrify the deposit"
+          },
+          "box": [
+            73,
+            33,
+            263,
+            68
+          ],
+          "agreement": false
+        },
+        {
+          "value": "please confirm transfer",
+          "readings": {
+            "PP-OCRv6": "please confirm transfer",
+            "TrOCR base": "please confirm transfer"
+          },
+          "box": [
+            74,
+            150,
+            364,
+            73
+          ],
+          "agreement": true
+        },
+        {
+          "value": "credit the invoice",
+          "readings": {
+            "PP-OCRv6": "credit the invoice",
+            "TrOCR base": "credits the invasive"
+          },
+          "box": [
+            74,
+            393,
+            264,
+            54
+          ],
+          "agreement": false
+        },
+        {
+          "value": "review the renewal",
+          "readings": {
+            "PP-OCRv6": "review the renewal",
+            "TrOCR base": "review the renewal"
+          },
+          "box": [
+            54,
+            509,
+            310,
+            56
+          ],
+          "agreement": true
+        },
+        {
+          "value": "check the payment",
+          "readings": {
+            "PP-OCRv6": "check the payment",
+            "TrOCR base": "check the payment"
+          },
+          "box": [
+            100,
+            627,
+            303,
+            75
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 5,
+      "variant": "pen",
+      "quality": "soft",
+      "rows": [
+        "21143",
+        "32593",
+        "44557",
+        "57035",
+        "70027",
+        ""
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "2a762ed20fc4f5e9c333e5017af3379ddae2502e820aaf22199752692c7ab84f",
+      "height": 720,
+      "fields": [
+        {
+          "value": "21143",
+          "readings": {
+            "PP-OCRv6": "21143",
+            "MNIST CNN": "21143"
+          },
+          "box": [
+            73,
+            21,
+            224,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "32593",
+          "readings": {
+            "PP-OCRv6": "32593",
+            "MNIST CNN": "32593"
+          },
+          "box": [
+            45,
+            142,
+            219,
+            68
+          ],
+          "agreement": true
+        },
+        {
+          "value": "44557",
+          "readings": {
+            "PP-OCRv6": "44557",
+            "MNIST CNN": "44557"
+          },
+          "box": [
+            98,
+            261,
+            222,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "57035",
+          "readings": {
+            "PP-OCRv6": "57035",
+            "MNIST CNN": "57035"
+          },
+          "box": [
+            62,
+            381,
+            222,
+            69
+          ],
+          "agreement": true
+        },
+        {
+          "value": "70027",
+          "readings": {
+            "PP-OCRv6": "70027",
+            "MNIST CNN": "70027"
+          },
+          "box": [
+            93,
+            502,
+            218,
+            66
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 6,
+      "variant": "boxed pen",
+      "quality": "soft",
+      "rows": [
+        "83533",
+        "97553",
+        "12087",
+        "27135",
+        "",
+        "42697"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "f628922fe5c2ea4fcf4fad6861d9fd926a2b6ba04c07f579af0c88fb622d016d",
+      "height": 720,
+      "fields": [
+        {
+          "value": "83533",
+          "readings": {
+            "PP-OCRv6": "83533",
+            "MNIST CNN": "83533"
+          },
+          "box": [
+            91,
+            19,
+            265,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "97553",
+          "readings": {
+            "PP-OCRv6": "97553",
+            "MNIST CNN": "97553"
+          },
+          "box": [
+            46,
+            139,
+            265,
+            74
+          ],
+          "agreement": true
+        },
+        {
+          "value": "12087",
+          "readings": {
+            "PP-OCRv6": "12087",
+            "MNIST CNN": "12087"
+          },
+          "box": [
+            91,
+            260,
+            262,
+            74
+          ],
+          "agreement": true
+        },
+        {
+          "value": "27135",
+          "readings": {
+            "PP-OCRv6": "27135",
+            "MNIST CNN": "27135"
+          },
+          "box": [
+            59,
+            379,
+            273,
+            74
+          ],
+          "agreement": true
+        },
+        {
+          "value": "42697",
+          "readings": {
+            "PP-OCRv6": "42697",
+            "MNIST CNN": "42697"
+          },
+          "box": [
+            73,
+            619,
+            271,
+            69
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 7,
+      "variant": "Ink Free",
+      "quality": "soft",
+      "rows": [
+        "58773",
+        "75363",
+        "92467",
+        "",
+        "10085",
+        "28217"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "0640290c3971279ec01a9e555a4f747347f3636176cabab94e66ecbeb2552d4c",
+      "height": 720,
+      "fields": [
+        {
+          "value": "58773",
+          "readings": {
+            "PP-OCRv6": "58773",
+            "MNIST CNN": "58773"
+          },
+          "box": [
+            47,
+            23,
+            271,
+            73
+          ],
+          "agreement": true
+        },
+        {
+          "value": "75363",
+          "readings": {
+            "PP-OCRv6": "75363",
+            "MNIST CNN": "75363"
+          },
+          "box": [
+            69,
+            145,
+            271,
+            75
+          ],
+          "agreement": true
+        },
+        {
+          "value": "92467",
+          "readings": {
+            "PP-OCRv6": "92467",
+            "MNIST CNN": "92467"
+          },
+          "box": [
+            111,
+            263,
+            266,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "10085",
+          "readings": {
+            "PP-OCRv6": "1 0 0 85",
+            "MNIST CNN": "10085"
+          },
+          "box": [
+            44,
+            505,
+            267,
+            72
+          ],
+          "agreement": false
+        },
+        {
+          "value": "28217",
+          "readings": {
+            "PP-OCRv6": "28217",
+            "MNIST CNN": "28217"
+          },
+          "box": [
+            107,
+            624,
+            263,
+            74
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 8,
+      "variant": "Bradley Hand ITC",
+      "quality": "soft",
+      "rows": [
+        "46863",
+        "66023",
+        "",
+        "85697",
+        "05885",
+        "26587"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "12653bd2ef7f9ce8deeffe8d1db6576619f48024490b9f8a63df94c3e67c8bf0",
+      "height": 720,
+      "fields": [
+        {
+          "value": "46863",
+          "readings": {
+            "PP-OCRv6": "46863",
+            "MNIST CNN": "46863"
+          },
+          "box": [
+            105,
+            34,
+            262,
+            55
+          ],
+          "agreement": true
+        },
+        {
+          "value": "66023",
+          "readings": {
+            "PP-OCRv6": "66023",
+            "MNIST CNN": "66023"
+          },
+          "box": [
+            34,
+            155,
+            261,
+            53
+          ],
+          "agreement": true
+        },
+        {
+          "value": "85697",
+          "readings": {
+            "PP-OCRv6": "85697",
+            "MNIST CNN": "85697"
+          },
+          "box": [
+            117,
+            390,
+            275,
+            81
+          ],
+          "agreement": true
+        },
+        {
+          "value": "05885",
+          "readings": {
+            "PP-OCRv6": "0 5 8 8 5",
+            "MNIST CNN": "05885"
+          },
+          "box": [
+            80,
+            514,
+            268,
+            55
+          ],
+          "agreement": false
+        },
+        {
+          "value": "26587",
+          "readings": {
+            "PP-OCRv6": "26587",
+            "MNIST CNN": "26587"
+          },
+          "box": [
+            86,
+            634,
+            273,
+            69
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 9,
+      "variant": "pen",
+      "quality": "clean",
+      "rows": [
+        "47803",
+        "",
+        "69533",
+        "91777",
+        "14535",
+        "37807"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "5b0cd9e91106462409a9018945db3584a4b0a65c4908ab8003e614ecb59d2fc7",
+      "height": 720,
+      "fields": [
+        {
+          "value": "47803",
+          "readings": {
+            "PP-OCRv6": "47803",
+            "MNIST CNN": "47803"
+          },
+          "box": [
+            46,
+            22,
+            218,
+            69
+          ],
+          "agreement": true
+        },
+        {
+          "value": "69533",
+          "readings": {
+            "PP-OCRv6": "69533",
+            "MNIST CNN": "69533"
+          },
+          "box": [
+            69,
+            261,
+            217,
+            68
+          ],
+          "agreement": true
+        },
+        {
+          "value": "91777",
+          "readings": {
+            "PP-OCRv6": "91777",
+            "MNIST CNN": "91777"
+          },
+          "box": [
+            108,
+            380,
+            221,
+            74
+          ],
+          "agreement": true
+        },
+        {
+          "value": "14535",
+          "readings": {
+            "PP-OCRv6": "14535",
+            "MNIST CNN": "14535"
+          },
+          "box": [
+            54,
+            503,
+            211,
+            69
+          ],
+          "agreement": true
+        },
+        {
+          "value": "37807",
+          "readings": {
+            "PP-OCRv6": "37807",
+            "MNIST CNN": "37807"
+          },
+          "box": [
+            111,
+            624,
+            217,
+            68
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 10,
+      "variant": "boxed pen",
+      "quality": "clean",
+      "rows": [
+        "",
+        "61593",
+        "85893",
+        "10707",
+        "36035",
+        "61877"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "0f73d7b981b96705b14a8a044751a6366a273028b2df4364808b2003cd15899a",
+      "height": 720,
+      "fields": [
+        {
+          "value": "61593",
+          "readings": {
+            "PP-OCRv6": "61593",
+            "MNIST CNN": "61593"
+          },
+          "box": [
+            40,
+            126,
+            304,
+            99
+          ],
+          "agreement": true
+        },
+        {
+          "value": "85893",
+          "readings": {
+            "PP-OCRv6": "85893",
+            "MNIST CNN": "85893"
+          },
+          "box": [
+            35,
+            246,
+            304,
+            99
+          ],
+          "agreement": true
+        },
+        {
+          "value": "10707",
+          "readings": {
+            "PP-OCRv6": "10707",
+            "MNIST CNN": "10707"
+          },
+          "box": [
+            65,
+            366,
+            304,
+            99
+          ],
+          "agreement": true
+        },
+        {
+          "value": "36035",
+          "readings": {
+            "PP-OCRv6": "36035",
+            "MNIST CNN": "36035"
+          },
+          "box": [
+            64,
+            486,
+            304,
+            99
+          ],
+          "agreement": true
+        },
+        {
+          "value": "61877",
+          "readings": {
+            "PP-OCRv6": "61877",
+            "MNIST CNN": "61877"
+          },
+          "box": [
+            84,
+            606,
+            304,
+            99
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 11,
+      "variant": "Ink Free",
+      "quality": "clean",
+      "rows": [
+        "88233",
+        "15103",
+        "42487",
+        "70385",
+        "98797",
+        ""
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "57e1fd297e1e6566d6ff388d76890fb369fcfb805b04d8ff499fcb0ee9155c9e",
+      "height": 720,
+      "fields": [
+        {
+          "value": "88233",
+          "readings": {
+            "PP-OCRv6": "88233",
+            "MNIST CNN": "88233"
+          },
+          "box": [
+            93,
+            24,
+            271,
+            73
+          ],
+          "agreement": true
+        },
+        {
+          "value": "15103",
+          "readings": {
+            "PP-OCRv6": "15103",
+            "MNIST CNN": "15103"
+          },
+          "box": [
+            37,
+            146,
+            272,
+            69
+          ],
+          "agreement": true
+        },
+        {
+          "value": "42487",
+          "readings": {
+            "PP-OCRv6": "42487",
+            "MNIST CNN": "42487"
+          },
+          "box": [
+            105,
+            265,
+            264,
+            69
+          ],
+          "agreement": true
+        },
+        {
+          "value": "70385",
+          "readings": {
+            "PP-OCRv6": "70385",
+            "MNIST CNN": "70385"
+          },
+          "box": [
+            62,
+            385,
+            264,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "98797",
+          "readings": {
+            "PP-OCRv6": "98797",
+            "MNIST CNN": "98797"
+          },
+          "box": [
+            39,
+            506,
+            263,
+            69
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 12,
+      "variant": "Bradley Hand ITC",
+      "quality": "clean",
+      "rows": [
+        "27723",
+        "57163",
+        "87117",
+        "17585",
+        "",
+        "48567"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "91050807c1ee1d0f41158b8890f0183c513925360dd8df42d0a6c321554d2b55",
+      "height": 720,
+      "fields": [
+        {
+          "value": "27723",
+          "readings": {
+            "PP-OCRv6": "27723",
+            "MNIST CNN": "27723"
+          },
+          "box": [
+            64,
+            34,
+            265,
+            66
+          ],
+          "agreement": true
+        },
+        {
+          "value": "57163",
+          "readings": {
+            "PP-OCRv6": "57163",
+            "MNIST CNN": "57163"
+          },
+          "box": [
+            32,
+            154,
+            266,
+            66
+          ],
+          "agreement": true
+        },
+        {
+          "value": "87117",
+          "readings": {
+            "PP-OCRv6": "87117",
+            "MNIST CNN": "87117"
+          },
+          "box": [
+            40,
+            273,
+            271,
+            68
+          ],
+          "agreement": true
+        },
+        {
+          "value": "17585",
+          "readings": {
+            "PP-OCRv6": "17585",
+            "MNIST CNN": ""
+          },
+          "box": [
+            105,
+            392,
+            271,
+            68
+          ],
+          "agreement": false
+        },
+        {
+          "value": "48567",
+          "readings": {
+            "PP-OCRv6": "48567",
+            "MNIST CNN": ""
+          },
+          "box": [
+            44,
+            632,
+            272,
+            68
+          ],
+          "agreement": false
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 13,
+      "variant": "pen",
+      "quality": "soft",
+      "rows": [
+        "80063",
+        "12073",
+        "44597",
+        "",
+        "77635",
+        "11187"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "5e676063c911087dbdcbde9790bf8f2d6f11bd3b8c3ee9a48926297ba4e456ba",
+      "height": 720,
+      "fields": [
+        {
+          "value": "80063",
+          "readings": {
+            "PP-OCRv6": "80063",
+            "MNIST CNN": "80063"
+          },
+          "box": [
+            50,
+            22,
+            216,
+            69
+          ],
+          "agreement": true
+        },
+        {
+          "value": "12073",
+          "readings": {
+            "PP-OCRv6": "12073",
+            "MNIST CNN": "12073"
+          },
+          "box": [
+            91,
+            142,
+            212,
+            67
+          ],
+          "agreement": true
+        },
+        {
+          "value": "44597",
+          "readings": {
+            "PP-OCRv6": "44597",
+            "MNIST CNN": "44597"
+          },
+          "box": [
+            60,
+            259,
+            223,
+            73
+          ],
+          "agreement": true
+        },
+        {
+          "value": "77635",
+          "readings": {
+            "PP-OCRv6": "77635",
+            "MNIST CNN": "77635"
+          },
+          "box": [
+            103,
+            499,
+            224,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "11187",
+          "readings": {
+            "PP-OCRv6": "11187",
+            "MNIST CNN": "11187"
+          },
+          "box": [
+            49,
+            621,
+            218,
+            67
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 14,
+      "variant": "boxed pen",
+      "quality": "soft",
+      "rows": [
+        "45253",
+        "79833",
+        "",
+        "14927",
+        "50535",
+        "86657"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "d0e88f0a434b946e83361f7812d2e333eb239cb694d4f7e9d3d9ae39ff1ba00f",
+      "height": 720,
+      "fields": [
+        {
+          "value": "45253",
+          "readings": {
+            "PP-OCRv6": "45253",
+            "MNIST CNN": "45253"
+          },
+          "box": [
+            107,
+            21,
+            265,
+            67
+          ],
+          "agreement": true
+        },
+        {
+          "value": "79833",
+          "readings": {
+            "PP-OCRv6": "79833",
+            "MNIST CNN": "79833"
+          },
+          "box": [
+            99,
+            141,
+            268,
+            69
+          ],
+          "agreement": true
+        },
+        {
+          "value": "14927",
+          "readings": {
+            "PP-OCRv6": "14927",
+            "MNIST CNN": "14927"
+          },
+          "box": [
+            42,
+            380,
+            268,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "50535",
+          "readings": {
+            "PP-OCRv6": "50535",
+            "MNIST CNN": "50535"
+          },
+          "box": [
+            101,
+            500,
+            273,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "86657",
+          "readings": {
+            "PP-OCRv6": "86657",
+            "MNIST CNN": "86657"
+          },
+          "box": [
+            78,
+            621,
+            272,
+            73
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 15,
+      "variant": "Ink Free",
+      "quality": "soft",
+      "rows": [
+        "23293",
+        "",
+        "60443",
+        "98107",
+        "36285",
+        "74977"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "15bc4cba397219d7f236303368ee885720c83d7d56663db6b37d1d2f4d9db4ee",
+      "height": 720,
+      "fields": [
+        {
+          "value": "23293",
+          "readings": {
+            "PP-OCRv6": "23293",
+            "MNIST CNN": "23293"
+          },
+          "box": [
+            98,
+            24,
+            270,
+            73
+          ],
+          "agreement": true
+        },
+        {
+          "value": "60443",
+          "readings": {
+            "PP-OCRv6": "60443",
+            "MNIST CNN": "60443"
+          },
+          "box": [
+            99,
+            264,
+            270,
+            75
+          ],
+          "agreement": true
+        },
+        {
+          "value": "98107",
+          "readings": {
+            "PP-OCRv6": "981 0 7",
+            "MNIST CNN": "98107"
+          },
+          "box": [
+            82,
+            383,
+            266,
+            72
+          ],
+          "agreement": false
+        },
+        {
+          "value": "36285",
+          "readings": {
+            "PP-OCRv6": "36285",
+            "MNIST CNN": "36285"
+          },
+          "box": [
+            72,
+            504,
+            264,
+            74
+          ],
+          "agreement": true
+        },
+        {
+          "value": "74977",
+          "readings": {
+            "PP-OCRv6": "74977",
+            "MNIST CNN": "74977"
+          },
+          "box": [
+            86,
+            624,
+            266,
+            72
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 16,
+      "variant": "Bradley Hand ITC",
+      "quality": "soft",
+      "rows": [
+        "",
+        "14183",
+        "53903",
+        "94137",
+        "34885",
+        "76147"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "1128b5c9e52a7f0e0af7e133b8ad2f953ec0551da3198054a9cc0d7421403bf1",
+      "height": 720,
+      "fields": [
+        {
+          "value": "14183",
+          "readings": {
+            "PP-OCRv6": "14183",
+            "MNIST CNN": "14183"
+          },
+          "box": [
+            60,
+            156,
+            263,
+            54
+          ],
+          "agreement": true
+        },
+        {
+          "value": "53903",
+          "readings": {
+            "PP-OCRv6": "53903",
+            "MNIST CNN": "53903"
+          },
+          "box": [
+            59,
+            269,
+            272,
+            80
+          ],
+          "agreement": true
+        },
+        {
+          "value": "94137",
+          "readings": {
+            "PP-OCRv6": "94137",
+            "MNIST CNN": "94137"
+          },
+          "box": [
+            89,
+            390,
+            294,
+            79
+          ],
+          "agreement": true
+        },
+        {
+          "value": "34885",
+          "readings": {
+            "PP-OCRv6": "3 4 8 8 5",
+            "MNIST CNN": "34885"
+          },
+          "box": [
+            55,
+            510,
+            269,
+            60
+          ],
+          "agreement": false
+        },
+        {
+          "value": "76147",
+          "readings": {
+            "PP-OCRv6": "76147",
+            "MNIST CNN": "76147"
+          },
+          "box": [
+            96,
+            633,
+            276,
+            69
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 17,
+      "variant": "pen",
+      "quality": "clean",
+      "rows": [
+        "17923",
+        "60213",
+        "03017",
+        "46335",
+        "90167",
+        ""
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "4bb5d268c298bd330e60e2d6edfb0b3850d9d7451ada6d1988642a11e27c6ec4",
+      "height": 720,
+      "fields": [
+        {
+          "value": "17923",
+          "readings": {
+            "PP-OCRv6": "17923",
+            "MNIST CNN": "17923"
+          },
+          "box": [
+            69,
+            19,
+            213,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "60213",
+          "readings": {
+            "PP-OCRv6": "60213",
+            "MNIST CNN": "60273"
+          },
+          "box": [
+            31,
+            142,
+            222,
+            67
+          ],
+          "agreement": false
+        },
+        {
+          "value": "03017",
+          "readings": {
+            "PP-OCRv6": "03017",
+            "MNIST CNN": "03017"
+          },
+          "box": [
+            74,
+            260,
+            218,
+            73
+          ],
+          "agreement": true
+        },
+        {
+          "value": "46335",
+          "readings": {
+            "PP-OCRv6": "46335",
+            "MNIST CNN": "46335"
+          },
+          "box": [
+            46,
+            384,
+            222,
+            63
+          ],
+          "agreement": true
+        },
+        {
+          "value": "90167",
+          "readings": {
+            "PP-OCRv6": "90167",
+            "MNIST CNN": "90167"
+          },
+          "box": [
+            46,
+            499,
+            223,
+            69
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 18,
+      "variant": "boxed pen",
+      "quality": "clean",
+      "rows": [
+        "34513",
+        "79373",
+        "24747",
+        "70635",
+        "",
+        "17037"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "9fe3e9a4b7f7493d1021e62210a180d05a15f53cba4a3951e9f4071175aaebe2",
+      "height": 720,
+      "fields": [
+        {
+          "value": "34513",
+          "readings": {
+            "PP-OCRv6": "34513",
+            "MNIST CNN": "34513"
+          },
+          "box": [
+            33,
+            6,
+            304,
+            99
+          ],
+          "agreement": true
+        },
+        {
+          "value": "79373",
+          "readings": {
+            "PP-OCRv6": "79373",
+            "MNIST CNN": "719131713"
+          },
+          "box": [
+            53,
+            126,
+            304,
+            99
+          ],
+          "agreement": false
+        },
+        {
+          "value": "24747",
+          "readings": {
+            "PP-OCRv6": "24747",
+            "MNIST CNN": "24747"
+          },
+          "box": [
+            42,
+            246,
+            304,
+            99
+          ],
+          "agreement": true
+        },
+        {
+          "value": "70635",
+          "readings": {
+            "PP-OCRv6": "70635",
+            "MNIST CNN": "70635"
+          },
+          "box": [
+            76,
+            366,
+            304,
+            99
+          ],
+          "agreement": true
+        },
+        {
+          "value": "17037",
+          "readings": {
+            "PP-OCRv6": "17037",
+            "MNIST CNN": "17037"
+          },
+          "box": [
+            10,
+            606,
+            304,
+            99
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 19,
+      "variant": "Ink Free",
+      "quality": "clean",
+      "rows": [
+        "63953",
+        "11383",
+        "59327",
+        "",
+        "07785",
+        "56757"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "2fbde33e2c77b505a7460b656f24ac0235c9eb988ee848afe7f284c2c0aaa537",
+      "height": 720,
+      "fields": [
+        {
+          "value": "63953",
+          "readings": {
+            "PP-OCRv6": "63953",
+            "MNIST CNN": "63953"
+          },
+          "box": [
+            66,
+            24,
+            270,
+            74
+          ],
+          "agreement": true
+        },
+        {
+          "value": "11383",
+          "readings": {
+            "PP-OCRv6": "11383",
+            "MNIST CNN": "11383"
+          },
+          "box": [
+            62,
+            144,
+            274,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "59327",
+          "readings": {
+            "PP-OCRv6": "59327",
+            "MNIST CNN": "59327"
+          },
+          "box": [
+            76,
+            264,
+            264,
+            72
+          ],
+          "agreement": true
+        },
+        {
+          "value": "07785",
+          "readings": {
+            "PP-OCRv6": "07785",
+            "MNIST CNN": "07785"
+          },
+          "box": [
+            86,
+            506,
+            262,
+            69
+          ],
+          "agreement": true
+        },
+        {
+          "value": "56757",
+          "readings": {
+            "PP-OCRv6": "56757",
+            "MNIST CNN": "56757"
+          },
+          "box": [
+            51,
+            625,
+            262,
+            69
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "digits",
+      "page": 20,
+      "variant": "Bradley Hand ITC",
+      "quality": "clean",
+      "rows": [
+        "06243",
+        "56243",
+        "",
+        "06757",
+        "57785",
+        "09327"
+      ],
+      "pdf": "5442153e8303c8f3db7185e69e747d644df2ca0bef97b3af400e685460df0d28",
+      "png": "6a37357d4864ca9650644cf77069b4a863c845685270bf06f767da19c7c1016d",
+      "height": 720,
+      "fields": [
+        {
+          "value": "06243",
+          "readings": {
+            "PP-OCRv6": "06243",
+            "MNIST CNN": "06243"
+          },
+          "box": [
+            124,
+            38,
+            258,
+            49
+          ],
+          "agreement": true
+        },
+        {
+          "value": "56243",
+          "readings": {
+            "PP-OCRv6": "56243",
+            "MNIST CNN": "56243"
+          },
+          "box": [
+            89,
+            158,
+            260,
+            49
+          ],
+          "agreement": true
+        },
+        {
+          "value": "06757",
+          "readings": {
+            "PP-OCRv6": "06757",
+            "MNIST CNN": ""
+          },
+          "box": [
+            30,
+            394,
+            272,
+            66
+          ],
+          "agreement": false
+        },
+        {
+          "value": "57785",
+          "readings": {
+            "PP-OCRv6": "57785",
+            "MNIST CNN": ""
+          },
+          "box": [
+            80,
+            513,
+            274,
+            67
+          ],
+          "agreement": false
+        },
+        {
+          "value": "09327",
+          "readings": {
+            "PP-OCRv6": "09327",
+            "MNIST CNN": "09327"
+          },
+          "box": [
+            39,
+            632,
+            274,
+            76
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 5,
+      "variant": "Arial",
+      "quality": "soft",
+      "rows": [
+        "Reference CD-021143",
+        "Valid until 22 June 2028",
+        "Fee payable within 24 business days",
+        "Balance due $24,035.00",
+        "34 calendar days before renewal",
+        ""
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "7bdc5f721c868b5487c2a67a4ca5baeb0bc3b8d52e79297df18b1b79892ca5e1",
+      "height": 720,
+      "fields": [
+        {
+          "value": "Reference CD-021143",
+          "readings": {
+            "PP-OCRv6": "Reference CD-021143",
+            "Tesseract": "Reference CD-021143"
+          },
+          "box": [
+            124,
+            42,
+            377,
+            47
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 22 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 22 June 2028",
+            "Tesseract": "Valid until 22 June 2028"
+          },
+          "box": [
+            78,
+            163,
+            355,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Fee payable within 24 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 24 business days",
+            "Tesseract": "Fee payable within 24 business days"
+          },
+          "box": [
+            34,
+            280,
+            536,
+            49
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Balance due $24,035.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $24,035.00",
+            "Tesseract": "Balance due $24,035.00"
+          },
+          "box": [
+            93,
+            397,
+            374,
+            51
+          ],
+          "agreement": true
+        },
+        {
+          "value": "34 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "34 calendar days before renewal",
+            "Tesseract": "34 calendar days before renewal"
+          },
+          "box": [
+            53,
+            523,
+            478,
+            44
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 6,
+      "variant": "Cambria",
+      "quality": "soft",
+      "rows": [
+        "AUD 125.33 including tax",
+        "Reference CD-097553",
+        "Valid until 1 June 2028",
+        "Fee payable within 30 business days",
+        "",
+        "Balance due $30,697.00"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "67d29acc9684b79dc54a4f5bf554ed6b5d5e1c3171513df991c9749c26e7b66d",
+      "height": 720,
+      "fields": [
+        {
+          "value": "AUD 125.33 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 125.33 including tax",
+            "Tesseract": "AUD 125.33 including tax"
+          },
+          "box": [
+            52,
+            40,
+            418,
+            54
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Reference CD-097553",
+          "readings": {
+            "PP-OCRv6": "Reference CD-097553",
+            "Tesseract": "Reference CD-097553"
+          },
+          "box": [
+            75,
+            161,
+            338,
+            46
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 1 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 1 June 2028",
+            "Tesseract": "Valid until 1 June 2028"
+          },
+          "box": [
+            42,
+            281,
+            324,
+            46
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Fee payable within 30 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 30 business days",
+            "Tesseract": "Fee payable within 30 business days"
+          },
+          "box": [
+            105,
+            398,
+            512,
+            53
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Balance due $30,697.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $30,697.00",
+            "Tesseract": "Balance due $30,697.00"
+          },
+          "box": [
+            111,
+            645,
+            356,
+            44
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 7,
+      "variant": "Calibri",
+      "quality": "soft",
+      "rows": [
+        "40 calendar days before renewal",
+        "AUD 131.63 including tax",
+        "Reference CD-092467",
+        "",
+        "Valid until 7 June 2028",
+        "Fee payable within 36 business days"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "8facbe45174c897a86db184989926fdde175029f51753347ea2f20048f4f2514",
+      "height": 720,
+      "fields": [
+        {
+          "value": "40 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "40 calendar days before renewal",
+            "Tesseract": "40 calendar days before renewal"
+          },
+          "box": [
+            30,
+            44,
+            464,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 131.63 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 131.63 including tax",
+            "Tesseract": "AUD 131.63 including tax"
+          },
+          "box": [
+            66,
+            161,
+            395,
+            53
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Reference CD-092467",
+          "readings": {
+            "PP-OCRv6": "Reference CD-092467",
+            "Tesseract": "Reference CD-092467"
+          },
+          "box": [
+            34,
+            286,
+            318,
+            42
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 7 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 7 June 2028",
+            "Tesseract": "Valid until 7 June 2028"
+          },
+          "box": [
+            58,
+            527,
+            303,
+            38
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Fee payable within 36 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 36 business days",
+            "Tesseract": "Fee payable within 36 business days"
+          },
+          "box": [
+            109,
+            642,
+            539,
+            48
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 8,
+      "variant": "Georgia",
+      "quality": "soft",
+      "rows": [
+        "Balance due $36,863.00",
+        "46 calendar days before renewal",
+        "",
+        "AUD 137.97 including tax",
+        "Reference CD-005885",
+        "Valid until 13 June 2028"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "4ee8c21cd3f783ffd91c05c004cc8b497e363477206dea3eed54412c24052179",
+      "height": 720,
+      "fields": [
+        {
+          "value": "Balance due $36,863.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $36,863.00",
+            "Tesseract": "Balance due $36,863.00"
+          },
+          "box": [
+            36,
+            43,
+            391,
+            46
+          ],
+          "agreement": true
+        },
+        {
+          "value": "46 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "46 calendar days before renewal",
+            "Tesseract": "46 calendar days before renewal"
+          },
+          "box": [
+            105,
+            162,
+            509,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 137.97 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 137.97 including tax",
+            "Tesseract": "AUD 137.97 including tax"
+          },
+          "box": [
+            50,
+            404,
+            371,
+            44
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Reference CD-005885",
+          "readings": {
+            "PP-OCRv6": "Reference CD-005885",
+            "Tesseract": "Reference CD-005885"
+          },
+          "box": [
+            106,
+            521,
+            362,
+            56
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 13 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 13 June 2028",
+            "Tesseract": "Valid until 13 June 2028"
+          },
+          "box": [
+            67,
+            641,
+            385,
+            53
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 9,
+      "variant": "Arial",
+      "quality": "clean",
+      "rows": [
+        "Fee payable within 42 business days",
+        "",
+        "Balance due $42,533.00",
+        "52 calendar days before renewal",
+        "AUD 143.35 including tax",
+        "Reference CD-037807"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "11f7291f94c35fdb1d77eebd83b084bdba8f61f23b9c7095f84348cb3a8ab10e",
+      "height": 720,
+      "fields": [
+        {
+          "value": "Fee payable within 42 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 42 business days",
+            "Tesseract": "Fee payable within 42 business days"
+          },
+          "box": [
+            94,
+            45,
+            565,
+            44
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Balance due $42,533.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $42,533.00",
+            "Tesseract": "Balance due $42,533.00"
+          },
+          "box": [
+            116,
+            283,
+            407,
+            43
+          ],
+          "agreement": true
+        },
+        {
+          "value": "52 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "52 calendar days before renewal",
+            "Tesseract": "52 calendar days before renewal"
+          },
+          "box": [
+            96,
+            404,
+            546,
+            43
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 143.35 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 143.35 including tax",
+            "Tesseract": "AUD 143.35 including tax"
+          },
+          "box": [
+            119,
+            523,
+            418,
+            46
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Reference CD-037807",
+          "readings": {
+            "PP-OCRv6": "Reference CD-037807",
+            "Tesseract": "Reference CD-037807"
+          },
+          "box": [
+            48,
+            646,
+            346,
+            39
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 10,
+      "variant": "Cambria",
+      "quality": "clean",
+      "rows": [
+        "",
+        "Valid until 19 June 2028",
+        "Fee payable within 48 business days",
+        "Balance due $48,707.00",
+        "58 calendar days before renewal",
+        "AUD 149.77 including tax"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "f640e8c32aa11b05feed45f74eebe78129f0e40dce151b5fdd9386e0cb063728",
+      "height": 720,
+      "fields": [
+        {
+          "value": "Valid until 19 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 19 June 2028",
+            "Tesseract": "Valid until 19 June 2028"
+          },
+          "box": [
+            77,
+            165,
+            387,
+            41
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Fee payable within 48 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 48 business days",
+            "Tesseract": "Fee payable within 48 business days"
+          },
+          "box": [
+            57,
+            287,
+            503,
+            41
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Balance due $48,707.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $48,707.00",
+            "Tesseract": "Balance due $48,707.00"
+          },
+          "box": [
+            76,
+            406,
+            343,
+            39
+          ],
+          "agreement": true
+        },
+        {
+          "value": "58 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "58 calendar days before renewal",
+            "Tesseract": "58 calendar days before renewal"
+          },
+          "box": [
+            59,
+            526,
+            453,
+            40
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 149.77 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 149.77 including tax",
+            "Tesseract": "AUD 149.77 including tax"
+          },
+          "box": [
+            119,
+            648,
+            369,
+            39
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 11,
+      "variant": "Calibri",
+      "quality": "clean",
+      "rows": [
+        "Reference CD-088233",
+        "Valid until 25 June 2028",
+        "Fee payable within 54 business days",
+        "Balance due $54,385.00",
+        "64 calendar days before renewal",
+        ""
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "ae015a0a79b0dc639b66b86783d1286e4450c0dcdbe0781f1d0484a6b58a4743",
+      "height": 720,
+      "fields": [
+        {
+          "value": "Reference CD-088233",
+          "readings": {
+            "PP-OCRv6": "Reference CD-088233",
+            "Tesseract": "Reference CD-088233"
+          },
+          "box": [
+            107,
+            49,
+            303,
+            34
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 25 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 25 June 2028",
+            "Tesseract": "Valid until 25 June 2028"
+          },
+          "box": [
+            90,
+            167,
+            362,
+            36
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Fee payable within 54 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 54 business days",
+            "Tesseract": "Fee payable within 54 business days"
+          },
+          "box": [
+            114,
+            287,
+            518,
+            39
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Balance due $54,385.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $54,385.00",
+            "Tesseract": "Balance due $54,385.00"
+          },
+          "box": [
+            110,
+            406,
+            348,
+            40
+          ],
+          "agreement": true
+        },
+        {
+          "value": "64 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "64 calendar days before renewal",
+            "Tesseract": "64 calendar days before renewal"
+          },
+          "box": [
+            95,
+            527,
+            457,
+            41
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 12,
+      "variant": "Georgia",
+      "quality": "clean",
+      "rows": [
+        "AUD 155.23 including tax",
+        "Reference CD-057163",
+        "Valid until 4 June 2028",
+        "Fee payable within 60 business days",
+        "",
+        "Balance due $60,567.00"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "325b19ad920b480bdcef0144f6413af5cc368effa301bd557088dd73e8ac0815",
+      "height": 720,
+      "fields": [
+        {
+          "value": "AUD 155.23 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 155.23 including tax",
+            "Tesseract": "AUD 155.23 including tax"
+          },
+          "box": [
+            99,
+            45,
+            405,
+            42
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Reference CD-057163",
+          "readings": {
+            "PP-OCRv6": "Reference CD-057163",
+            "Tesseract": "Reference CD-057163"
+          },
+          "box": [
+            37,
+            164,
+            356,
+            46
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 4 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 4 June 2028",
+            "Tesseract": "Valid until 4 June 2028"
+          },
+          "box": [
+            78,
+            286,
+            352,
+            39
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Fee payable within 6o business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 6o business days",
+            "Tesseract": "Fee payable within 60 business days"
+          },
+          "box": [
+            110,
+            407,
+            538,
+            43
+          ],
+          "agreement": false
+        },
+        {
+          "value": "Balance due $60,567.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $60,567.00",
+            "Tesseract": "Balance due $60,567.00"
+          },
+          "box": [
+            108,
+            645,
+            373,
+            43
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 13,
+      "variant": "Arial",
+      "quality": "soft",
+      "rows": [
+        "70 calendar days before renewal",
+        "AUD 161.73 including tax",
+        "Reference CD-044597",
+        "",
+        "Valid until 10 June 2028",
+        "Fee payable within 66 business days"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "34b44b15d3914e9e18958f1822f642ffc1c75b159e1692dcb110d0e4ef000ee1",
+      "height": 720,
+      "fields": [
+        {
+          "value": "70 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "70 calendar days before renewal",
+            "Tesseract": "70 calendar days before renewal"
+          },
+          "box": [
+            56,
+            41,
+            493,
+            46
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 161.73 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 161.73 including tax",
+            "Tesseract": "AUD 161.73 including tax"
+          },
+          "box": [
+            116,
+            160,
+            390,
+            56
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Reference CD-044597",
+          "readings": {
+            "PP-OCRv6": "Reference CD-044597",
+            "Tesseract": "Reference CD-044597"
+          },
+          "box": [
+            52,
+            284,
+            358,
+            43
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 10 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 10 June 2028",
+            "Tesseract": "Valid until 10 June 2028"
+          },
+          "box": [
+            38,
+            521,
+            405,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Fee payable within 66 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 66 business days",
+            "Tesseract": "Fee payable within 66 business days"
+          },
+          "box": [
+            122,
+            642,
+            599,
+            48
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 14,
+      "variant": "Cambria",
+      "quality": "soft",
+      "rows": [
+        "Balance due $66,253.00",
+        "76 calendar days before renewal",
+        "",
+        "AUD 167.27 including tax",
+        "Reference CD-050535",
+        "Valid until 16 June 2028"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "04e2e337cdb57f633da41c43712f9aaf47c48d63cfc384e4ce24739b0daa4929",
+      "height": 720,
+      "fields": [
+        {
+          "value": "Balance due $66,253.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $66,253.00",
+            "Tesseract": "Balance due $66,253.00"
+          },
+          "box": [
+            43,
+            43,
+            345,
+            43
+          ],
+          "agreement": true
+        },
+        {
+          "value": "76 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "76 calendar days before renewal",
+            "Tesseract": "76 calendar days before renewal"
+          },
+          "box": [
+            89,
+            157,
+            461,
+            51
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 167.27 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 167.27 including tax",
+            "Tesseract": "AUD 167.27 including tax"
+          },
+          "box": [
+            39,
+            403,
+            381,
+            43
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Reference CD-050535",
+          "readings": {
+            "PP-OCRv6": "Reference CD-050535",
+            "Tesseract": "Reference CD-050535"
+          },
+          "box": [
+            77,
+            525,
+            335,
+            41
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 16 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 16 June 2028",
+            "Tesseract": "Valid until 16 June 2028"
+          },
+          "box": [
+            42,
+            645,
+            342,
+            46
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 15,
+      "variant": "Calibri",
+      "quality": "soft",
+      "rows": [
+        "Fee payable within 72 business days",
+        "",
+        "Balance due $72,443.00",
+        "82 calendar days before renewal",
+        "AUD 173.85 including tax",
+        "Reference CD-074977"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "57c1028ceae464b87f1e5ec740bead275d4c452d9fdb3fa7fa56fbe8ea35ef41",
+      "height": 720,
+      "fields": [
+        {
+          "value": "Fee payable within 72 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 72 business days",
+            "Tesseract": "Fee payable within 72 business days"
+          },
+          "box": [
+            48,
+            37,
+            500,
+            53
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Balance due $72,443.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $72,443.00",
+            "Tesseract": "Balance due $72,443.00"
+          },
+          "box": [
+            76,
+            286,
+            333,
+            43
+          ],
+          "agreement": true
+        },
+        {
+          "value": "82 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "82 calendar days before renewal",
+            "Tesseract": "82 calendar days before renewal"
+          },
+          "box": [
+            109,
+            403,
+            502,
+            44
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 173.85 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 173.85 including tax",
+            "Tesseract": "AUD 173.85 including tax"
+          },
+          "box": [
+            121,
+            527,
+            339,
+            42
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Reference CD-074977",
+          "readings": {
+            "PP-OCRv6": "Reference CD-074977",
+            "Tesseract": "Reference CD-074977"
+          },
+          "box": [
+            115,
+            644,
+            309,
+            42
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 16,
+      "variant": "Georgia",
+      "quality": "soft",
+      "rows": [
+        "",
+        "Valid until 22 June 2028",
+        "Fee payable within 78 business days",
+        "Balance due $78,137.00",
+        "88 calendar days before renewal",
+        "AUD 179.47 including tax"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "5cb51dec01b05fd4e80a1971a8ede84331daf393f3fb740cfad624ac1385f2c2",
+      "height": 720,
+      "fields": [
+        {
+          "value": "Valid until 22 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 22 June 2028",
+            "Tesseract": "Valid until 22 June 2028"
+          },
+          "box": [
+            117,
+            155,
+            422,
+            53
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Fee payable within 78 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 78 business days",
+            "Tesseract": "Fee payable within 78 business days"
+          },
+          "box": [
+            101,
+            284,
+            527,
+            51
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Balance due $78,137.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $78,137.00",
+            "Tesseract": "Balance due $78,137.00"
+          },
+          "box": [
+            116,
+            404,
+            349,
+            44
+          ],
+          "agreement": true
+        },
+        {
+          "value": "88 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "88 calendar days before renewal",
+            "Tesseract": "88 calendar days before renewal"
+          },
+          "box": [
+            46,
+            522,
+            513,
+            52
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 179.47 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 179.47 including tax",
+            "Tesseract": "AUD 179.47 including tax"
+          },
+          "box": [
+            38,
+            641,
+            397,
+            47
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 17,
+      "variant": "Arial",
+      "quality": "clean",
+      "rows": [
+        "Reference CD-017923",
+        "Valid until 1 June 2028",
+        "Fee payable within 84 business days",
+        "Balance due $84,335.00",
+        "94 calendar days before renewal",
+        ""
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "2619ddf826bffdfac26784c621d4bd5c47328887e83e6c082c14fa0094c95bf1",
+      "height": 720,
+      "fields": [
+        {
+          "value": "Reference CD-017923",
+          "readings": {
+            "PP-OCRv6": "Reference CD-017923",
+            "Tesseract": "Reference CD-017923"
+          },
+          "box": [
+            119,
+            47,
+            335,
+            36
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 1 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 1 June 2028",
+            "Tesseract": "Valid until 1 June 2028"
+          },
+          "box": [
+            49,
+            165,
+            329,
+            38
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Fee payable within 84 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 84 business days",
+            "Tesseract": "Fee payable within 84 business days"
+          },
+          "box": [
+            104,
+            285,
+            548,
+            42
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Balance due $84,335.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $84,335.00",
+            "Tesseract": "Balance due $84,335.00"
+          },
+          "box": [
+            116,
+            406,
+            353,
+            38
+          ],
+          "agreement": true
+        },
+        {
+          "value": "94 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "94 calendar days before renewal",
+            "Tesseract": "94 calendar days before renewal"
+          },
+          "box": [
+            78,
+            526,
+            502,
+            39
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 18,
+      "variant": "Cambria",
+      "quality": "clean",
+      "rows": [
+        "AUD 185.13 including tax",
+        "Reference CD-079373",
+        "Valid until 7 June 2028",
+        "Fee payable within 90 business days",
+        "",
+        "Balance due $90,037.00"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "a31cd30e07a14163bd5b1b331d8d74f64ddf0306dbef2640e7a194ef8c7674db",
+      "height": 720,
+      "fields": [
+        {
+          "value": "AUD 185.13 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 185.13 including tax",
+            "Tesseract": "AUD 185.13 including tax"
+          },
+          "box": [
+            112,
+            45,
+            390,
+            42
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Reference CD-079373",
+          "readings": {
+            "PP-OCRv6": "Reference CD-079373",
+            "Tesseract": "Reference CD-079373"
+          },
+          "box": [
+            82,
+            164,
+            353,
+            41
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 7 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 7 June 2028",
+            "Tesseract": "Valid until 7 June 2028"
+          },
+          "box": [
+            127,
+            286,
+            348,
+            39
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Fee payable within 90 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 90 business days",
+            "Tesseract": "Fee payable within 90 business days"
+          },
+          "box": [
+            68,
+            407,
+            533,
+            43
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Balance due $90,037.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $90,037.00",
+            "Tesseract": "Balance due $90,037.00"
+          },
+          "box": [
+            55,
+            648,
+            332,
+            38
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 19,
+      "variant": "Calibri",
+      "quality": "clean",
+      "rows": [
+        "100 calendar days before renewal",
+        "AUD 191.83 including tax",
+        "Reference CD-059327",
+        "",
+        "Valid until 13 June 2028",
+        "Fee payable within 96 business days"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "9f6bf3f8d37ba1ebda3925bd55a429eaf3d3c752a2aad6620eabb0d199bd6d93",
+      "height": 720,
+      "fields": [
+        {
+          "value": "100 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "100 calendar days before renewal",
+            "Tesseract": "100 calendar days before renewal"
+          },
+          "box": [
+            97,
+            44,
+            514,
+            41
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 191.83 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 191.83 including tax",
+            "Tesseract": "AUD 191.83 including tax"
+          },
+          "box": [
+            100,
+            166,
+            385,
+            39
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Reference CD-059327",
+          "readings": {
+            "PP-OCRv6": "Reference CD-059327",
+            "Tesseract": "Reference CD-059327"
+          },
+          "box": [
+            39,
+            286,
+            321,
+            38
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 13 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 13 June 2028",
+            "Tesseract": "Valid until 13 June 2028"
+          },
+          "box": [
+            89,
+            527,
+            342,
+            36
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Fee payable within 96 business days",
+          "readings": {
+            "PP-OCRv6": "Fee payable within 96 business days",
+            "Tesseract": "Fee payable within 96 business days"
+          },
+          "box": [
+            66,
+            645,
+            547,
+            43
+          ],
+          "agreement": true
+        }
+      ]
+    },
+    {
+      "mode": "print",
+      "page": 20,
+      "variant": "Georgia",
+      "quality": "clean",
+      "rows": [
+        "Balance due $96,243.00",
+        "106 calendar days before renewal",
+        "",
+        "AUD 197.57 including tax",
+        "Reference CD-057785",
+        "Valid until 19 June 2028"
+      ],
+      "pdf": "ecfbfb00769b01b890292d08cabfad9ae2c6ab9792e8a07f0a9aa0f2df683c04",
+      "png": "a88501268993080cd05b6e32db9bf0d96e73722bd3f50933219fc149baa9ce2e",
+      "height": 720,
+      "fields": [
+        {
+          "value": "Balance due $96,243.00",
+          "readings": {
+            "PP-OCRv6": "Balance due $96,243.00",
+            "Tesseract": "Balance due $96,243.00"
+          },
+          "box": [
+            79,
+            43,
+            377,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "106 calendar days before renewal",
+          "readings": {
+            "PP-OCRv6": "106 calendar days before renewal",
+            "Tesseract": "106 calendar days before renewal"
+          },
+          "box": [
+            91,
+            162,
+            539,
+            48
+          ],
+          "agreement": true
+        },
+        {
+          "value": "AUD 197.57 including tax",
+          "readings": {
+            "PP-OCRv6": "AUD 197.57 including tax",
+            "Tesseract": "AUD 197.57 including tax"
+          },
+          "box": [
+            79,
+            404,
+            416,
+            45
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Reference CD-057785",
+          "readings": {
+            "PP-OCRv6": "Reference CD-057785",
+            "Tesseract": "Reference CD-057785"
+          },
+          "box": [
+            61,
+            522,
+            368,
+            46
+          ],
+          "agreement": true
+        },
+        {
+          "value": "Valid until 19 June 2028",
+          "readings": {
+            "PP-OCRv6": "Valid until 19 June 2028",
+            "Tesseract": "Valid until 19 June 2028"
+          },
+          "box": [
+            109,
+            642,
+            412,
+            44
+          ],
+          "agreement": true
+        }
+      ]
+    }
+  ]
+}

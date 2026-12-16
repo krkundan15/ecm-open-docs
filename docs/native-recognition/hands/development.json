@@ -1,0 +1,5504 @@
+{
+  "engine": "ContentDesk scan 4",
+  "build": {
+    "modelSet": "14c58d00c7e298d14373726807f4aec3247400e48eb72a2e3c052294a92c109e",
+    "loopHash": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196",
+    "code": {
+      "readers.js": "d19b187957081e01f480e18c5e60d3c522a120d6add7f0fbddd2bbba53f59f40",
+      "loop-reader.js": "fe2197c9844972a4a62df5270bd7c5cd9a06b4fcfc891a256441d9f4e147ad44",
+      "loops.js": "f29d81cb5c49c5908a8edc36f3a49edfdb5001314e4ecfac55678dea2eea8d68",
+      "stroke-reader.js": "622680c5b40d6db56c87550b4ca88f21f4c8de2cf6059a6a58b0e891616bbe24",
+      "pen.js": "f549e93ea401db09b870941ec9f4abf35298307cb6fd767d19032f276a020ac0",
+      "cursive.js": "fc7424e0797a108053bc24c5692a2130ce71ecdb60f50effd2dd6832965db582",
+      "recipient.js": "d4317c3377f9a2fbfee85edb3cd55f215beeb074cfa9b465dc9b5246e5e2326a"
+    }
+  },
+  "records": [
+    {
+      "page": 1,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "reconcile my fees",
+        "",
+        "release the cheque",
+        "enter new details",
+        "accrued charges",
+        "review the file"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "65742b1192a21462d491ffeebcb9115445be19f5d2b5e96fac97d917767e83e2",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            59,
+            21,
+            499,
+            120
+          ],
+          "cropHash": "7efe69472e64aa24ba4a2eb9ae16ee73c023d99fed62923c5ed0bd02266a594b",
+          "readings": {
+            "PP-OCRv6": "reeoneile my fees",
+            "TrOCR base": "reasonable my fees ."
+          },
+          "value": "reconcile my fees",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "reeoneile my fees",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "reeoneile",
+                  "to": "reconcile",
+                  "name": false,
+                  "gain": 0.3832
+                }
+              ],
+              "scale": 1,
+              "loss": 0.9857
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "reconcile my fees"
+        },
+        {
+          "box": [
+            64,
+            317,
+            549,
+            117
+          ],
+          "cropHash": "b2884f1ff6b0538a3df15878752299e88de059deb9bb24d0e4c91b565a63f255",
+          "readings": {
+            "PP-OCRv6": "release the cheque",
+            "TrOCR base": "release the obsessive"
+          },
+          "value": "release the cheque",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "release the cheque"
+        },
+        {
+          "box": [
+            72,
+            478,
+            486,
+            82
+          ],
+          "cropHash": "6575c21231b4e9d4ebbea0904c21665e0b23984c7c3cd2309a2ee4cb5ac83af1",
+          "readings": {
+            "PP-OCRv6": "enter new details",
+            "TrOCR base": "exeter new details"
+          },
+          "value": "enter new details",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "enter new details"
+        },
+        {
+          "box": [
+            102,
+            629,
+            452,
+            111
+          ],
+          "cropHash": "138cca672fc24eea1541d20c38993938371fe58bb51f5b9a3426a38c66429035",
+          "readings": {
+            "PP-OCRv6": "aeerued charges",
+            "TrOCR base": "cereased charges ."
+          },
+          "value": "accrued charges",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "aeerued charges",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "aeerued",
+                  "to": "accrued",
+                  "name": false,
+                  "gain": 0.8311
+                }
+              ],
+              "scale": 1,
+              "loss": 0.9827
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "accrued charges"
+        },
+        {
+          "box": [
+            59,
+            774,
+            420,
+            107
+          ],
+          "cropHash": "51386086c3e15506346ad61f6f89674b384b4b4174a0400cfb30c254711baea0",
+          "readings": {
+            "PP-OCRv6": "review the file",
+            "TrOCR base": "review the file"
+          },
+          "value": "review the file",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "review the file"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "credit balance",
+        "change the code",
+        "",
+        "refund issued",
+        "change my account",
+        "check the charge"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "7a485d3d4802722f6aeaf29c6f81b0718a36db217e31a44236016cf4e0a27f94",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            84,
+            28,
+            388,
+            82
+          ],
+          "cropHash": "c68dc032a5bff758b3e73bb24f19f45959220fa2975b53d6a5e1398cc02192a6",
+          "readings": {
+            "PP-OCRv6": "credit balanee",
+            "TrOCR base": "credit balance"
+          },
+          "value": "credit balance",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "balanee",
+                "to": "balance",
+                "logRatios": [
+                  -1.2648,
+                  -0.9116
+                ]
+              }
+            ],
+            "alternate": "credit balanee",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "credit balance"
+        },
+        {
+          "box": [
+            73,
+            165,
+            448,
+            125
+          ],
+          "cropHash": "f1617268e0462f19be8e5f0d75ddb0818649a20016f15fbdcc86b4d8839cecd4",
+          "readings": {
+            "PP-OCRv6": "change the code",
+            "TrOCR base": "changesgage the cessle"
+          },
+          "value": "change the code",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "change the code"
+        },
+        {
+          "box": [
+            84,
+            469,
+            387,
+            118
+          ],
+          "cropHash": "439dbcaccdcc4ee5376c7f926504b0915f706fd23c682b3b2557168feb8de267",
+          "readings": {
+            "PP-OCRv6": "refund issued",
+            "TrOCR base": "refumed issued"
+          },
+          "value": "refund issued",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "refund issued"
+        },
+        {
+          "box": [
+            71,
+            621,
+            532,
+            118
+          ],
+          "cropHash": "3e6e777173f689c88ef138acefaaede6a10fbc9ae15f23379540bea5d9e87d3d",
+          "readings": {
+            "PP-OCRv6": "change my aeeount",
+            "TrOCR base": "challessee may assessment"
+          },
+          "value": "change my account",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "change my aeeount",
+              "edits": [
+                {
+                  "index": 2,
+                  "from": "aeeount",
+                  "to": "account",
+                  "name": false,
+                  "gain": 1.1483
+                }
+              ],
+              "scale": 0.9,
+              "loss": 0.9819
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "change my account"
+        },
+        {
+          "box": [
+            83,
+            772,
+            493,
+            118
+          ],
+          "cropHash": "a94b3a9c6da31258983dc06cffecd57d584f3302c0ef56100ff207d4999d05e6",
+          "readings": {
+            "PP-OCRv6": "cheek the charge",
+            "TrOCR base": "scheele the change"
+          },
+          "value": "cheek the charge",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "cheek the charge"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "signed agreement",
+        "service cancelled",
+        "receive a refund",
+        "",
+        "direct credit",
+        "payment agreed"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "9b965b5e7adbfeb7c54b69cdf655e7eb4ec976c15907bb59b07c692ad7fca9c6",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            41,
+            22,
+            492,
+            118
+          ],
+          "cropHash": "87a9cc206f18e2f270b2deba417cc4e6c91ee850bc34721652a0341959715494",
+          "readings": {
+            "PP-OCRv6": "signed agreement",
+            "TrOCR base": "sigmued agreement"
+          },
+          "value": "signed agreement",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "signed agreement"
+        },
+        {
+          "box": [
+            83,
+            187,
+            453,
+            79
+          ],
+          "cropHash": "8fb6f42fde66a49a26fe27e7b5504bca208cc89d3c17507305911d297891cb93",
+          "readings": {
+            "PP-OCRv6": "serviee caneelled",
+            "TrOCR base": "service cancelled"
+          },
+          "value": "service cancelled",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "serviee caneelled",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "serviee",
+                  "to": "service",
+                  "name": false,
+                  "gain": 0.4475
+                },
+                {
+                  "index": 1,
+                  "from": "caneelled",
+                  "to": "cancelled",
+                  "name": false,
+                  "gain": 0.4107
+                }
+              ],
+              "scale": 1.1,
+              "loss": 0.9152
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "service cancelled"
+        },
+        {
+          "box": [
+            70,
+            320,
+            494,
+            117
+          ],
+          "cropHash": "0e585c2832ede0d38757ecd65d60cf1b315da58f8e920f4bc73be78c9c53828f",
+          "readings": {
+            "PP-OCRv6": "reeeive a refund",
+            "TrOCR base": "receive a refused"
+          },
+          "value": "receive a refund",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "reeeive",
+                "to": "receive",
+                "logRatios": [
+                  -3.4263,
+                  -1.0764
+                ]
+              }
+            ],
+            "alternate": "reeeive a refund",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "receive a refund"
+        },
+        {
+          "box": [
+            74,
+            629,
+            332,
+            81
+          ],
+          "cropHash": "612ab218048081eda4b61c026e2bd3f3ba9b08a677497ec0c300ca517f917639",
+          "readings": {
+            "PP-OCRv6": "dineet credit",
+            "TrOCR base": "clineet credit ."
+          },
+          "value": "direct credit",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "dineet credit",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "dineet",
+                  "to": "direct",
+                  "name": false,
+                  "gain": 2.6421
+                }
+              ],
+              "scale": 1.1,
+              "loss": 1.2525
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "direct credit"
+        },
+        {
+          "box": [
+            38,
+            762,
+            485,
+            129
+          ],
+          "cropHash": "f8c338673fb8056f4c3c441497de7075135bd2bf327c3cedb6a09f947cdb6391",
+          "readings": {
+            "PP-OCRv6": "payment agreed",
+            "TrOCR base": "payment agreed"
+          },
+          "value": "payment agreed",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "payment agreed"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "cecil lane",
+        "peter mills",
+        "erica stone",
+        "derek clark",
+        "",
+        "roger dean"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "a0a37ea6c2f11262b5265423f611a3c28a396b33a73df63826ba0fff5d48e43d",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            47,
+            29,
+            286,
+            82
+          ],
+          "cropHash": "4c337e21140d6c6a656e392828e70671d6704be7e47c3a94f63834e649743997",
+          "readings": {
+            "PP-OCRv6": "ceeil lane",
+            "TrOCR base": "ceeil lane ."
+          },
+          "value": "ceeil lane",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "ceeil lane"
+        },
+        {
+          "box": [
+            40,
+            173,
+            321,
+            112
+          ],
+          "cropHash": "1ecfeaad047510ebb25f348930f393c9e0338d88c9ef0821480cd79a428111cf",
+          "readings": {
+            "PP-OCRv6": "peter mills",
+            "TrOCR base": "preeter mills ."
+          },
+          "value": "peter mills",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "peter mills"
+        },
+        {
+          "box": [
+            53,
+            335,
+            309,
+            74
+          ],
+          "cropHash": "dee7783683c847cee8d9f16e359d950363dbe122c042264b219847fc9729fd14",
+          "readings": {
+            "PP-OCRv6": "eriea stone",
+            "TrOCR base": "series since"
+          },
+          "value": "erica stone",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "eriea stone",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "eriea",
+                  "to": "erica",
+                  "name": false,
+                  "gain": 0.4991
+                }
+              ],
+              "scale": 1.1,
+              "loss": 0.894
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "erica stone"
+        },
+        {
+          "box": [
+            95,
+            470,
+            320,
+            92
+          ],
+          "cropHash": "156e431519256fbb8382c9ad5a6666ed43fbc3de3cc08ff1f9a8e30fb7ff9072",
+          "readings": {
+            "PP-OCRv6": "derek clark",
+            "TrOCR base": "denck clark"
+          },
+          "value": "derek clark",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "derek clark"
+        },
+        {
+          "box": [
+            88,
+            777,
+            346,
+            111
+          ],
+          "cropHash": "407e2c44ca12e1fbd7714683bf5f665a3d7d07ddc9597f83d8c2c4c91de1933c",
+          "readings": {
+            "PP-OCRv6": "roger dean",
+            "TrOCR base": "rogger clean ."
+          },
+          "value": "roger dean",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "roger dean"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "bianca",
+        "elena cole",
+        "castor hale",
+        "eileen ford",
+        "clara stone",
+        ""
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "f01638f66491b830194969f4448ea4f8ce7dca2b10cf0177694e84a5efae7faa",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            75,
+            31,
+            193,
+            80
+          ],
+          "cropHash": "ad1c95b4d12554355b66573826cdbae7621042a00b042872debbff2563f8e2d1",
+          "readings": {
+            "PP-OCRv6": "bianea",
+            "TrOCR base": "businessmen ."
+          },
+          "value": "bianca",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196",
+            "loop": {
+              "before": "bianea",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "bianea",
+                  "to": "bianca",
+                  "name": true,
+                  "letters": [
+                    {
+                      "at": 4,
+                      "votes": 3,
+                      "median": 2.7938
+                    }
+                  ]
+                }
+              ],
+              "scales": [
+                1,
+                1.1,
+                0.9
+              ]
+            }
+          },
+          "state": "Check possible name",
+          "baseline": "bianea"
+        },
+        {
+          "box": [
+            71,
+            182,
+            288,
+            79
+          ],
+          "cropHash": "a846bb56aab228f1a00730bb4959766f44a34d404f37c8ef3dd12a86c46a8f55",
+          "readings": {
+            "PP-OCRv6": "elena cole",
+            "TrOCR base": "ellenna cable ."
+          },
+          "value": "elena cole",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "elena cole"
+        },
+        {
+          "box": [
+            47,
+            323,
+            328,
+            91
+          ],
+          "cropHash": "b05727275062c562a0f2baa5f8c3af830031b6c73c5c7b710b3ac8de61e3d612",
+          "readings": {
+            "PP-OCRv6": "castor hale",
+            "TrOCR base": "coaster-helle"
+          },
+          "value": "castor hale",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "castor hale"
+        },
+        {
+          "box": [
+            49,
+            466,
+            323,
+            124
+          ],
+          "cropHash": "c4db5bda38ff17b4cf0cbebc6c97777d6234a5ba13e0f55b6c1af3a24b670d5b",
+          "readings": {
+            "PP-OCRv6": "eileen ford",
+            "TrOCR base": "willessee feared"
+          },
+          "value": "eileen ford",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "eileen ford"
+        },
+        {
+          "box": [
+            84,
+            626,
+            315,
+            85
+          ],
+          "cropHash": "5d0d78703b0a7312d3dcff08e5aaebbd07e9c06911dd8ed5d13b126b907bfd13",
+          "readings": {
+            "PP-OCRv6": "clara stone",
+            "TrOCR base": "allanca scene ."
+          },
+          "value": "clara stone",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "clara stone"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "cameron lane",
+        "stephen",
+        "tessa crane",
+        "eric moon",
+        "henry jones"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "6fa24dd85c871851063396d8748b0fbf19d45021c7f9fe6a3944a12f7db4de3d",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            63,
+            185,
+            396,
+            75
+          ],
+          "cropHash": "7fd600e9ef5d12b477e696cf183d323fe17d90307d1c3454e69c4269b3ba9224",
+          "readings": {
+            "PP-OCRv6": "cameron lane",
+            "TrOCR base": "cameroon lane"
+          },
+          "value": "cameron lane",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "cameron lane"
+        },
+        {
+          "box": [
+            75,
+            326,
+            221,
+            107
+          ],
+          "cropHash": "a6f08bf572e589ee3bab7fe1148b3ca9b4f43cb607a1562b54c928716e63d15f",
+          "readings": {
+            "PP-OCRv6": "stephen",
+            "TrOCR base": "stephen ."
+          },
+          "value": "stephen",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "stephen"
+        },
+        {
+          "box": [
+            107,
+            488,
+            333,
+            72
+          ],
+          "cropHash": "28364a47d5d2b8153dee8846071dbf2c4f1b8ac33ac9765352f3d6dd740b0bc6",
+          "readings": {
+            "PP-OCRv6": "tessa crane",
+            "TrOCR base": "tesssea crane ."
+          },
+          "value": "tessa crane",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "tessa crane"
+        },
+        {
+          "box": [
+            108,
+            643,
+            280,
+            63
+          ],
+          "cropHash": "7fbf92ea49c3753aeb29641a1f3c825d69f507ec99c650a7f9bd342a1af92d23",
+          "readings": {
+            "PP-OCRv6": "erie moon",
+            "TrOCR base": "serrie messen ."
+          },
+          "value": "eric moon",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196",
+            "loop": {
+              "before": "erie moon",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "erie",
+                  "to": "eric",
+                  "name": true,
+                  "letters": [
+                    {
+                      "at": 3,
+                      "votes": 3,
+                      "median": 2.1111
+                    }
+                  ]
+                }
+              ],
+              "scales": [
+                0.9,
+                1,
+                1.1
+              ]
+            }
+          },
+          "state": "Check possible name",
+          "baseline": "erie moon"
+        },
+        {
+          "box": [
+            102,
+            766,
+            353,
+            124
+          ],
+          "cropHash": "45bd2bd4c2656ad3f970bcfc43dbf32ec7d1d33f9c48d7e7e07fbe292b817a25",
+          "readings": {
+            "PP-OCRv6": "henry jones",
+            "TrOCR base": "heenny jeanes ."
+          },
+          "value": "henry jones",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "henry jones"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "check each item",
+        "",
+        "accept this offer",
+        "verify the fee",
+        "accept the policy",
+        "new expiry date"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "7db3101cfcd6c265e2f9153a9c0796cc178469718585825fe69f2ab43c02a6ff",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            104,
+            23,
+            471,
+            93
+          ],
+          "cropHash": "ff45caeb04021020e8892e5df5ec12ef4b07f7c96919a3a9ad9b7b3374e6e045",
+          "readings": {
+            "PP-OCRv6": "cheek each item",
+            "TrOCR base": "cheek each item"
+          },
+          "value": "cheek each item",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "cheek each item"
+        },
+        {
+          "box": [
+            46,
+            322,
+            479,
+            114
+          ],
+          "cropHash": "80de5839df62361d7d00b915b2450bd87b5767e4dff0062068678c6d67fe373b",
+          "readings": {
+            "PP-OCRv6": "aeeept this offer",
+            "TrOCR base": "accept this offer"
+          },
+          "value": "aeeept this offer",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "aeeept this offer"
+        },
+        {
+          "box": [
+            44,
+            473,
+            446,
+            118
+          ],
+          "cropHash": "5b0beeca08d6cdf13ac2069660ea72a3c988e7099f5e0ba93b51f073024ff9f1",
+          "readings": {
+            "PP-OCRv6": "verify the fee",
+            "TrOCR base": "overify the fee"
+          },
+          "value": "verify the fee",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "verify the fee"
+        },
+        {
+          "box": [
+            69,
+            618,
+            516,
+            125
+          ],
+          "cropHash": "ad9afab9f81c22ae5bf263a0552112ed8315ea27fd3c1126476009f266f1eeb7",
+          "readings": {
+            "PP-OCRv6": "aeeept the poliey",
+            "TrOCR base": "accept the policy"
+          },
+          "value": "aeeept the poliey",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "aeeept the poliey",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "aeeept the poliey"
+        },
+        {
+          "box": [
+            56,
+            774,
+            520,
+            118
+          ],
+          "cropHash": "ed0e3af96f47e27420991bdb625f39ddf8140969c1603ef1b68b8e30c26d80d1",
+          "readings": {
+            "PP-OCRv6": "new expiry date",
+            "TrOCR base": "new expiry date"
+          },
+          "value": "new expiry date",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "new expiry date"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "check collection",
+        "office expenses",
+        "",
+        "new mailing list",
+        "correct the code",
+        "contact by mail"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "8000ecdf4e4da6ffcbc7211222cf0be90e12e5c187c74c053cc07925491236a4",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            86,
+            20,
+            490,
+            92
+          ],
+          "cropHash": "27955bb0bbe528a89268c0646cd893308c128bb82bfe690f9c13d37be973320b",
+          "readings": {
+            "PP-OCRv6": "cheek collection",
+            "TrOCR base": "check collection ."
+          },
+          "value": "cheek collection",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "cheek collection"
+        },
+        {
+          "box": [
+            104,
+            169,
+            459,
+            118
+          ],
+          "cropHash": "32a89017b5e658a4ccf30b5720497bf5fac567ceaa837f4b2a75811c43412a3c",
+          "readings": {
+            "PP-OCRv6": "offiee expenses",
+            "TrOCR base": "office expenses ."
+          },
+          "value": "office expenses",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "offiee",
+                "to": "office",
+                "logRatios": [
+                  -4.9638,
+                  -2.3074
+                ]
+              }
+            ],
+            "alternate": "offiee expenses",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "office expenses"
+        },
+        {
+          "box": [
+            35,
+            464,
+            523,
+            132
+          ],
+          "cropHash": "fa55d361a051f322d9b5282685532cabcfed45310814b1bf6d9a7ff21e5df990",
+          "readings": {
+            "PP-OCRv6": "new mailing list",
+            "TrOCR base": "new mailing list"
+          },
+          "value": "new mailing list",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "new mailing list"
+        },
+        {
+          "box": [
+            100,
+            625,
+            501,
+            87
+          ],
+          "cropHash": "a553467cbcaeccea57e746fec51011fca01735f184d4152b39f4c87338dc0ae9",
+          "readings": {
+            "PP-OCRv6": "conneet the code",
+            "TrOCR base": "correct the code"
+          },
+          "value": "correet the code",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "conneet the code",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "conneet the code",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "conneet",
+                  "to": "correet",
+                  "name": false,
+                  "gain": 3.3107
+                }
+              ],
+              "scale": 0.9,
+              "loss": 1.6016
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "correet the code"
+        },
+        {
+          "box": [
+            67,
+            765,
+            515,
+            125
+          ],
+          "cropHash": "330b01e14f7991ca33c109f8e229ae31ae8944b75c78377277a972ead887a33b",
+          "readings": {
+            "PP-OCRv6": "contaet by mail",
+            "TrOCR base": "coastered by mail"
+          },
+          "value": "contact by mail",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "contaet",
+                "to": "contact",
+                "logRatios": [
+                  -2.4815,
+                  -3.3008
+                ]
+              }
+            ],
+            "alternate": "contaet by mail",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "contact by mail"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "monthly fee due",
+        "cash collected",
+        "office address",
+        "",
+        "insurance renewal",
+        "remove my details"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "7e5e522de3ed3f52a5b0c9b3cc9bb96b736f69a50ae980b81b8e6293baae0cb7",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            44,
+            22,
+            533,
+            125
+          ],
+          "cropHash": "a405020391657964f3a03e11755a3e2618ca234787841bd03be967760f248ae2",
+          "readings": {
+            "PP-OCRv6": "monthly fee due",
+            "TrOCR base": "monthly free due"
+          },
+          "value": "monthly fee due",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "monthly fee due"
+        },
+        {
+          "box": [
+            57,
+            177,
+            411,
+            93
+          ],
+          "cropHash": "302ab39f8d078fd8dab97ba5f73d280b203089e10cee1b9e8d2ea7bb0bc2b042",
+          "readings": {
+            "PP-OCRv6": "cash colleeted",
+            "TrOCR base": "cash collected"
+          },
+          "value": "cash collected",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "colleeted",
+                "to": "collected",
+                "logRatios": [
+                  -1.8263,
+                  -0.1953
+                ]
+              }
+            ],
+            "alternate": "cash colleeted",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "cash collected"
+        },
+        {
+          "box": [
+            64,
+            319,
+            425,
+            119
+          ],
+          "cropHash": "0b361b1f3e4cc2a22523874c5ae8acb1d9c3f45fceb848439550dd465364bf27",
+          "readings": {
+            "PP-OCRv6": "offiee address",
+            "TrOCR base": "offffee address ."
+          },
+          "value": "office address",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "offiee",
+                "to": "office",
+                "logRatios": [
+                  -4.8835,
+                  -3.5756
+                ]
+              }
+            ],
+            "alternate": "offiee addness",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "office address"
+        },
+        {
+          "box": [
+            45,
+            630,
+            542,
+            93
+          ],
+          "cropHash": "cdc415949ae9024a5a186a937d2d75f5af5128284b42ed46ec2644bcc4f8eadb",
+          "readings": {
+            "PP-OCRv6": "insuranee renewal",
+            "TrOCR base": "insurance renewal"
+          },
+          "value": "insurance renewal",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "insuranee",
+                "to": "insurance",
+                "logRatios": [
+                  -3.6765,
+                  -3.7467
+                ]
+              }
+            ],
+            "alternate": "insuranee nenewal",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "insurance renewal"
+        },
+        {
+          "box": [
+            70,
+            759,
+            566,
+            126
+          ],
+          "cropHash": "ae37e4d307781de7b0e0a3c2d2c4619b309d66d4b8e82af8c5243377b8ed587b",
+          "readings": {
+            "PP-OCRv6": "remove my details",
+            "TrOCR base": "nemerve my details"
+          },
+          "value": "remove my details",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "remove my details"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "carolyn reed",
+        "janet dale",
+        "brice mason",
+        "carla kent",
+        "",
+        "seth wells"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "6cae51cdb9f1bd0cf6c77444fff94337ae2b2f213ef77dfe03816d121ac43dfc",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            67,
+            13,
+            424,
+            131
+          ],
+          "cropHash": "f8d6f2e3939eb23222a853ee654b982284ba4c08955bb41eb48a011ada91e045",
+          "readings": {
+            "PP-OCRv6": "carolyn need",
+            "TrOCR base": "carrollyn need"
+          },
+          "value": "carolyn need",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "carolyn need"
+        },
+        {
+          "box": [
+            20,
+            162,
+            338,
+            129
+          ],
+          "cropHash": "89d526206fe8c933cefcff308c8f384bb1d2dae0ad2a6125228425dda02df9d4",
+          "readings": {
+            "PP-OCRv6": "janet dale",
+            "TrOCR base": "giantet dalle"
+          },
+          "value": "janet dale",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "janet dale"
+        },
+        {
+          "box": [
+            71,
+            332,
+            361,
+            79
+          ],
+          "cropHash": "edc64488d615ddb7d3d7d4aa3efd65eef6fc893fa73d9faa129e8a46442f14cb",
+          "readings": {
+            "PP-OCRv6": "briee mason",
+            "TrOCR base": "briefee massen ."
+          },
+          "value": "briee mason",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "briee mason",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "briee mason"
+        },
+        {
+          "box": [
+            63,
+            479,
+            328,
+            82
+          ],
+          "cropHash": "0a5892ea5c22490ff919883535398c48ed0545c9c78b389e57ee019c36ab871a",
+          "readings": {
+            "PP-OCRv6": "carla kent",
+            "TrOCR base": "carla Kent"
+          },
+          "value": "carla kent",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "carla kent"
+        },
+        {
+          "box": [
+            94,
+            765,
+            332,
+            98
+          ],
+          "cropHash": "2a4a3675e344d1315c459afc8169373533f0a427820ef1a35a0ff1244317ee99",
+          "readings": {
+            "PP-OCRv6": "seth wells",
+            "TrOCR base": "setth wells ."
+          },
+          "value": "seth wells",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "seth wells",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "seth wells"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "rebecca",
+        "alex mercer",
+        "candice snow",
+        "neil hart",
+        "chase perry",
+        ""
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "943c18fae2e5707dcb48b36fe3da3ed6f9a036d89daea30f5c82399acf39cea6",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            68,
+            28,
+            255,
+            82
+          ],
+          "cropHash": "9e513b3ce2794fd8320daa6a14a10984e9f8a0d7c138b615007f25ec246e6961",
+          "readings": {
+            "PP-OCRv6": "rebeeea",
+            "TrOCR base": "rebeeea ."
+          },
+          "value": "rebeeea",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "rebeeea"
+        },
+        {
+          "box": [
+            56,
+            168,
+            355,
+            95
+          ],
+          "cropHash": "1a922a8ab0ec61cb155f8a076f075cc0808d6cd248b3241ae8b410034e24abb3",
+          "readings": {
+            "PP-OCRv6": "alex mereer",
+            "TrOCR base": "allest mercer ."
+          },
+          "value": "alex mereer",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "alex mereer"
+        },
+        {
+          "box": [
+            56,
+            325,
+            397,
+            86
+          ],
+          "cropHash": "e46d796d4b29c3a6b9095fd2e4a409344c5ba8fe0cdc302274b268f39610b7c2",
+          "readings": {
+            "PP-OCRv6": "candiee snow",
+            "TrOCR base": "canadise screw ."
+          },
+          "value": "candiee snow",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "candice snow",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "candiee snow"
+        },
+        {
+          "box": [
+            92,
+            467,
+            268,
+            95
+          ],
+          "cropHash": "c62af3419ea002b1b0ee0d5a9cafb40fae7a5341e99e912f9b5c83c1929da939",
+          "readings": {
+            "PP-OCRv6": "neil hart",
+            "TrOCR base": "sneil heart ."
+          },
+          "value": "neil hart",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "neil hart",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "neil hart"
+        },
+        {
+          "box": [
+            96,
+            621,
+            374,
+            119
+          ],
+          "cropHash": "806af667648c857a95e86ff1057cea8f58259c4a864ab8bc5d45c9aec8cac487",
+          "readings": {
+            "PP-OCRv6": "chase perry",
+            "TrOCR base": "cheese penny ."
+          },
+          "value": "chase perry",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "chase perry"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "carrie long",
+        "elaine",
+        "iris beck",
+        "casey kent",
+        "leslie young"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "59dfe86765ddba8af37c8911b7fecdb521756dac6270d78aa920487b8ee7c95a",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            63,
+            157,
+            349,
+            129
+          ],
+          "cropHash": "242fe94755db775bd9de55194890904c9b520276daa52865cf426917dd11dd6b",
+          "readings": {
+            "PP-OCRv6": "carrie long",
+            "TrOCR base": "carmie being"
+          },
+          "value": "carrie long",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "carrie long"
+        },
+        {
+          "box": [
+            107,
+            315,
+            200,
+            98
+          ],
+          "cropHash": "7b33ceb69ff8f3fd85a0920aa2ea9385d56b8282b67b7ecf241d02efed90441f",
+          "readings": {
+            "PP-OCRv6": "elaine",
+            "TrOCR base": "exclusive ."
+          },
+          "value": "elaine",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "elaine"
+        },
+        {
+          "box": [
+            100,
+            470,
+            270,
+            91
+          ],
+          "cropHash": "0dfd643b17e8eb696e56e176d039c630eb7ff1f2e8e2c3b5556831da6bbcea50",
+          "readings": {
+            "PP-OCRv6": "iris beek",
+            "TrOCR base": "iris seek"
+          },
+          "value": "iris beek",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "iris beek",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "iris beek"
+        },
+        {
+          "box": [
+            82,
+            616,
+            330,
+            124
+          ],
+          "cropHash": "b58984f2c8964c63e7e70157a9f99d3eac3d119923d043c1392f328d17937dba",
+          "readings": {
+            "PP-OCRv6": "casey kent",
+            "TrOCR base": "cassey heart ."
+          },
+          "value": "casey kent",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "casey kent"
+        },
+        {
+          "box": [
+            96,
+            770,
+            385,
+            118
+          ],
+          "cropHash": "448c495efbeba693a5ce9fa6fba69e1a5933e4f9ea56b451813b112b947e8a1b",
+          "readings": {
+            "PP-OCRv6": "leslie young",
+            "TrOCR base": "heshire young"
+          },
+          "value": "leslie young",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "leslie young"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "deduct the cost",
+        "",
+        "please check dates",
+        "please send forms",
+        "account details",
+        "update my address"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "1696b617ed2cc950cbfd835192ca0c7bab5680f47c652bb35f96f2e28e46ffca",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            61,
+            16,
+            430,
+            98
+          ],
+          "cropHash": "578ebfd9286e97806d6c4f2fa4b18444ee3f9d0ea1313ef9ff9296898ef220ab",
+          "readings": {
+            "PP-OCRv6": "deduet the cost",
+            "TrOCR base": "deduct the cost"
+          },
+          "value": "deduct the cost",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "deduet",
+                "to": "deduct",
+                "logRatios": [
+                  -4.1841,
+                  -2.2394
+                ]
+              }
+            ],
+            "alternate": "deduet the cost",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "deduct the cost"
+        },
+        {
+          "box": [
+            82,
+            313,
+            547,
+            123
+          ],
+          "cropHash": "74ea247a6d06862db051684ab8269fe7680473341c728808b0cbbad0367e96e5",
+          "readings": {
+            "PP-OCRv6": "please cheek dates",
+            "TrOCR base": "please check dates ."
+          },
+          "value": "please cheek dates",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "please cheek dates"
+        },
+        {
+          "box": [
+            27,
+            458,
+            539,
+            130
+          ],
+          "cropHash": "ce7d3dfb4657fc708381fc1fef4001e9f365fd7fea49a931d6eb8bbc0e0f4cc7",
+          "readings": {
+            "PP-OCRv6": "please send forms",
+            "TrOCR base": "release second forms ."
+          },
+          "value": "please send forms",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "please send forms"
+        },
+        {
+          "box": [
+            67,
+            615,
+            433,
+            98
+          ],
+          "cropHash": "1738281ae85ccaad0e0c866ee0d095958dc803116833c6c357763bb01a518fbe",
+          "readings": {
+            "PP-OCRv6": "account details",
+            "TrOCR base": "account details ."
+          },
+          "value": "account details",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "account details"
+        },
+        {
+          "box": [
+            58,
+            775,
+            548,
+            117
+          ],
+          "cropHash": "1f1fe7c62dd79e5452deb3a21b3e5b65286b234fbc6847bc5fdbd5870a8698cb",
+          "readings": {
+            "PP-OCRv6": "update my address",
+            "TrOCR base": "squalette my address"
+          },
+          "value": "update my address",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "update my address"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "request a copy",
+        "balance confirmed",
+        "",
+        "order renewed",
+        "process a claim",
+        "send the licence"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "c343b5d3a066767dab5a03c7f718e64964a49fb68f3cd8063bdf28d6f3bdaa19",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            76,
+            35,
+            449,
+            107
+          ],
+          "cropHash": "d21432e8a2db1a8634c04a0103b8711c6fea4c91924b0b92bf7e4d4ed43291df",
+          "readings": {
+            "PP-OCRv6": "request a copy",
+            "TrOCR base": "reequest a copy"
+          },
+          "value": "request a copy",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "request a copy"
+        },
+        {
+          "box": [
+            63,
+            168,
+            538,
+            119
+          ],
+          "cropHash": "539bcee07cf5b765db655ce220aaef41a4e93728895e02e20b5926001e0aa67c",
+          "readings": {
+            "PP-OCRv6": "balanee confirmed",
+            "TrOCR base": "challessee reaffirmed"
+          },
+          "value": "balance confirmed",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "balanee",
+                "to": "balance",
+                "logRatios": [
+                  -5.5838,
+                  -1.1664
+                ]
+              }
+            ],
+            "alternate": "balanee confirmed",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "balance confirmed"
+        },
+        {
+          "box": [
+            55,
+            474,
+            412,
+            88
+          ],
+          "cropHash": "43651782375dc963640688ac94461cb42a34b6f82c24b6628844557d428d4505",
+          "readings": {
+            "PP-OCRv6": "order menewed",
+            "TrOCR base": "cordeter reserves need"
+          },
+          "value": "order menewed",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "order menewed",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "order menewed"
+        },
+        {
+          "box": [
+            84,
+            622,
+            451,
+            112
+          ],
+          "cropHash": "c0446529aa53295ee5e0f87893f097252183d53f932f7b35adbe33df8afb6d4f",
+          "readings": {
+            "PP-OCRv6": "proeess a claim",
+            "TrOCR base": "partresses or obtaining"
+          },
+          "value": "process a claim",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "proeess",
+                "to": "process",
+                "logRatios": [
+                  -3.169,
+                  0.5146
+                ]
+              }
+            ],
+            "alternate": "process a claim",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "process a claim"
+        },
+        {
+          "box": [
+            101,
+            767,
+            444,
+            95
+          ],
+          "cropHash": "8a74fe418b8943c9a5d8a1d6ce03a43ae10a8a62dc08ebe02eb876602e65f335",
+          "readings": {
+            "PP-OCRv6": "send the lieenee",
+            "TrOCR base": "sound the licensee"
+          },
+          "value": "send the lieenee",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "send the lieenee"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "agree to renew",
+        "account verified",
+        "certified copy",
+        "",
+        "late cancellation",
+        "overdue rent"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "c4720438fdd6da10d5d4b0f93765e6698752de898066c1972c7bbf29cf645fbd",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            96,
+            37,
+            430,
+            101
+          ],
+          "cropHash": "233e14257ef319ee21ae3f3290b98eededa361873364aeb25eb5f88aa8b0164a",
+          "readings": {
+            "PP-OCRv6": "agree to menew",
+            "TrOCR base": "agence to review"
+          },
+          "value": "agree to menew",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "agnee to menew",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "agree to menew"
+        },
+        {
+          "box": [
+            103,
+            158,
+            490,
+            124
+          ],
+          "cropHash": "15fbaa5e28d725401709b5f7fd5457e9a9270e72fae6a961a15dd8a8dad2fa78",
+          "readings": {
+            "PP-OCRv6": "aecount verified",
+            "TrOCR base": "account verified"
+          },
+          "value": "account verified",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "aecount",
+                "to": "account",
+                "logRatios": [
+                  -0.2178,
+                  1.4031
+                ]
+              }
+            ],
+            "alternate": "account verified",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "account verified"
+        },
+        {
+          "box": [
+            92,
+            315,
+            387,
+            126
+          ],
+          "cropHash": "224109a08503e820d0cb6d1e116b2130d0b715d63b80252468c5c84b797213f9",
+          "readings": {
+            "PP-OCRv6": "certified copy",
+            "TrOCR base": "certified copy"
+          },
+          "value": "certified copy",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "certified copy"
+        },
+        {
+          "box": [
+            66,
+            617,
+            460,
+            94
+          ],
+          "cropHash": "217c55f835ba22a4d202d71da27c10b113f802be092be45c53528127585e7bf3",
+          "readings": {
+            "PP-OCRv6": "late caneellation",
+            "TrOCR base": "late cancellation ."
+          },
+          "value": "late cancellation",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "caneellation",
+                "to": "cancellation",
+                "logRatios": [
+                  -2.2833,
+                  -3.6172
+                ]
+              }
+            ],
+            "alternate": "late caneellation",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "late cancellation"
+        },
+        {
+          "box": [
+            70,
+            780,
+            383,
+            80
+          ],
+          "cropHash": "93f2a35594eb97adc9b6c55a61ba018f3b7c0b24afb209244ca19ecf454aa386",
+          "readings": {
+            "PP-OCRv6": "overdue ment",
+            "TrOCR base": "corrective next"
+          },
+          "value": "overdue ment",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "overdue ment",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "overdue ment"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "celine ross",
+        "george king",
+        "lacey grant",
+        "curtis reed",
+        "",
+        "elsie park"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "475c6368ce1bc5b683090a69d6d82230f2aaa978ad78fa215e63f6f865d3b528",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            62,
+            15,
+            296,
+            98
+          ],
+          "cropHash": "4ca820de9e9b13126a28ae1c280242870de6b57d31ad3a9bd066a72223957892",
+          "readings": {
+            "PP-OCRv6": "celine ross",
+            "TrOCR base": "celline moss ."
+          },
+          "value": "celine ross",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "celine ross"
+        },
+        {
+          "box": [
+            94,
+            175,
+            368,
+            117
+          ],
+          "cropHash": "4c01f6ffd09f42c23e84618d2e6b5c69dc44617a3f576f16047cf7f2bd9fc693",
+          "readings": {
+            "PP-OCRv6": "george king",
+            "TrOCR base": "greenage living"
+          },
+          "value": "george king",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "george king"
+        },
+        {
+          "box": [
+            52,
+            315,
+            359,
+            131
+          ],
+          "cropHash": "7fdf983049ba47ec40fbf8727d335559fae8ca4ce206b5943b1ba6d1f75a5600",
+          "readings": {
+            "PP-OCRv6": "lacey grant",
+            "TrOCR base": "lacey grows at"
+          },
+          "value": "lacey grant",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "lacey grant",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "lacey grant"
+        },
+        {
+          "box": [
+            90,
+            485,
+            346,
+            76
+          ],
+          "cropHash": "d98027b84d24032ff7afb88a937d8992a1d8a3c3bbeeacbe0fcc6d7ca7999fd4",
+          "readings": {
+            "PP-OCRv6": "curtis need",
+            "TrOCR base": "curtis need"
+          },
+          "value": "curtis need",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "curtis need"
+        },
+        {
+          "box": [
+            81,
+            761,
+            298,
+            129
+          ],
+          "cropHash": "a61e8992fc1fd7c70da2d726b677588c9b2af626b90e16d5fa2437685a13deb7",
+          "readings": {
+            "PP-OCRv6": "elsie park",
+            "TrOCR base": "pelsie Park"
+          },
+          "value": "elsie park",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "elsie park"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "clarence",
+        "louis cook",
+        "claude morris",
+        "leah wade",
+        "marcia dean",
+        ""
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "312c41182d890084725c195206f0db9feb29ddcacc2809e9bc7c633afd38253b",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            92,
+            28,
+            249,
+            85
+          ],
+          "cropHash": "d5f58c14dfb6349909997db51012518e1d58444d3f557c7cf7a7f77cdd1ae02d",
+          "readings": {
+            "PP-OCRv6": "clamenee",
+            "TrOCR base": "collashes see ."
+          },
+          "value": "clamenee",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "clamenee"
+        },
+        {
+          "box": [
+            75,
+            172,
+            300,
+            91
+          ],
+          "cropHash": "edc409faed80d5db72e49748fb2b7f8ee241928ef915d32aaf134a715b7d13b3",
+          "readings": {
+            "PP-OCRv6": "louis cook",
+            "TrOCR base": "lequis create"
+          },
+          "value": "louis cook",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "louis cook"
+        },
+        {
+          "box": [
+            73,
+            326,
+            378,
+            87
+          ],
+          "cropHash": "cb135ec3b3a7b7c0790e373961370c4d7efff9cb2649478949307440b25e85db",
+          "readings": {
+            "PP-OCRv6": "claude morris",
+            "TrOCR base": "allaudette mantis"
+          },
+          "value": "claude morris",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "claude morris"
+        },
+        {
+          "box": [
+            90,
+            467,
+            308,
+            98
+          ],
+          "cropHash": "ca9bee8323305abc577094062a93d7650ab76326023ef3b6379357b6d2414de6",
+          "readings": {
+            "PP-OCRv6": "leah wade",
+            "TrOCR base": "Health made"
+          },
+          "value": "leah wade",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "leah wade",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "leah wade"
+        },
+        {
+          "box": [
+            84,
+            633,
+            377,
+            76
+          ],
+          "cropHash": "6a7bcd28c43e822185759b4958e5a564d5a83e6e947ecdba502f6ff8b60b8aee",
+          "readings": {
+            "PP-OCRv6": "marcia dean",
+            "TrOCR base": "nearmia dean ."
+          },
+          "value": "marcia dean",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "marcia dean"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "cedar brooks",
+        "genevieve",
+        "eve cooper",
+        "callum ward",
+        "janine lake"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "b6f73e9fd9c87011a99cd767ee87902fca1ed3aecdd2b3700185e772316e844b",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            74,
+            182,
+            365,
+            80
+          ],
+          "cropHash": "2f154cd822bd1656631a767af386e684032daded7924761cc1789a56793d7250",
+          "readings": {
+            "PP-OCRv6": "cedar brooks",
+            "TrOCR base": "cedar breezes"
+          },
+          "value": "cedar brooks",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "cedar brooks"
+        },
+        {
+          "box": [
+            84,
+            351,
+            287,
+            86
+          ],
+          "cropHash": "d7831030918957ea616de78a3c0e3dd47ad1056f954cff7ad1a30b4bb6c2de65",
+          "readings": {
+            "PP-OCRv6": "genevieve",
+            "TrOCR base": "agenciesities here"
+          },
+          "value": "genevieve",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "genevieve"
+        },
+        {
+          "box": [
+            94,
+            499,
+            306,
+            79
+          ],
+          "cropHash": "1b004abf5a471fbf7220fcb168033e08efc506c19b8c79e8fc61a3ee2fd87160",
+          "readings": {
+            "PP-OCRv6": "eve cooper",
+            "TrOCR base": "evekeeper ."
+          },
+          "value": "eve cooper",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "eve cooper"
+        },
+        {
+          "box": [
+            72,
+            625,
+            377,
+            86
+          ],
+          "cropHash": "2ab3b39d02c1df0255d03d9c72cb407b719ce24791533603ed4b09bec38a95b4",
+          "readings": {
+            "PP-OCRv6": "callum ward",
+            "TrOCR base": "callium ward ."
+          },
+          "value": "callum ward",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "callum ward",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "callum ward"
+        },
+        {
+          "box": [
+            56,
+            760,
+            361,
+            129
+          ],
+          "cropHash": "93fcf310107b985397ec52c77c5b4780fc103a508be5a7c721dc072bac44c06c",
+          "readings": {
+            "PP-OCRv6": "janine lake",
+            "TrOCR base": "signuine lake ."
+          },
+          "value": "janine lake",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "janine lake",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "janine lake"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "cancel direct debit",
+        "",
+        "record the credit",
+        "issue my letter",
+        "access denied",
+        "the terms expired"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "444a5bb4c26af7cd18fa9450bcbd646e910547b1e90a383ed806628fcb5367df",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            56,
+            29,
+            473,
+            81
+          ],
+          "cropHash": "86a147651ea245f341654f0da5286684afb1d37e6a8a24dd03c6f3dfd783d4d3",
+          "readings": {
+            "PP-OCRv6": "caneel direet debit",
+            "TrOCR base": "cameel direct debt"
+          },
+          "value": "cancel direct debit",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "caneel",
+                "to": "cancel",
+                "logRatios": [
+                  -4.5232,
+                  -4.29
+                ]
+              },
+              {
+                "index": 1,
+                "from": "direet",
+                "to": "direct",
+                "logRatios": [
+                  -4.0975,
+                  -6.4405
+                ]
+              }
+            ],
+            "alternate": "caneel direet debit",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "cancel direct debit"
+        },
+        {
+          "box": [
+            55,
+            330,
+            422,
+            80
+          ],
+          "cropHash": "aec18691ba15e2b2dbaec96844c535225d77f110506aaccf2c10760fa25816ef",
+          "readings": {
+            "PP-OCRv6": "reeard the credit",
+            "TrOCR base": "recommand the credit"
+          },
+          "value": "reeard the credit",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "neeard the credit",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "reeard the credit"
+        },
+        {
+          "box": [
+            44,
+            477,
+            383,
+            112
+          ],
+          "cropHash": "5ff513366e62c35a94da5b2fe631345a2e1c66cb58d965275563dc632eee6848",
+          "readings": {
+            "PP-OCRv6": "issue my letter",
+            "TrOCR base": "issue my letter"
+          },
+          "value": "issue my letter",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "issue my letter"
+        },
+        {
+          "box": [
+            88,
+            630,
+            367,
+            81
+          ],
+          "cropHash": "d201dfc3a69aca7ed1c333b82ef6a69d6df32c538af28662098dcd8ece2cc723",
+          "readings": {
+            "PP-OCRv6": "aeeess denied",
+            "TrOCR base": "access denied"
+          },
+          "value": "access denied",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "aeeess denied",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "aeeess",
+                  "to": "access",
+                  "name": false,
+                  "gain": 0.5012
+                }
+              ],
+              "scale": 1.1,
+              "loss": 1.4209
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "access denied"
+        },
+        {
+          "box": [
+            65,
+            777,
+            452,
+            107
+          ],
+          "cropHash": "f0efe9c1da22c2531dad19ac1349abf59f9b61f126200402ffcc08155720f296",
+          "readings": {
+            "PP-OCRv6": "the terms expired",
+            "TrOCR base": "the terms expired"
+          },
+          "value": "the terms expired",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "the terms expired"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "collect in branch",
+        "licence cancelled",
+        "",
+        "settlement due",
+        "check receipt",
+        "record the debit"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "806c9822a812b9f16c12c5614eeef272fcb52faccc8ea71cc73aa500efc5df2c",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            96,
+            28,
+            425,
+            82
+          ],
+          "cropHash": "9f53132a790dbd3ad52a5409a3e484dcafb2e65f6662c0a5cb2d56bb748dc0c5",
+          "readings": {
+            "PP-OCRv6": "colleet in branch",
+            "TrOCR base": "colleet in Sarawesh ."
+          },
+          "value": "collect in branch",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "colleet",
+                "to": "collect",
+                "logRatios": [
+                  -4.4979,
+                  -1.8477
+                ]
+              }
+            ],
+            "alternate": "calleet in branch",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "collect in branch"
+        },
+        {
+          "box": [
+            94,
+            178,
+            443,
+            82
+          ],
+          "cropHash": "b8dd2b3b333c8bedde264004727e06b98c98dc6852792de98893b47e5f5c6aa1",
+          "readings": {
+            "PP-OCRv6": "lieenee caneelled",
+            "TrOCR base": "license cancelled"
+          },
+          "value": "licence cancelled",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196",
+            "loop": {
+              "before": "lieenee caneelled",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "lieenee",
+                  "to": "licence",
+                  "name": true,
+                  "letters": [
+                    {
+                      "at": 2,
+                      "votes": 3,
+                      "median": 1.2795
+                    },
+                    {
+                      "at": 5,
+                      "votes": 3,
+                      "median": 2.172
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "from": "caneelled",
+                  "to": "cancelled",
+                  "name": true,
+                  "letters": [
+                    {
+                      "at": 3,
+                      "votes": 3,
+                      "median": 1.9599
+                    }
+                  ]
+                }
+              ],
+              "scales": [
+                0.9,
+                1,
+                1.1
+              ]
+            }
+          },
+          "state": "Check possible name",
+          "baseline": "lieenee caneelled"
+        },
+        {
+          "box": [
+            63,
+            480,
+            368,
+            81
+          ],
+          "cropHash": "5506c291161c571e8b85fa9959d6928a88a5a7d2d4c866fdcf5af26ea0a0aafe",
+          "readings": {
+            "PP-OCRv6": "settlement due",
+            "TrOCR base": "settlement due"
+          },
+          "value": "settlement due",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "settlement due"
+        },
+        {
+          "box": [
+            98,
+            624,
+            350,
+            113
+          ],
+          "cropHash": "3aeda4c4035ed84a236b8d3bca6fbf76a559674af108fe5dfa3397855f26b222",
+          "readings": {
+            "PP-OCRv6": "cheek reeeipt",
+            "TrOCR base": "chesele receipt"
+          },
+          "value": "cheek reccipt",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "cheek reeeipt",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "cheek reeeipt",
+              "edits": [
+                {
+                  "index": 1,
+                  "from": "reeeipt",
+                  "to": "reccipt",
+                  "name": false,
+                  "gain": 0.331
+                }
+              ],
+              "scale": 1,
+              "loss": 1.3331
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "cheek reccipt"
+        },
+        {
+          "box": [
+            90,
+            780,
+            403,
+            82
+          ],
+          "cropHash": "9c696139161ea41f8985e0a4519945e981a289273cafd61266d06597acfb0e2f",
+          "readings": {
+            "PP-OCRv6": "reeard the debit",
+            "TrOCR base": "received the debut"
+          },
+          "value": "reeard the debit",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "reeard the debit",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "reeard the debit"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "delete the entry",
+        "credit adjustment",
+        "transfer complete",
+        "",
+        "receipt number",
+        "reserve funds"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "8da55b3a08d0776c510fb08bf1ec3575e509ea15f5b6102350bbcf4e934a25cf",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            47,
+            24,
+            407,
+            119
+          ],
+          "cropHash": "0dc771836a34459ad9864b17f8c277a3c5c2a605202f37aee5c025f964c73b66",
+          "readings": {
+            "PP-OCRv6": "delete the entry",
+            "TrOCR base": "delete the entry"
+          },
+          "value": "delete the entry",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "delete the entry"
+        },
+        {
+          "box": [
+            44,
+            174,
+            431,
+            111
+          ],
+          "cropHash": "e9ef4e25a746c93f4851d166f0ec4279afd7c46364ee40aaf153f7dad9e1603e",
+          "readings": {
+            "PP-OCRv6": "credit adjustment",
+            "TrOCR base": "credit adjustment"
+          },
+          "value": "credit adjustment",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "credit adjustment"
+        },
+        {
+          "box": [
+            95,
+            321,
+            447,
+            110
+          ],
+          "cropHash": "ef9bd86ef8f9e0595192bf42053d2a6eef766807144170df67d5cd89fc648ab2",
+          "readings": {
+            "PP-OCRv6": "transfer complete",
+            "TrOCR base": "transfer complete"
+          },
+          "value": "transfer complete",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "transfer complete"
+        },
+        {
+          "box": [
+            42,
+            637,
+            374,
+            93
+          ],
+          "cropHash": "273267ad4cdc4605b4a0ae4137ecbd10dda18417295e43fb8784fb78fe307f69",
+          "readings": {
+            "PP-OCRv6": "reeeipt number",
+            "TrOCR base": "reeeeepet number ."
+          },
+          "value": "receipt number",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "reeeipt",
+                "to": "receipt",
+                "logRatios": [
+                  -3.7203,
+                  -0.2939
+                ]
+              }
+            ],
+            "alternate": "reeeipt number",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "receipt number"
+        },
+        {
+          "box": [
+            56,
+            782,
+            346,
+            101
+          ],
+          "cropHash": "7cbf2b4f58705a115087143ef8a5d4d784bdb7d9ab5dd2cdfe88f24cb1beeb25",
+          "readings": {
+            "PP-OCRv6": "reserve funds",
+            "TrOCR base": "revenue funds ."
+          },
+          "value": "reserve funds",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "reserve funds"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "marcel fox",
+        "ellie woods",
+        "grace foster",
+        "marco price",
+        "",
+        "fred evans"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "a3d70989977bbd82a45425ef43640cae9c3a4c354be163d80f69e9fc65d93b86",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            94,
+            21,
+            295,
+            112
+          ],
+          "cropHash": "363585893ce1147d914dc83a9fcb3cfe4d1345b89191d0172d9e6372be4e0b54",
+          "readings": {
+            "PP-OCRv6": "mareel fox",
+            "TrOCR base": "mannel fax ."
+          },
+          "value": "marcel fox",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "mareel fax",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "mareel fox",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "mareel",
+                  "to": "marcel",
+                  "name": false,
+                  "gain": 0.7103
+                }
+              ],
+              "scale": 1,
+              "loss": 1.1263
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "marcel fox"
+        },
+        {
+          "box": [
+            66,
+            178,
+            267,
+            82
+          ],
+          "cropHash": "a76e695c7d01d2e177d72ea45484a812a7ba68efb29b1e82ee14652204b44b84",
+          "readings": {
+            "PP-OCRv6": "ellie woods",
+            "TrOCR base": "allie woreds ."
+          },
+          "value": "cllie woods",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "ellie woods",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "ellie",
+                  "to": "cllie",
+                  "name": false,
+                  "gain": 0.4712
+                }
+              ],
+              "scale": 1.1,
+              "loss": 1.2878
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "cllie woods"
+        },
+        {
+          "box": [
+            32,
+            327,
+            316,
+            111
+          ],
+          "cropHash": "e9bbe4e38fb7171740827ddb763e8ae6633cfcb2250f413fdec7b194f5c03dd8",
+          "readings": {
+            "PP-OCRv6": "graee foster",
+            "TrOCR base": "grovee faster"
+          },
+          "value": "grace foster",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "graee",
+                "to": "grace",
+                "logRatios": [
+                  -4.7478,
+                  -1.9255
+                ]
+              }
+            ],
+            "alternate": "graee faster",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check suggested spelling",
+          "baseline": "grace foster"
+        },
+        {
+          "box": [
+            93,
+            485,
+            309,
+            98
+          ],
+          "cropHash": "8352e8668d8aec1ae0e7dc4ab4a2e8d89f41b8ab73117e3ae807220f6e7e3920",
+          "readings": {
+            "PP-OCRv6": "marea priee",
+            "TrOCR base": "measures price"
+          },
+          "value": "marca priee",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "marea priee",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "marea",
+                  "to": "marca",
+                  "name": false,
+                  "gain": 0.1959
+                }
+              ],
+              "scale": 1,
+              "loss": 1.4789
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "marca priee"
+        },
+        {
+          "box": [
+            89,
+            777,
+            273,
+            105
+          ],
+          "cropHash": "657aadac1dc9be65194d80fc9d038af99a4baaea32644163f13352db8c92d932",
+          "readings": {
+            "PP-OCRv6": "fred evans",
+            "TrOCR base": "faced exams ."
+          },
+          "value": "fred evans",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "fred evans"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "nicole",
+        "wendy chase",
+        "alice hart",
+        "emma hope",
+        "lucille gray",
+        ""
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "03a288a6e3a2357d2d910137a40699fe16d971778326bf1fffecc59750a369a4",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            74,
+            35,
+            154,
+            74
+          ],
+          "cropHash": "2d84636beb9dd9985b2342b12af3e3c915e7d0d96e80128bb34862b97f02fd23",
+          "readings": {
+            "PP-OCRv6": "nieale",
+            "TrOCR base": "siegelle"
+          },
+          "value": "nicale",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196",
+            "loop": {
+              "before": "nieale",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "nieale",
+                  "to": "nicale",
+                  "name": true,
+                  "letters": [
+                    {
+                      "at": 2,
+                      "votes": 4,
+                      "median": 2.1343
+                    }
+                  ]
+                }
+              ],
+              "scales": [
+                1.1,
+                1.22,
+                1,
+                1.35
+              ]
+            }
+          },
+          "state": "Check possible name",
+          "baseline": "nieale"
+        },
+        {
+          "box": [
+            45,
+            173,
+            338,
+            117
+          ],
+          "cropHash": "8d2c95d68c6df27af6b22c9e8c6bd3fd8ac8cdaac019bf8d611230ed2d32c6f2",
+          "readings": {
+            "PP-OCRv6": "wendy chase",
+            "TrOCR base": "unnesuary disease ."
+          },
+          "value": "wendy chase",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "wendy chase",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "wendy chase"
+        },
+        {
+          "box": [
+            63,
+            335,
+            262,
+            75
+          ],
+          "cropHash": "5e6c3e658f4ae7ade9ebebf989e1fc59b9da2c8f15a179ad385263f12bc7c534",
+          "readings": {
+            "PP-OCRv6": "aliee hart",
+            "TrOCR base": "allice heart ."
+          },
+          "value": "alice hart",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "aliee hart",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "aliee hart",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "aliee",
+                  "to": "alice",
+                  "name": false,
+                  "gain": 0.2764
+                }
+              ],
+              "scale": 1,
+              "loss": 1.5032
+            },
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check letter shapes",
+          "baseline": "alice hart"
+        },
+        {
+          "box": [
+            78,
+            476,
+            295,
+            104
+          ],
+          "cropHash": "46d5d2de0db745caa3327b96d98540b3d3bef2f2ca294d56432937fdf5340953",
+          "readings": {
+            "PP-OCRv6": "emma hope",
+            "TrOCR base": "common because"
+          },
+          "value": "emma hope",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "emma hope"
+        },
+        {
+          "box": [
+            73,
+            626,
+            320,
+            110
+          ],
+          "cropHash": "b2723f911e60c404345043049ef4e78f9fcaeab9e92e2f9a3e04bcf6a2308cbf",
+          "readings": {
+            "PP-OCRv6": "lueille gray",
+            "TrOCR base": "luneille gray"
+          },
+          "value": "lucille gray",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196",
+            "loop": {
+              "before": "lueille gray",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "lueille",
+                  "to": "lucille",
+                  "name": true,
+                  "letters": [
+                    {
+                      "at": 2,
+                      "votes": 4,
+                      "median": 1.0966
+                    }
+                  ]
+                }
+              ],
+              "scales": [
+                1,
+                1.1,
+                0.9,
+                1.22
+              ]
+            }
+          },
+          "state": "Check possible name",
+          "baseline": "lueille gray"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "celia tanner",
+        "estelle",
+        "erin craig",
+        "celeste ray",
+        "laura webber"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "0667c197d8a869538ea3a7d87d5e53bf17348a33eba22ed6c50400aac3d07dd4",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            67,
+            185,
+            319,
+            73
+          ],
+          "cropHash": "828df0ebd134c9d9eedd66c095238e58b3c411b9617bb3f8678f86266f61b159",
+          "readings": {
+            "PP-OCRv6": "celia tanner",
+            "TrOCR base": "cellia transmer ."
+          },
+          "value": "celia tanner",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "celia tanner",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "celia tanner"
+        },
+        {
+          "box": [
+            85,
+            329,
+            171,
+            80
+          ],
+          "cropHash": "a027b77ccc9355c1e0079e333253e7c31fa1fbaa8cfb966affbf42cfc564974c",
+          "readings": {
+            "PP-OCRv6": "estelle",
+            "TrOCR base": "estelle"
+          },
+          "value": "estelle",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "estelle"
+        },
+        {
+          "box": [
+            153,
+            504,
+            149,
+            9
+          ],
+          "cropHash": "2943ff8fbeb56c3b188a91285f9bbe72655ee75d9754a78ead816259c648b808",
+          "readings": {
+            "PP-OCRv6": "",
+            "TrOCR base": "A total of total of total total total of total total total total total total total total total of total"
+          },
+          "value": "A total of total of total total total of total total total total total total total total total of total",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "A total of total of total total total of total total total total total total total total total of total"
+        },
+        {
+          "box": [
+            86,
+            506,
+            250,
+            76
+          ],
+          "cropHash": "c134321baba1c1c8375d95d784ab9b9b5bdec32c4b79f94a4296f636a68ec0fd",
+          "readings": {
+            "PP-OCRv6": "erin craig",
+            "TrOCR base": "Erin Craig"
+          },
+          "value": "erin craig",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "erin craig"
+        },
+        {
+          "box": [
+            88,
+            621,
+            293,
+            118
+          ],
+          "cropHash": "83a400195828d2d1bc14c23d5a35a2e954370c9857c5857af2eccfb946e21be5",
+          "readings": {
+            "PP-OCRv6": "celeste ray",
+            "TrOCR base": "celeste ray"
+          },
+          "value": "celeste ray",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "celeste ray"
+        },
+        {
+          "box": [
+            50,
+            781,
+            333,
+            82
+          ],
+          "cropHash": "5dcfe3e8b99b2ebcbad5a1fc7613e10e8f303acb071032c5b766902a86b8ef00",
+          "readings": {
+            "PP-OCRv6": "laura webber",
+            "TrOCR base": "Laura Welaker"
+          },
+          "value": "laura webber",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "laura webber"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "reject the notice",
+        "",
+        "balance checked",
+        "fee waived",
+        "accept payment",
+        "payment released"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "872576cd3734b777fe6fa546657f071949d8fca8410bea1462ab02613ff2a2d6",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            69,
+            32,
+            432,
+            94
+          ],
+          "cropHash": "aae0035fc3b7817d989d76853f947adf11884dbba1f41bc062349ab2661f2d56",
+          "readings": {
+            "PP-OCRv6": "reject the notice",
+            "TrOCR base": "reject the notice"
+          },
+          "value": "reject the notice",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "reject the notice"
+        },
+        {
+          "box": [
+            112,
+            340,
+            442,
+            68
+          ],
+          "cropHash": "156fd27c0f601b337d02fba30eaf8df05783be919274dacc73f9cfa67bb69358",
+          "readings": {
+            "PP-OCRv6": "balance checked",
+            "TrOCR base": "balance checked"
+          },
+          "value": "balance checked",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "balance checked"
+        },
+        {
+          "box": [
+            48,
+            484,
+            292,
+            93
+          ],
+          "cropHash": "17294a0dce3cddc8c1fe7b861fea1483f3b51031a29ff13da41da0e9205d73e3",
+          "readings": {
+            "PP-OCRv6": "fee waived",
+            "TrOCR base": "free examined"
+          },
+          "value": "fee waived",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "fee waived"
+        },
+        {
+          "box": [
+            50,
+            643,
+            426,
+            82
+          ],
+          "cropHash": "3490ac2f8cb7e778b2bc6aeda80bddd8be11053edf120ef0d9f889196ca1351c",
+          "readings": {
+            "PP-OCRv6": "accept payment",
+            "TrOCR base": "accepted payment"
+          },
+          "value": "accept payment",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "accept payment"
+        },
+        {
+          "box": [
+            106,
+            783,
+            483,
+            93
+          ],
+          "cropHash": "29e4ace17eb9acc73445383022ae00c8d4cd9a0dd168286c8ed5c3988f63d014",
+          "readings": {
+            "PP-OCRv6": "payment released",
+            "TrOCR base": "paymentment released"
+          },
+          "value": "payment released",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "payment released"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "receipt copy",
+        "cycle complete",
+        "",
+        "funds returned",
+        "accept my cheque",
+        "cancel the card"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "ff66a66deda16b488c7dde980764ba6b95f481e967ef26ba7690531da156239d",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            51,
+            44,
+            320,
+            81
+          ],
+          "cropHash": "e53e2566b9a95d4e7d2fae945f8d3d0f4ff034aa0579efc7ffe196343a759bfa",
+          "readings": {
+            "PP-OCRv6": "receipt copy",
+            "TrOCR base": "receipt copy"
+          },
+          "value": "receipt copy",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "receipt copy"
+        },
+        {
+          "box": [
+            71,
+            187,
+            391,
+            88
+          ],
+          "cropHash": "88624baf9764d8e451b6e69b4435fcedfceae0038bbe7eed861c6d2636b885b2",
+          "readings": {
+            "PP-OCRv6": "cycle complete",
+            "TrOCR base": "cynolds complete"
+          },
+          "value": "cycle complete",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "cycle complete"
+        },
+        {
+          "box": [
+            66,
+            487,
+            414,
+            88
+          ],
+          "cropHash": "32172d62aed210971197a535c2980b2bebc0af305b119ff9a291a3b90e6b7359",
+          "readings": {
+            "PP-OCRv6": "funds returned",
+            "TrOCR base": "farrado returned"
+          },
+          "value": "funds returned",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "funds returned"
+        },
+        {
+          "box": [
+            47,
+            636,
+            470,
+            92
+          ],
+          "cropHash": "9a0ca425051de9d91b689ca2b770a89140b443fec3e0fb5950ff415ffde64ea4",
+          "readings": {
+            "PP-OCRv6": "accept my cheque",
+            "TrOCR base": "concept may colleague"
+          },
+          "value": "accept my cheque",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "accept my cheque"
+        },
+        {
+          "box": [
+            97,
+            790,
+            400,
+            68
+          ],
+          "cropHash": "21b7b284410c0c98c1fdff34d0eb3b78a41fc5e68d977c976a2d2b0ca8ccf243",
+          "readings": {
+            "PP-OCRv6": "cancel the card",
+            "TrOCR base": "carned the card"
+          },
+          "value": "cancel the card",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "cancel the card"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "hold this payment",
+        "change the limit",
+        "second notice",
+        "",
+        "centre closed",
+        "send me details"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "31e847be022d8385aab5c7aa361a2e5fd33e105142b4711fda133c01a60a83d5",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            85,
+            34,
+            516,
+            87
+          ],
+          "cropHash": "e5a9c21aae57d70c5436c208177ea46697f718154f3530e1f601f0ba72031130",
+          "readings": {
+            "PP-OCRv6": "hold this payment",
+            "TrOCR base": "hold this payment"
+          },
+          "value": "hold this payment",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "hold this payment"
+        },
+        {
+          "box": [
+            51,
+            179,
+            415,
+            98
+          ],
+          "cropHash": "d3f4da50ea9f8cfd04c1894e848260a4ed3b5b3e72b1136ea13e22ed613a8e6a",
+          "readings": {
+            "PP-OCRv6": "change the limit",
+            "TrOCR base": "ethrange the limit"
+          },
+          "value": "change the limit",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "change the limit"
+        },
+        {
+          "box": [
+            77,
+            341,
+            361,
+            68
+          ],
+          "cropHash": "80f45fce6964d53afdf6ded966959d09f9429b931c55cd03b0fd2e2f34af7f8b",
+          "readings": {
+            "PP-OCRv6": "second notice",
+            "TrOCR base": "second notice ."
+          },
+          "value": "second notice",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "second notice"
+        },
+        {
+          "box": [
+            48,
+            640,
+            333,
+            67
+          ],
+          "cropHash": "31badb32d29193db8aafaac8e8a206823ea59f4645219e800d2954f82ceebad8",
+          "readings": {
+            "PP-OCRv6": "centre closed",
+            "TrOCR base": "centre closed"
+          },
+          "value": "centre closed",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "centre closed"
+        },
+        {
+          "box": [
+            78,
+            789,
+            408,
+            79
+          ],
+          "cropHash": "03d62943de223551f131f55f9d3aa4ba13320156991a49b9158671c418abce1a",
+          "readings": {
+            "PP-OCRv6": "send me details",
+            "TrOCR base": "send me details"
+          },
+          "value": "send me details",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "send me details"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "Cora Bell",
+        "Renee Hill",
+        "Lucy Carter",
+        "Chloe Tate",
+        "",
+        "Vera Hunt"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "b228cd0288e699accee935a7784306c743a5c2522acb6d3e62e6bd8ae0ad7dc0",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            74,
+            38,
+            285,
+            69
+          ],
+          "cropHash": "f946491943bfe1634918b94632e2e10f7b00d43a52cd9b4427e07fe090bcf652",
+          "readings": {
+            "PP-OCRv6": "Cora Bell",
+            "TrOCR base": "Can't Bell"
+          },
+          "value": "Cora Bell",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Cora Bell"
+        },
+        {
+          "box": [
+            69,
+            186,
+            316,
+            74
+          ],
+          "cropHash": "a2b177b8642ee417a5c88b386dac8ce9a62955d9cda273a78e2df1fc293a039c",
+          "readings": {
+            "PP-OCRv6": "Renee Hill",
+            "TrOCR base": "Renee Hill"
+          },
+          "value": "Renee Hill",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "Renee Hill"
+        },
+        {
+          "box": [
+            111,
+            335,
+            349,
+            92
+          ],
+          "cropHash": "8081cffe1b5a3b849e45a81970001494f145cfd67168cdb5cdc1c1a1aa77f569",
+          "readings": {
+            "PP-OCRv6": "Lucy Carter",
+            "TrOCR base": "Lancy Carter"
+          },
+          "value": "Lucy Carter",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Lucy Carter"
+        },
+        {
+          "box": [
+            75,
+            488,
+            278,
+            69
+          ],
+          "cropHash": "54378a498a132bd158d702cf6e01f3d319af222127f11f2c1d27fd4a96f4a07d",
+          "readings": {
+            "PP-OCRv6": "Chloe Tate",
+            "TrOCR base": "Chloe Tate"
+          },
+          "value": "Chloe Tate",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "Chloe Tate"
+        },
+        {
+          "box": [
+            107,
+            790,
+            292,
+            67
+          ],
+          "cropHash": "e7376e9d6ef0880b003a4c62e0856b3759dd6b3ffa667d2fb20d5814e8768096",
+          "readings": {
+            "PP-OCRv6": "Vera Hunt",
+            "TrOCR base": "Denna Florent"
+          },
+          "value": "Vera Hunt",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Vera Hunt"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "Cecilia",
+        "Miles Crane",
+        "Connor Finch",
+        "Edward Lee",
+        "Felice Nash",
+        ""
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "0c7237b407edcf710bdfade7410dbfad297c584a123601b6401c1492b2ccc2bf",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            100,
+            35,
+            190,
+            73
+          ],
+          "cropHash": "c6ed075824971ee82420b77bd7837a1d4d0dcf1d408c8761e46031efd971aba3",
+          "readings": {
+            "PP-OCRv6": "Cecilia",
+            "TrOCR base": "Cecilies"
+          },
+          "value": "Cecilia",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Cecilia"
+        },
+        {
+          "box": [
+            107,
+            189,
+            345,
+            68
+          ],
+          "cropHash": "08796ff6d772c229ee4d762846fbfaa4523789c880a1f3453d1441e634c1e8f9",
+          "readings": {
+            "PP-OCRv6": "Miles Crane",
+            "TrOCR base": "Willies' Chance"
+          },
+          "value": "Miles Crane",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Miles Crane"
+        },
+        {
+          "box": [
+            59,
+            338,
+            377,
+            72
+          ],
+          "cropHash": "3c72d918bedf043335e7835163c85c47ce4874a00a36fe63cfed59ded13bf237",
+          "readings": {
+            "PP-OCRv6": "Connor Finch",
+            "TrOCR base": "Commonwealth"
+          },
+          "value": "Connor Finch",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Connor Finch"
+        },
+        {
+          "box": [
+            105,
+            490,
+            339,
+            68
+          ],
+          "cropHash": "b282d354beec0cb06a8032b87a0d46146ae197884e546884aa58050630fa1159",
+          "readings": {
+            "PP-OCRv6": "Edward Lee",
+            "TrOCR base": "External links"
+          },
+          "value": "Edward Lee",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Edward Lee"
+        },
+        {
+          "box": [
+            100,
+            636,
+            318,
+            72
+          ],
+          "cropHash": "fae7b5544d8f67c4813cbd4f018f4008fd63492097d1cc1476520ebd45e8e61c",
+          "readings": {
+            "PP-OCRv6": "Felice Nash",
+            "TrOCR base": "Felice North"
+          },
+          "value": "Felice Nash",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Felice Nash"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "Vincent Lee",
+        "Denise",
+        "Alan Prince",
+        "Rachel North",
+        "Keith Warren"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "c041da49796aaac55950ff97d97d1c338cfe1d7f1cb61dd30cb34f03f0cc68a4",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            110,
+            189,
+            308,
+            72
+          ],
+          "cropHash": "5f042e83fd8f40f57ae2b075694161662145e1610e2eaf5ad85f902cc4841151",
+          "readings": {
+            "PP-OCRv6": "Vincent Lee",
+            "TrOCR base": "Vincent Lee"
+          },
+          "value": "Vincent Lee",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "Vincent Lee"
+        },
+        {
+          "box": [
+            59,
+            339,
+            196,
+            68
+          ],
+          "cropHash": "11a645ca377ab72ef2fb82b9851506964f16f3cb546972f083dc41e01120b4cb",
+          "readings": {
+            "PP-OCRv6": "Denise",
+            "TrOCR base": "Dennise"
+          },
+          "value": "Denise",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Denise"
+        },
+        {
+          "box": [
+            80,
+            487,
+            322,
+            73
+          ],
+          "cropHash": "c9bc09082da1cbaf8368eedee0551745c4e373cd9a7cac2585b5a4d4e7186502",
+          "readings": {
+            "PP-OCRv6": "Alan Prince",
+            "TrOCR base": "Allison Prince"
+          },
+          "value": "Alan Prince",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Alan Prince"
+        },
+        {
+          "box": [
+            81,
+            636,
+            376,
+            72
+          ],
+          "cropHash": "73b6ff3fbd6ffaa7991df39224c535b40bf63bc06c5d64c06808e698795c64fd",
+          "readings": {
+            "PP-OCRv6": "Rachel North",
+            "TrOCR base": "Rachel North"
+          },
+          "value": "Rachel North",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "Rachel North"
+        },
+        {
+          "box": [
+            61,
+            790,
+            388,
+            69
+          ],
+          "cropHash": "2a57076e4e09c88f0b6a2bdca89ae9aed48849e37ec4cb35f990606f5602b967",
+          "readings": {
+            "PP-OCRv6": "Keith Warren",
+            "TrOCR base": "Keith Warren"
+          },
+          "value": "Keith Warren",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "Keith Warren"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "invoice received",
+        "",
+        "secure my credit",
+        "renew my lease",
+        "account amended",
+        "extend my limit"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "919d97567164ecc9d6ce80aa9ffbe367d8289604115bf807b690b33ac38cb573",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            44,
+            49,
+            388,
+            57
+          ],
+          "cropHash": "d130b7bd68661d3b6a7fe24d04f7214a808dcf5aaa9a0f22da7d34036e6f6c5b",
+          "readings": {
+            "PP-OCRv6": "invoice received",
+            "TrOCR base": "innessee received"
+          },
+          "value": "invoice received",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "invoice received"
+        },
+        {
+          "box": [
+            61,
+            341,
+            378,
+            87
+          ],
+          "cropHash": "8bb58d72222b3749c99c58c03c39ba05c274b1ff6ead4b0c1c20a4a4b303cb33",
+          "readings": {
+            "PP-OCRv6": "secure my credit",
+            "TrOCR base": "secure . We may aren't"
+          },
+          "value": "secure my credit",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "secure my credit"
+        },
+        {
+          "box": [
+            50,
+            493,
+            349,
+            87
+          ],
+          "cropHash": "66118e091b675e06af1ff90c9f6065b4ebb043bdefd7ea0b55e0d1cffeab159f",
+          "readings": {
+            "PP-OCRv6": "renew my lease",
+            "TrOCR base": "seinems my lease"
+          },
+          "value": "renew my lease",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "renew my lease"
+        },
+        {
+          "box": [
+            91,
+            645,
+            413,
+            60
+          ],
+          "cropHash": "8aa841ff07ef9812a34fae411a56b011dfe09843826b023b194d5aed443e2781",
+          "readings": {
+            "PP-OCRv6": "account amended",
+            "TrOCR base": "account amended"
+          },
+          "value": "account amended",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "account amended"
+        },
+        {
+          "box": [
+            45,
+            788,
+            389,
+            91
+          ],
+          "cropHash": "d4be162a7072f4daca09acd77535e20cb0e0b3e0a5339dd9c6eaa4e9ee04e367",
+          "readings": {
+            "PP-OCRv6": "extend my limit",
+            "TrOCR base": "secretional may limit"
+          },
+          "value": "extend my limit",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "extend my limit"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "process my refund",
+        "case reference",
+        "",
+        "next review date",
+        "access confirmed",
+        "new beneficiary"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "1ca695a0ed077aa6c994c86cecc9e863208685257f75e502dd3f8f6c944d2e76",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            33,
+            42,
+            431,
+            87
+          ],
+          "cropHash": "4f6ce5616ad4b9c0e9c93d2d20fdca07846031856fda6bb3150081f933db3d57",
+          "readings": {
+            "PP-OCRv6": "process my refund",
+            "TrOCR base": "sparrowless may be found"
+          },
+          "value": "process my refund",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "process my refund"
+        },
+        {
+          "box": [
+            99,
+            189,
+            319,
+            92
+          ],
+          "cropHash": "7e743a5c4e4cf35a4ef70bd6cb9ea1015fb0702f5438a2544104cef15294f573",
+          "readings": {
+            "PP-OCRv6": "case reference",
+            "TrOCR base": "release reference"
+          },
+          "value": "case reference",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "case reference"
+        },
+        {
+          "box": [
+            108,
+            495,
+            355,
+            60
+          ],
+          "cropHash": "bd7381a517c3965402552d87268247188d32bf56cd125ea0421b3bde73e00b2c",
+          "readings": {
+            "PP-OCRv6": "next review date",
+            "TrOCR base": "sweet sessions slate"
+          },
+          "value": "next review date",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "next review date"
+        },
+        {
+          "box": [
+            42,
+            641,
+            406,
+            86
+          ],
+          "cropHash": "e87a110f799ee48c377fb858b887322baa6d1519b49be8634413d5c77d01c8e6",
+          "readings": {
+            "PP-OCRv6": "access confirmed",
+            "TrOCR base": "processes considered"
+          },
+          "value": "access confirmed",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "access confirmed"
+        },
+        {
+          "box": [
+            43,
+            792,
+            357,
+            91
+          ],
+          "cropHash": "fd7ec3c352db9d6102970671f73442387a8e94c40f60ea2dbfd519d1d762665e",
+          "readings": {
+            "PP-OCRv6": "new beneficiary",
+            "TrOCR base": "are also been effective"
+          },
+          "value": "new beneficiary",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "new beneficiary"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "return the form",
+        "annual service",
+        "collect my cheque",
+        "",
+        "charge reduced",
+        "fee estimate"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "6e039040e47b4ee7ea04f29e272f9a6ede9ef0b66a0893f04e88c5c7ed0f7d58",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            57,
+            41,
+            351,
+            88
+          ],
+          "cropHash": "165401149d1e38fb50ffc438c151bc3021f498c7f52b9ea69f725fee982426ac",
+          "readings": {
+            "PP-OCRv6": "return the form",
+            "TrOCR base": "return the form"
+          },
+          "value": "return the form",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "return the form"
+        },
+        {
+          "box": [
+            41,
+            194,
+            332,
+            60
+          ],
+          "cropHash": "4c1c413552dac8593b886dfda71f6d9dafca8c539bc31aedb2ae3f21840f3748",
+          "readings": {
+            "PP-OCRv6": "annual service",
+            "TrOCR base": "annual service"
+          },
+          "value": "annual service",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "annual service"
+        },
+        {
+          "box": [
+            65,
+            345,
+            408,
+            87
+          ],
+          "cropHash": "2cad22ca15c7afe5cb41b2eefabbe7b40f605d334a9a228aa1940b8d43210625",
+          "readings": {
+            "PP-OCRv6": "collect my cheque",
+            "TrOCR base": "collectively , they may"
+          },
+          "value": "collect my cheque",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "collect my cheque"
+        },
+        {
+          "box": [
+            93,
+            643,
+            350,
+            85
+          ],
+          "cropHash": "47e0c3b854fcb9d326dad895343d07eff6f1c1b95dce29d6792ca3b670aed14b",
+          "readings": {
+            "PP-OCRv6": "charge reduced",
+            "TrOCR base": "ackange reduced"
+          },
+          "value": "charge reduced",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "charge reduced"
+        },
+        {
+          "box": [
+            45,
+            789,
+            293,
+            91
+          ],
+          "cropHash": "7605a0c6f050f15b7878ce934384e7eeb0da4e4264a2c08c9c46fdad77c5f1bc",
+          "readings": {
+            "PP-OCRv6": "fee estimate",
+            "TrOCR base": "free estimate ."
+          },
+          "value": "fee estimate",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "fee estimate"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "Chester Ray",
+        "Helen Green",
+        "Tracy West",
+        "Francis Page",
+        "",
+        "Jane Blair"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "ab044ea170684b39f2dfd57affda308217882b41f27ae0fdd5c4b2ff3da8bcb9",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            53,
+            32,
+            307,
+            99
+          ],
+          "cropHash": "8b435cd390be817bc5b580ef7655b0241372cda1022ee2d61d0b29e91074a61c",
+          "readings": {
+            "PP-OCRv6": "Chester Ray",
+            "TrOCR base": "Chester Ray"
+          },
+          "value": "Chester Ray",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "Chester Ray"
+        },
+        {
+          "box": [
+            94,
+            181,
+            322,
+            99
+          ],
+          "cropHash": "6d6df50a2da8b248938f4691f9c5e41f5a243534a9770b02447fd339e7f9306a",
+          "readings": {
+            "PP-OCRv6": "Helen Green",
+            "TrOCR base": "Helen Green"
+          },
+          "value": "Helen Green",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "Helen Green"
+        },
+        {
+          "box": [
+            59,
+            335,
+            312,
+            95
+          ],
+          "cropHash": "5a6b73c8fbae85b893d07c9de35145f5edc6e8af767b8a97bc960b89324aece6",
+          "readings": {
+            "PP-OCRv6": "Tracy West",
+            "TrOCR base": "Tracey West"
+          },
+          "value": "Tracy West",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Tracy West"
+        },
+        {
+          "box": [
+            95,
+            486,
+            309,
+            94
+          ],
+          "cropHash": "bbb0dbdbcc13b499c1d657ae0de7a8fec5628f3c4b200af7f04f585cbd850c46",
+          "readings": {
+            "PP-OCRv6": "Francis Page",
+            "TrOCR base": "Francis Page"
+          },
+          "value": "Francis Page",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "Francis Page"
+        },
+        {
+          "box": [
+            39,
+            783,
+            300,
+            94
+          ],
+          "cropHash": "b33381569858911129b07124e875cc15d02e2c6690977f9e3e9c579124b53c8a",
+          "readings": {
+            "PP-OCRv6": "Jane Blair",
+            "TrOCR base": "Game Blair"
+          },
+          "value": "Jane Blair",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Jane Blair"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "Beauclaire",
+        "Sophie Cross",
+        "Victor Bell",
+        "Eva Shaw",
+        "Felix Rice",
+        ""
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "bce11a31c7b4b3e852ed122ecd0bf32b79a2b3f8766943478a61aef7f181dda8",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            96,
+            35,
+            267,
+            74
+          ],
+          "cropHash": "3dadbf254809291477f4cff97d08d5f3cac0dbd9e29028793fb68bd554c19b5a",
+          "readings": {
+            "PP-OCRv6": "Beauclaire",
+            "TrOCR base": "Bennelaine"
+          },
+          "value": "Beauclaire",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Beauclaire"
+        },
+        {
+          "box": [
+            70,
+            183,
+            329,
+            92
+          ],
+          "cropHash": "26c36ca227ad8a16fff2d48ec9399bedc2574b917af7c8713c0393efae12e371",
+          "readings": {
+            "PP-OCRv6": "Sophie Cross",
+            "TrOCR base": "Sophie Cross"
+          },
+          "value": "Sophie Cross",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "Sophie Cross"
+        },
+        {
+          "box": [
+            106,
+            335,
+            296,
+            74
+          ],
+          "cropHash": "2839b2d08beb20cc936e0822d26108d74cb66612c9198b80103a361e6c50b15d",
+          "readings": {
+            "PP-OCRv6": "Victor Bell",
+            "TrOCR base": "Ulister Bell"
+          },
+          "value": "Victor Bell",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Victor Bell"
+        },
+        {
+          "box": [
+            75,
+            486,
+            244,
+            72
+          ],
+          "cropHash": "9dd9ad7805a45350f2a4fefa83746873b8a40805e03352c0ce12ce7ecfac8e4f",
+          "readings": {
+            "PP-OCRv6": "Eva Shaw",
+            "TrOCR base": "Even Shaw"
+          },
+          "value": "Eva Shaw",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Eva Shaw"
+        },
+        {
+          "box": [
+            106,
+            635,
+            261,
+            76
+          ],
+          "cropHash": "9300866d92e61c850aee97e2a31f6cec9dac94f2d1af2a345d5aea5e2d53f94a",
+          "readings": {
+            "PP-OCRv6": "Felix Rice",
+            "TrOCR base": "Felix Rice"
+          },
+          "value": "Felix Rice",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "Felix Rice"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "Clive Hall",
+        "Terry",
+        "Zoe Case",
+        "Cynthia Wood",
+        "Jamie Snow"
+      ],
+      "pdf": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+      "png": "81aaf26f288fe9f4b78f85e88c188b8278dd13287efacecd180265b93dd23e3f",
+      "width": 1000,
+      "height": 900,
+      "fields": [
+        {
+          "box": [
+            99,
+            190,
+            276,
+            72
+          ],
+          "cropHash": "67c803c8aaa3700ad81728af2681b69302d4e3fd2415cc7a739fd80a7283dd04",
+          "readings": {
+            "PP-OCRv6": "Clive Hall",
+            "TrOCR base": "Clliver Hall"
+          },
+          "value": "Clive Hall",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Clive Hall"
+        },
+        {
+          "box": [
+            72,
+            333,
+            158,
+            99
+          ],
+          "cropHash": "630d24ff2409b8fbc3b27a3bc3cc70953ee5e0d8823f708eb0a3ea5b242427b6",
+          "readings": {
+            "PP-OCRv6": "Terry",
+            "TrOCR base": "\" Jeremy"
+          },
+          "value": "Terry",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Terry"
+        },
+        {
+          "box": [
+            72,
+            481,
+            249,
+            100
+          ],
+          "cropHash": "537a25632631c84b5a11f37277ec1cff79a0e158c5c459e4991110b7485cc1db",
+          "readings": {
+            "PP-OCRv6": "Zoe Case",
+            "TrOCR base": "Free Case"
+          },
+          "value": "Zoe Case",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Zoe Case"
+        },
+        {
+          "box": [
+            95,
+            627,
+            385,
+            105
+          ],
+          "cropHash": "e519422832aa6f70224e0627ba663a9da684587c7588bd410f29da3b063b29f7",
+          "readings": {
+            "PP-OCRv6": "Cynthia Wood",
+            "TrOCR base": "Cynthia Wood"
+          },
+          "value": "Cynthia Wood",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Readers agree",
+          "baseline": "Cynthia Wood"
+        },
+        {
+          "box": [
+            102,
+            784,
+            330,
+            94
+          ],
+          "cropHash": "accf54484096cdfa6e2b2ea3b9c2a7e40d3797a7083184df5a6e7895bc0ed3e1",
+          "readings": {
+            "PP-OCRv6": "Jamie Snow",
+            "TrOCR base": "Gannie Sussex"
+          },
+          "value": "Jamie Snow",
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "loopProfile": "195acaf054bdce58c3647906ef017a746bac5558b3c20f183bcd83e53ee38196"
+          },
+          "state": "Check readings",
+          "baseline": "Jamie Snow"
+        }
+      ]
+    }
+  ]
+}

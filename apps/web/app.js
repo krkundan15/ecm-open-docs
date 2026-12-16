@@ -39,6 +39,8 @@ function toggleNav(open) {
 async function choose(c, timeline = false, preferred) {
   const token = ++request
   customer = c
+  $('reviewLink').hidden=!session.review || c.id!=='CUST1001'
+  $('renewalLink').hidden=!session.renewal || c.id!=='CUST1001'
   activity = timeline
   toggleNav(false)
   selection = preferred
@@ -103,10 +105,14 @@ function details(r) {
     <span>${icon('maximize-2')}</span></button>
     <div class="summary"><h3>${escape(r.title)}</h3><small>${escape(r.filename)} · ${size(r.size)}</small></div>
     <button class="primary" id="download">${icon('download')}Download v${r.version}</button>
+    ${session.review && /\.(png|jpe?g|pdf)$/i.test(r.filename)?`<button class="outline" id="scanLink">${icon('scan-text')}Read scan · OCR / ICR</button>`:''}
     <button class="outline" id="revise">${icon('plus')}Add revision</button>
     <div class="history"><h4>Version history</h4>${versions.map(v=>`<button data-v="${v.version}" class="revision ${r.version===v.version?'active':''}">
       <span class="dot"></span><span>Version ${v.version} ${v===current?'<em>Current</em>':''}<small>${date(v.created)} · ${size(v.size)}</small></span>${icon('chevron-right')}</button>`).join('')}</div>`
   $('download').onclick = () => download(r,customer)
+  if($('scanLink')) $('scanLink').onclick=()=>location.assign('/scan?'+new URLSearchParams({
+    customer:customer.id,id:r.id,version:r.version
+  }))
   $('revise').onclick = () => upload(current)
   $('preview').onclick = $('integrity').onclick = () => {
     dialog(r.title, `${r.thumbnail?`<img class="large" src="${endpoint(customer,r)}/thumbnail" alt="Sample document">`:''}<p>${escape(r.filename)} · v${r.version} · ${size(r.size)}</p><p>SHA-256 · checked before download</p><code>${r.sha256}</code><button id="get" class="primary">Download v${r.version}</button>`)
@@ -131,6 +137,39 @@ async function download(r,c) {
     notify('SHA-256 verified · '+c.id+' · v'+r.version)
   } catch (e) { notify(e.message) }
 }
+async function sendFile(c, prior, id, meta, file, button) {
+  const headers = value => ({ 'X-Document': encodeURIComponent(JSON.stringify(value)) })
+  if (!session.chunkBytes || file.size <= session.chunkBytes)
+    return (await api(endpoint(c)+'/'+id, { method:'PUT', body:file, headers:headers(meta) })).json()
+
+  const hash = async bytes => new Uint8Array(await crypto.subtle.digest('SHA-256', bytes)).toHex()
+  const intent = { ...meta, size:file.size, sha256:await hash(await file.arrayBuffer()) }
+  // Keep only opaque identifiers in this tab. Selecting the same file after reload resumes it.
+  const fingerprint = JSON.stringify([c.id, prior?.id, intent])
+  const key = 'contentdesk.upload.' + await hash(new TextEncoder().encode(fingerprint))
+  const [doc, operation] = (sessionStorage.getItem(key) || id+'/'+crypto.randomUUID()).split('/')
+  if (![doc, operation].every(value => /^[a-f0-9-]{36}$/.test(value)) || (prior && doc !== prior.id)) {
+    sessionStorage.removeItem(key)
+    throw Error('Invalid saved upload. Please retry.')
+  }
+  sessionStorage.setItem(key, doc+'/'+operation)
+  const path = endpoint(c)+'/'+doc+'/uploads/'+operation
+  const start = await fetch(path, { method:'POST', headers:headers(intent) })
+  if (start.status === 409) sessionStorage.removeItem(key)
+  if (!start.ok) throw Error((await start.json()).error)
+  let { offset } = await start.json()
+  while (offset < file.size) {
+    button.textContent = 'Uploading · '+Math.floor(100*offset/file.size)+'%'
+    const chunk = file.slice(offset, offset + session.chunkBytes)
+    const next = await (await api(path+'?offset='+offset, { method:'PUT', body:chunk })).json()
+    if (next.offset <= offset) throw Error('Upload stopped. Please retry.')
+    offset = next.offset
+  }
+  button.textContent = 'Verifying…'
+  const saved = await (await api(path+'/commit', { method:'POST' })).json()
+  sessionStorage.removeItem(key)
+  return saved
+}
 function upload(prior) {
   const c = customer
   const id = prior?.id || crypto.randomUUID()
@@ -154,16 +193,19 @@ function upload(prior) {
     if (!file.size || file.size > session.maxBytes) { $('error').textContent = 'Select a non-empty file up to 10 MB.'; return }
     const meta = {filename:file.name,base:prior?.version || 0,title:$('title')?.value.trim(),category:$('type')?.value}
     const btn = form.querySelector('button')
+    $('error').textContent = ''
+    for (const field of form.querySelectorAll('input, select')) field.disabled = true
     btn.disabled = true
     btn.textContent = 'Saving…'
     $('close').disabled = true
     modal.oncancel = e => e.preventDefault()
     try {
-      const saved = await (await api(endpoint(c)+'/'+id, {method:'PUT',body:file,headers:{'X-Document':encodeURIComponent(JSON.stringify(meta))}})).json()
+      const saved = await sendFile(c, prior, id, meta, file, btn)
       modal.close()
       notify(prior?.version===saved.version?'Identical file · existing version kept':'Saved v'+saved.version+' for '+c.id)
       await choose(c,false,saved)
     } catch(e) {
+      for (const field of form.querySelectorAll('input, select')) field.disabled = false
       $('error').textContent = e.message
       btn.disabled = false
       btn.textContent = 'Try again'
@@ -172,6 +214,11 @@ function upload(prior) {
 }
 try {
   session = await (await api('/api/session')).json()
+  $('adminLink').hidden=!session.adminLogin
+  $('adminLink').onclick=()=>location.assign('/admin')
+  $('reviewLink').hidden=!session.review
+  $('reviewLink').onclick=()=>location.assign('/review')
+  $('renewalLink').onclick=()=>location.assign('/renewals')
   $('mode').textContent = session.mode==='AWS'?'AWS storage':'Local storage'
   $('category').insertAdjacentHTML('beforeend',session.categories.map(x=>`<option>${x}</option>`).join(''))
   $('menu').onclick = () => toggleNav(true)

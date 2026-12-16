@@ -1,0 +1,117 @@
+{
+  "sha256": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+  "pages": [
+    {
+      "page": 1,
+      "variant": "joined pen",
+      "quality": "tilted",
+      "rows": [
+        "approve the amount",
+        "update the refund",
+        "cancel the request",
+        "",
+        "extend the notice",
+        "verify the order"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 2,
+      "variant": "joined pen",
+      "quality": "faded",
+      "rows": [
+        "please confirm deposit",
+        "credit the transfer",
+        "",
+        "review the invoice",
+        "check the renewal",
+        "hold the payment"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 3,
+      "variant": "joined pen",
+      "quality": "tilted",
+      "rows": [
+        "return the balance",
+        "",
+        "send the amount",
+        "approve the refund",
+        "update the request",
+        "cancel the notice"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 4,
+      "variant": "joined pen",
+      "quality": "faded",
+      "rows": [
+        "",
+        "extend the order",
+        "verify the deposit",
+        "please confirm transfer",
+        "credit the invoice",
+        "review the renewal"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 5,
+      "variant": "Pristina",
+      "quality": "tilted",
+      "rows": [
+        "check the payment",
+        "hold the balance",
+        "return the amount",
+        "send the refund",
+        "approve the request",
+        ""
+      ],
+      "columns": 1
+    },
+    {
+      "page": 6,
+      "variant": "Mistral",
+      "quality": "faded",
+      "rows": [
+        "update the notice",
+        "cancel the order",
+        "extend the deposit",
+        "verify the transfer",
+        "",
+        "please confirm invoice"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 7,
+      "variant": "French Script MT",
+      "quality": "tilted",
+      "rows": [
+        "credit the renewal",
+        "review the payment",
+        "check the balance",
+        "",
+        "hold the amount",
+        "return the refund"
+      ],
+      "columns": 1
+    },
+    {
+      "page": 8,
+      "variant": "Rage Italic",
+      "quality": "faded",
+      "rows": [
+        "send the request",
+        "approve the notice",
+        "",
+        "update the order",
+        "cancel the deposit",
+        "extend the transfer"
+      ],
+      "columns": 1
+    }
+  ]
+}

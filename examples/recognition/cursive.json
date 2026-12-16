@@ -1,0 +1,265 @@
+{
+  "sha256": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+  "pages": [
+    {
+      "page": 1,
+      "variant": "Segoe Script",
+      "quality": "clean",
+      "rows": [
+        "please confirm payment",
+        "credit the balance",
+        "review the amount",
+        "",
+        "check the refund",
+        "hold the request"
+      ]
+    },
+    {
+      "page": 2,
+      "variant": "Brush Script MT",
+      "quality": "clean",
+      "rows": [
+        "return the notice",
+        "send the order",
+        "",
+        "approve the deposit",
+        "update the transfer",
+        "cancel the invoice"
+      ]
+    },
+    {
+      "page": 3,
+      "variant": "Lucida Handwriting",
+      "quality": "clean",
+      "rows": [
+        "extend the renewal",
+        "",
+        "verify the payment",
+        "please confirm balance",
+        "credit the amount",
+        "review the refund"
+      ]
+    },
+    {
+      "page": 4,
+      "variant": "Freestyle Script",
+      "quality": "clean",
+      "rows": [
+        "",
+        "check the request",
+        "hold the notice",
+        "return the order",
+        "send the deposit",
+        "approve the transfer"
+      ]
+    },
+    {
+      "page": 5,
+      "variant": "Segoe Script",
+      "quality": "soft",
+      "rows": [
+        "update the invoice",
+        "cancel the renewal",
+        "extend the payment",
+        "verify the balance",
+        "please confirm amount",
+        ""
+      ]
+    },
+    {
+      "page": 6,
+      "variant": "Brush Script MT",
+      "quality": "soft",
+      "rows": [
+        "credit the refund",
+        "review the request",
+        "check the notice",
+        "hold the order",
+        "",
+        "return the deposit"
+      ]
+    },
+    {
+      "page": 7,
+      "variant": "Lucida Handwriting",
+      "quality": "soft",
+      "rows": [
+        "send the transfer",
+        "approve the invoice",
+        "update the renewal",
+        "",
+        "cancel the payment",
+        "extend the balance"
+      ]
+    },
+    {
+      "page": 8,
+      "variant": "Freestyle Script",
+      "quality": "soft",
+      "rows": [
+        "verify the amount",
+        "please confirm refund",
+        "",
+        "credit the request",
+        "review the notice",
+        "check the order"
+      ]
+    },
+    {
+      "page": 9,
+      "variant": "Segoe Script",
+      "quality": "clean",
+      "rows": [
+        "hold the deposit",
+        "",
+        "return the transfer",
+        "send the invoice",
+        "approve the renewal",
+        "update the payment"
+      ]
+    },
+    {
+      "page": 10,
+      "variant": "Brush Script MT",
+      "quality": "clean",
+      "rows": [
+        "",
+        "cancel the balance",
+        "extend the amount",
+        "verify the refund",
+        "please confirm request",
+        "credit the notice"
+      ]
+    },
+    {
+      "page": 11,
+      "variant": "Lucida Handwriting",
+      "quality": "clean",
+      "rows": [
+        "review the order",
+        "check the deposit",
+        "hold the transfer",
+        "return the invoice",
+        "send the renewal",
+        ""
+      ]
+    },
+    {
+      "page": 12,
+      "variant": "Freestyle Script",
+      "quality": "clean",
+      "rows": [
+        "approve the payment",
+        "update the balance",
+        "cancel the amount",
+        "extend the refund",
+        "",
+        "verify the request"
+      ]
+    },
+    {
+      "page": 13,
+      "variant": "Segoe Script",
+      "quality": "soft",
+      "rows": [
+        "please confirm notice",
+        "credit the order",
+        "review the deposit",
+        "",
+        "check the transfer",
+        "hold the invoice"
+      ]
+    },
+    {
+      "page": 14,
+      "variant": "Brush Script MT",
+      "quality": "soft",
+      "rows": [
+        "return the renewal",
+        "send the payment",
+        "",
+        "approve the balance",
+        "update the amount",
+        "cancel the refund"
+      ]
+    },
+    {
+      "page": 15,
+      "variant": "Lucida Handwriting",
+      "quality": "soft",
+      "rows": [
+        "extend the request",
+        "",
+        "verify the notice",
+        "please confirm order",
+        "credit the deposit",
+        "review the transfer"
+      ]
+    },
+    {
+      "page": 16,
+      "variant": "Freestyle Script",
+      "quality": "soft",
+      "rows": [
+        "",
+        "check the invoice",
+        "hold the renewal",
+        "return the payment",
+        "send the balance",
+        "approve the amount"
+      ]
+    },
+    {
+      "page": 17,
+      "variant": "Segoe Script",
+      "quality": "clean",
+      "rows": [
+        "update the refund",
+        "cancel the request",
+        "extend the notice",
+        "verify the order",
+        "please confirm deposit",
+        ""
+      ]
+    },
+    {
+      "page": 18,
+      "variant": "Brush Script MT",
+      "quality": "clean",
+      "rows": [
+        "credit the transfer",
+        "review the invoice",
+        "check the renewal",
+        "hold the payment",
+        "",
+        "return the balance"
+      ]
+    },
+    {
+      "page": 19,
+      "variant": "Lucida Handwriting",
+      "quality": "clean",
+      "rows": [
+        "send the amount",
+        "approve the refund",
+        "update the request",
+        "",
+        "cancel the notice",
+        "extend the order"
+      ]
+    },
+    {
+      "page": 20,
+      "variant": "Freestyle Script",
+      "quality": "clean",
+      "rows": [
+        "verify the deposit",
+        "please confirm transfer",
+        "",
+        "credit the invoice",
+        "review the renewal",
+        "check the payment"
+      ]
+    }
+  ]
+}

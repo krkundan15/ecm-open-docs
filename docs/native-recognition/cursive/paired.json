@@ -1,0 +1,5926 @@
+{
+  "engine": "ContentDesk scan 2",
+  "build": {
+    "modelSet": "14c58d00c7e298d14373726807f4aec3247400e48eb72a2e3c052294a92c109e",
+    "decoder": "fc7424e0797a108053bc24c5692a2130ce71ecdb60f50effd2dd6832965db582",
+    "readers": "9659af7116df3bc144b2f69c56493fea8a0631221ed2ddd3a2559440dd378f34",
+    "guard": "6d4766b4e109c777c44a51094ec72cd51f687271d165d72d53bccfecffa3a370"
+  },
+  "records": [
+    {
+      "file": "cursive-final",
+      "page": 1,
+      "variant": "clean",
+      "cohort": "final",
+      "pdf": "5ea1e48bbdbd1fd06adc97bca77abe652d5472dfe544cad5e6ada80f2d4342a2",
+      "png": "2362016c3c7a5b474cb529156e2bf9565e92440dc06c656fbdfd38c1881c681b",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "unlock the locker",
+        "",
+        "deliver before noon",
+        "office is moving",
+        "renew my licence",
+        "secure the records"
+      ],
+      "fields": [
+        {
+          "value": "unlock the locker",
+          "box": [
+            97,
+            11,
+            477,
+            88
+          ],
+          "readings": {
+            "PP-OCRv6": "unlock the locker",
+            "TrOCR base": "unlacele the locker"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "unlock the locker"
+        },
+        {
+          "value": "deliver before noon",
+          "box": [
+            111,
+            289,
+            565,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "deliver before noon",
+            "TrOCR base": "deliver before noon"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "deliver before noon"
+        },
+        {
+          "value": "office is moving",
+          "box": [
+            84,
+            432,
+            458,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "offiee is moving",
+            "TrOCR base": "office is nearing"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "offiee",
+                "to": "office",
+                "logRatios": [
+                  -1.1481,
+                  -0.8135
+                ]
+              }
+            ],
+            "alternate": "offiee is maving",
+            "scale": 1.3
+          },
+          "baseline": "offiee is moving"
+        },
+        {
+          "value": "renew my lieenee",
+          "box": [
+            49,
+            575,
+            490,
+            111
+          ],
+          "readings": {
+            "PP-OCRv6": "renew my lieenee",
+            "TrOCR base": "necessary may licensee"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "renew my lieenee"
+        },
+        {
+          "value": "secure the records",
+          "box": [
+            110,
+            709,
+            518,
+            91
+          ],
+          "readings": {
+            "PP-OCRv6": "seeure the reeords",
+            "TrOCR base": "secure the records"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "seeure",
+                "to": "secure",
+                "logRatios": [
+                  -2.7129,
+                  -3.0915
+                ]
+              },
+              {
+                "index": 2,
+                "from": "reeords",
+                "to": "records",
+                "logRatios": [
+                  -0.6224,
+                  -2.9738
+                ]
+              }
+            ],
+            "alternate": "seeure the reeords",
+            "scale": 1.3
+          },
+          "baseline": "seeure the reeords"
+        }
+      ]
+    },
+    {
+      "file": "cursive-final",
+      "page": 2,
+      "variant": "faded",
+      "cohort": "final",
+      "pdf": "5ea1e48bbdbd1fd06adc97bca77abe652d5472dfe544cad5e6ada80f2d4342a2",
+      "png": "922650a662de4224f93c3a9790e32d5c3009e2f9c4e3fa11444af4be05e6ed9e",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "debit next week",
+        "show my charges",
+        "",
+        "return all copies",
+        "pay on arrival",
+        "account closure"
+      ],
+      "fields": [
+        {
+          "value": "debit next week",
+          "box": [
+            43,
+            9,
+            450,
+            91
+          ],
+          "readings": {
+            "PP-OCRv6": "debit next week",
+            "TrOCR base": "debat next week"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "debit next week"
+        },
+        {
+          "value": "show my charges",
+          "box": [
+            40,
+            149,
+            498,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "show my charges",
+            "TrOCR base": "shackaway charges ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "show my charges"
+        },
+        {
+          "value": "return all copies",
+          "box": [
+            80,
+            431,
+            483,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "return all copies",
+            "TrOCR base": "meet us . call acquires ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "return all copies"
+        },
+        {
+          "value": "pay on arrival",
+          "box": [
+            43,
+            569,
+            429,
+            117
+          ],
+          "readings": {
+            "PP-OCRv6": "pay on arrival",
+            "TrOCR base": "spany control"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "pay on arrival"
+        },
+        {
+          "value": "account closure",
+          "box": [
+            41,
+            719,
+            440,
+            80
+          ],
+          "readings": {
+            "PP-OCRv6": "account closure",
+            "TrOCR base": "accessant closure"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "account closure"
+        }
+      ]
+    },
+    {
+      "file": "cursive-final",
+      "page": 3,
+      "variant": "angled",
+      "cohort": "final",
+      "pdf": "5ea1e48bbdbd1fd06adc97bca77abe652d5472dfe544cad5e6ada80f2d4342a2",
+      "png": "30a8916c8e61bad6c6b451629427a252d590d94a46bf52a66237f513690ed156",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "cross the line",
+        "monthly income",
+        "fee is overdue",
+        "",
+        "scan this page",
+        "keep a duplicate"
+      ],
+      "fields": [
+        {
+          "value": "cross the line",
+          "box": [
+            72,
+            16,
+            400,
+            93
+          ],
+          "readings": {
+            "PP-OCRv6": "cross the line",
+            "TrOCR base": "cross the line"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "cross the line"
+        },
+        {
+          "value": "monthly income",
+          "box": [
+            34,
+            144,
+            465,
+            123
+          ],
+          "readings": {
+            "PP-OCRv6": "monthly ineome",
+            "TrOCR base": "monthly income ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "ineome",
+                "to": "income",
+                "logRatios": [
+                  -4.0642,
+                  -2.3606
+                ]
+              }
+            ],
+            "alternate": "monthly ineome",
+            "scale": 1.3
+          },
+          "baseline": "monthly ineome"
+        },
+        {
+          "value": "fee is overdue",
+          "box": [
+            70,
+            288,
+            409,
+            114
+          ],
+          "readings": {
+            "PP-OCRv6": "fee is overdue",
+            "TrOCR base": "free is overcome ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "fee is overdue"
+        },
+        {
+          "value": "sean this page",
+          "box": [
+            74,
+            571,
+            411,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "sean this page",
+            "TrOCR base": "sesame this page"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "sean this page",
+            "scale": 1.3
+          },
+          "baseline": "sean this page"
+        },
+        {
+          "value": "keep a duplicate",
+          "box": [
+            92,
+            702,
+            475,
+            117
+          ],
+          "readings": {
+            "PP-OCRv6": "keep a duplieate",
+            "TrOCR base": "keeps a duplicate"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "duplieate",
+                "to": "duplicate",
+                "logRatios": [
+                  -5.7822,
+                  -3.2178
+                ]
+              }
+            ],
+            "alternate": "keep a duplieate",
+            "scale": 1.3
+          },
+          "baseline": "keep a duplieate"
+        }
+      ]
+    },
+    {
+      "file": "cursive-final",
+      "page": 4,
+      "variant": "narrow",
+      "cohort": "final",
+      "pdf": "5ea1e48bbdbd1fd06adc97bca77abe652d5472dfe544cad5e6ada80f2d4342a2",
+      "png": "3b6bbfb765a8e80fe5a9aeb9ec62fec6d480f0d9ece60018eb489036d4eb3b86",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "resolve this case",
+        "insurance policy",
+        "clear the arrears",
+        "authorise a loan",
+        "",
+        "report attached"
+      ],
+      "fields": [
+        {
+          "value": "resolve this case",
+          "box": [
+            103,
+            14,
+            399,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "resolve this case",
+            "TrOCR base": "rerealve this case"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "resolve this case"
+        },
+        {
+          "value": "insuranee poliey",
+          "box": [
+            115,
+            150,
+            401,
+            117
+          ],
+          "readings": {
+            "PP-OCRv6": "insuranee poliey",
+            "TrOCR base": "insurance policy ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "insuranee poliey"
+        },
+        {
+          "value": "clear the arrears",
+          "box": [
+            39,
+            293,
+            408,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "clear the arrears",
+            "TrOCR base": "clear the arreans"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "clear the arrears"
+        },
+        {
+          "value": "authorise a loan",
+          "box": [
+            42,
+            438,
+            399,
+            81
+          ],
+          "readings": {
+            "PP-OCRv6": "authorise a loan",
+            "TrOCR base": "authenticothe a lesson"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "authorise a loan"
+        },
+        {
+          "value": "report attached",
+          "box": [
+            80,
+            707,
+            373,
+            114
+          ],
+          "readings": {
+            "PP-OCRv6": "report attaehed",
+            "TrOCR base": "report attached"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "attaehed",
+                "to": "attached",
+                "logRatios": [
+                  -4.6269,
+                  -2.8873
+                ]
+              }
+            ],
+            "alternate": "report attaehed",
+            "scale": 1.3
+          },
+          "baseline": "report attaehed"
+        }
+      ]
+    },
+    {
+      "file": "cursive-final",
+      "page": 5,
+      "variant": "clean",
+      "cohort": "names",
+      "pdf": "5ea1e48bbdbd1fd06adc97bca77abe652d5472dfe544cad5e6ada80f2d4342a2",
+      "png": "31219c567322117250630f5ceeda0ebd16ed4e8e5ac50186180cbabc70e08145",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "send to keldon",
+        "signed by brook",
+        "visitor at denver",
+        "sent from perlin",
+        "call carven",
+        ""
+      ],
+      "fields": [
+        {
+          "value": "send to keldon",
+          "box": [
+            73,
+            6,
+            417,
+            95
+          ],
+          "readings": {
+            "PP-OCRv6": "send to keldon",
+            "TrOCR base": "seend to skeleton ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send to keldon"
+        },
+        {
+          "value": "signed by brook",
+          "box": [
+            66,
+            143,
+            457,
+            129
+          ],
+          "readings": {
+            "PP-OCRv6": "signed by brook",
+            "TrOCR base": "sigmued by broeske ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "signed by brook"
+        },
+        {
+          "value": "visitor at denver",
+          "box": [
+            70,
+            297,
+            462,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "visitor at denver",
+            "TrOCR base": "visiter at desmer ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "visitor at denver",
+            "scale": 1.3
+          },
+          "baseline": "visitor at denver"
+        },
+        {
+          "value": "sent from perlin",
+          "box": [
+            85,
+            427,
+            472,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "sent from perlin",
+            "TrOCR base": "sent from perlin ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "sent from perlin"
+        },
+        {
+          "value": "call carven",
+          "box": [
+            121,
+            574,
+            319,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "call carven",
+            "TrOCR base": "call career ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "call carven"
+        }
+      ]
+    },
+    {
+      "file": "cursive-final",
+      "page": 6,
+      "variant": "faded",
+      "cohort": "names",
+      "pdf": "5ea1e48bbdbd1fd06adc97bca77abe652d5472dfe544cad5e6ada80f2d4342a2",
+      "png": "489311412d02a0808598922323f92e623abc83476112af11b6e5daf1d52f1aaf",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "",
+        "letter for rylan",
+        "please notify tess",
+        "post via soren",
+        "agent birch",
+        "mail to riven"
+      ],
+      "fields": [
+        {
+          "value": "letter for rylan",
+          "box": [
+            36,
+            151,
+            451,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "letter for rylan",
+            "TrOCR base": "letter from English ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "letter for rylan"
+        },
+        {
+          "value": "please notify tess",
+          "box": [
+            46,
+            287,
+            521,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "please notify tess",
+            "TrOCR base": "splenduct , satisfying trees ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "please notify tess",
+            "scale": 1.3
+          },
+          "baseline": "please notify tess"
+        },
+        {
+          "value": "post via sonen",
+          "box": [
+            103,
+            444,
+            409,
+            94
+          ],
+          "readings": {
+            "PP-OCRv6": "post via sonen",
+            "TrOCR base": "great since seven"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "post via sonen"
+        },
+        {
+          "value": "agent birch",
+          "box": [
+            90,
+            567,
+            350,
+            125
+          ],
+          "readings": {
+            "PP-OCRv6": "agent birch",
+            "TrOCR base": "suggest himself"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "agent birch"
+        },
+        {
+          "value": "mail to riven",
+          "box": [
+            72,
+            714,
+            376,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "mail to riven",
+            "TrOCR base": "small torisess"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "mail to riven"
+        }
+      ]
+    },
+    {
+      "file": "cursive-final",
+      "page": 7,
+      "variant": "angled",
+      "cohort": "names",
+      "pdf": "5ea1e48bbdbd1fd06adc97bca77abe652d5472dfe544cad5e6ada80f2d4342a2",
+      "png": "a9d8a471e7ebf702de3e85aec9c1277be0fbedf69c064e457216bc9e674dc181",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "payee merin",
+        "",
+        "from carsten",
+        "contact orlen",
+        "message for carly",
+        "ask darwen now"
+      ],
+      "fields": [
+        {
+          "value": "payee merin",
+          "box": [
+            61,
+            24,
+            346,
+            98
+          ],
+          "readings": {
+            "PP-OCRv6": "payee merin",
+            "TrOCR base": "peayee merlin ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "payee merin",
+            "scale": 1.3
+          },
+          "baseline": "payee merin"
+        },
+        {
+          "value": "from carsten",
+          "box": [
+            31,
+            291,
+            390,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "from carsten",
+            "TrOCR base": "from seventeen ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "from carsten"
+        },
+        {
+          "value": "contact orlen",
+          "box": [
+            69,
+            418,
+            382,
+            104
+          ],
+          "readings": {
+            "PP-OCRv6": "contact orlen",
+            "TrOCR base": "countant unless"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "contact orlen"
+        },
+        {
+          "value": "message for carly",
+          "box": [
+            55,
+            564,
+            510,
+            124
+          ],
+          "readings": {
+            "PP-OCRv6": "message for carly",
+            "TrOCR base": "message for early"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "message for carly",
+            "scale": 1.3
+          },
+          "baseline": "message for carly"
+        },
+        {
+          "value": "ask darwen now",
+          "box": [
+            115,
+            718,
+            473,
+            80
+          ],
+          "readings": {
+            "PP-OCRv6": "ask darwen now",
+            "TrOCR base": "ask diarrhea near"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "ask darwen now",
+            "scale": 1.3
+          },
+          "baseline": "ask darwen now"
+        }
+      ]
+    },
+    {
+      "file": "cursive-final",
+      "page": 8,
+      "variant": "narrow",
+      "cohort": "names",
+      "pdf": "5ea1e48bbdbd1fd06adc97bca77abe652d5472dfe544cad5e6ada80f2d4342a2",
+      "png": "ea891a20fdd8c4460e0369d9f7516cc27639f60e4228b9455d23700aa2422702",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "dear sander",
+        "customer trent",
+        "",
+        "call norvin",
+        "direct to arlen",
+        "officer maris"
+      ],
+      "fields": [
+        {
+          "value": "dear sander",
+          "box": [
+            68,
+            15,
+            297,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "dear sander",
+            "TrOCR base": "clear sander"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "dear sander"
+        },
+        {
+          "value": "customer trent",
+          "box": [
+            49,
+            169,
+            338,
+            67
+          ],
+          "readings": {
+            "PP-OCRv6": "customer trent",
+            "TrOCR base": "customment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "customer trent",
+            "scale": 1.3
+          },
+          "baseline": "customer trent"
+        },
+        {
+          "value": "call norvin",
+          "box": [
+            80,
+            434,
+            268,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "call norvin",
+            "TrOCR base": "call remain ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "call norvin"
+        },
+        {
+          "value": "direct to arlen",
+          "box": [
+            36,
+            573,
+            348,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "direet to arlen",
+            "TrOCR base": "adineet to anlen ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "direet",
+                "to": "direct",
+                "logRatios": [
+                  -4.8932,
+                  -2.9553
+                ]
+              }
+            ],
+            "alternate": "direet to arlen",
+            "scale": 1.3
+          },
+          "baseline": "direet to arlen"
+        },
+        {
+          "value": "offieer maris",
+          "box": [
+            48,
+            704,
+            316,
+            123
+          ],
+          "readings": {
+            "PP-OCRv6": "offieer maris",
+            "TrOCR base": "officier meris ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "offieer maris"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 1,
+      "variant": "clean",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "e2990ba5d33f185ca5312d7385a8cbdaa6e2b4fd1cd4599c4c375a45b4b026fa",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "close my account",
+        "",
+        "new postal address",
+        "account is dormant",
+        "change my details",
+        "hold until friday"
+      ],
+      "fields": [
+        {
+          "value": "close my aeeount",
+          "box": [
+            93,
+            13,
+            495,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "close my aeeount",
+            "TrOCR base": "please my account"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "close my aeeount"
+        },
+        {
+          "value": "new postal address",
+          "box": [
+            87,
+            288,
+            552,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "new postal address",
+            "TrOCR base": "new postal address"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "new postal address"
+        },
+        {
+          "value": "account is dormant",
+          "box": [
+            52,
+            438,
+            542,
+            80
+          ],
+          "readings": {
+            "PP-OCRv6": "account is dormant",
+            "TrOCR base": "account is dormant ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "account is dormant"
+        },
+        {
+          "value": "change my details",
+          "box": [
+            101,
+            569,
+            522,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "change my details",
+            "TrOCR base": "change my details"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "change my details"
+        },
+        {
+          "value": "hold until friday",
+          "box": [
+            41,
+            708,
+            488,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "hold until friday",
+            "TrOCR base": "healed until Friday ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "hold until friday"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 2,
+      "variant": "faded",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "eec3fb3d29532449f19ecea187a85fc07ae532a8157c24b73f7eb90aa7a03e13",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "waive the fee",
+        "send a copy",
+        "",
+        "issue my card",
+        "call after lunch",
+        "mail the cheque"
+      ],
+      "fields": [
+        {
+          "value": "waive the fee",
+          "box": [
+            107,
+            4,
+            387,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "waive the fee",
+            "TrOCR base": "successive three feet ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "waive the fee"
+        },
+        {
+          "value": "send a copy",
+          "box": [
+            86,
+            143,
+            369,
+            129
+          ],
+          "readings": {
+            "PP-OCRv6": "send a copy",
+            "TrOCR base": "seemed on company"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send a copy"
+        },
+        {
+          "value": "issue my card",
+          "box": [
+            36,
+            431,
+            420,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "issue my card",
+            "TrOCR base": "issue wage control"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "issue my card"
+        },
+        {
+          "value": "call after lunch",
+          "box": [
+            90,
+            564,
+            461,
+            123
+          ],
+          "readings": {
+            "PP-OCRv6": "call after luneh",
+            "TrOCR base": "\" overall after business"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "luneh",
+                "to": "lunch",
+                "logRatios": [
+                  -1.9077,
+                  -1.4395
+                ]
+              }
+            ],
+            "alternate": "call after luneh",
+            "scale": 1.3
+          },
+          "baseline": "call after luneh"
+        },
+        {
+          "value": "mail the cheque",
+          "box": [
+            51,
+            704,
+            466,
+            117
+          ],
+          "readings": {
+            "PP-OCRv6": "mail the cheque",
+            "TrOCR base": "small the colleague"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "mail the cheque"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 3,
+      "variant": "angled",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "64f3357ecf4d0490ea3903b442a0faf4be720e27e4a9de5b3bc8cf78e45115f0",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "replace old card",
+        "authorise access",
+        "annual charge",
+        "",
+        "open a new case",
+        "funds are cleared"
+      ],
+      "fields": [
+        {
+          "value": "replace old card",
+          "box": [
+            66,
+            7,
+            478,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "replace old card",
+            "TrOCR base": "meptakee old card"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "replace old card"
+        },
+        {
+          "value": "authorise aeeess",
+          "box": [
+            97,
+            148,
+            443,
+            92
+          ],
+          "readings": {
+            "PP-OCRv6": "authorise aeeess",
+            "TrOCR base": "authorise access"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "authorise aeeess"
+        },
+        {
+          "value": "annual charge",
+          "box": [
+            39,
+            288,
+            417,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "annual charge",
+            "TrOCR base": "cannual charge"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "annual charge"
+        },
+        {
+          "value": "open a new case",
+          "box": [
+            73,
+            602,
+            468,
+            74
+          ],
+          "readings": {
+            "PP-OCRv6": "open a new case",
+            "TrOCR base": "open a new case"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "open a new case"
+        },
+        {
+          "value": "funds are cleared",
+          "box": [
+            33,
+            703,
+            517,
+            117
+          ],
+          "readings": {
+            "PP-OCRv6": "funds are cleared",
+            "TrOCR base": "funds are cleaned"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "funds are cleared"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 4,
+      "variant": "narrow",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "3f6a1285966056ce35f15bb40e335d6343584b13d126517cfe7ff147ffefd047",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "recover lost files",
+        "reconcile records",
+        "please send cash",
+        "process my claim",
+        "",
+        "balance is correct"
+      ],
+      "fields": [
+        {
+          "value": "recover lost files",
+          "box": [
+            69,
+            11,
+            410,
+            114
+          ],
+          "readings": {
+            "PP-OCRv6": "reeover lost files",
+            "TrOCR base": "receiver last files ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "reeover",
+                "to": "recover",
+                "logRatios": [
+                  -1.1701,
+                  -0.159
+                ]
+              }
+            ],
+            "alternate": "reeover lost files",
+            "scale": 1.3
+          },
+          "baseline": "reeover lost files"
+        },
+        {
+          "value": "reconeile reeords",
+          "box": [
+            60,
+            155,
+            407,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "reconeile reeords",
+            "TrOCR base": "\" meanwhile necessarily"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "reconeile reeords"
+        },
+        {
+          "value": "please send cash",
+          "box": [
+            103,
+            288,
+            418,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "please send cash",
+            "TrOCR base": "please seemed cash"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please send cash"
+        },
+        {
+          "value": "proeess my claim",
+          "box": [
+            89,
+            432,
+            426,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "proeess my claim",
+            "TrOCR base": "processes my claim ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "proeess my claim",
+            "scale": 1.3
+          },
+          "baseline": "proeess my claim"
+        },
+        {
+          "value": "balance is corneet",
+          "box": [
+            68,
+            721,
+            419,
+            75
+          ],
+          "readings": {
+            "PP-OCRv6": "balanee is corneet",
+            "TrOCR base": "balance is correct"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "balanee",
+                "to": "balance",
+                "logRatios": [
+                  -3.1775,
+                  -1.6331
+                ]
+              }
+            ],
+            "alternate": "balanee is corneet",
+            "scale": 1.3
+          },
+          "baseline": "balanee is corneet"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 5,
+      "variant": "clean",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "c12db4bb7d39b00b7f30df6882c0b1fec2d68b3951daef5c9c95f87ac57cfc6c",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "waiting for advice",
+        "signed by owner",
+        "statement is due",
+        "transfer to savings",
+        "urgent bank draft",
+        ""
+      ],
+      "fields": [
+        {
+          "value": "waiting for advice",
+          "box": [
+            110,
+            14,
+            532,
+            114
+          ],
+          "readings": {
+            "PP-OCRv6": "waiting for adviee",
+            "TrOCR base": "monitoring for advice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "adviee",
+                "to": "advice",
+                "logRatios": [
+                  -2.6915,
+                  -1.1667
+                ]
+              }
+            ],
+            "alternate": "waiting for adviee",
+            "scale": 1.3
+          },
+          "baseline": "waiting for adviee"
+        },
+        {
+          "value": "signed by owner",
+          "box": [
+            55,
+            141,
+            492,
+            129
+          ],
+          "readings": {
+            "PP-OCRv6": "signed by owner",
+            "TrOCR base": "signed by owner ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "signed by owner"
+        },
+        {
+          "value": "statement is due",
+          "box": [
+            104,
+            303,
+            471,
+            74
+          ],
+          "readings": {
+            "PP-OCRv6": "statement is due",
+            "TrOCR base": "statement is due"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "statement is due"
+        },
+        {
+          "value": "transfer to savings",
+          "box": [
+            96,
+            426,
+            540,
+            130
+          ],
+          "readings": {
+            "PP-OCRv6": "transfer to savings",
+            "TrOCR base": "transfer to savings"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "transfer to savings"
+        },
+        {
+          "value": "urgent bank draft",
+          "box": [
+            103,
+            561,
+            527,
+            126
+          ],
+          "readings": {
+            "PP-OCRv6": "urgent bank draft",
+            "TrOCR base": "suggest kawke draft"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "urgent bank draft"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 6,
+      "variant": "faded",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "22909bc7f33f4aaf3ba014dd4666c9408823915dcd522f711bb4d8ec9c66b185",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "",
+        "reverse the charge",
+        "receipt attached",
+        "claim is pending",
+        "collect in person",
+        "service centre"
+      ],
+      "fields": [
+        {
+          "value": "reverse the charge",
+          "box": [
+            42,
+            149,
+            527,
+            125
+          ],
+          "readings": {
+            "PP-OCRv6": "neverse the charge",
+            "TrOCR base": "\" reassurance the colleague"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "neverse",
+                "to": "reverse",
+                "logRatios": [
+                  -1.5304,
+                  -3.4069
+                ]
+              }
+            ],
+            "alternate": "neverse the charge",
+            "scale": 1.3
+          },
+          "baseline": "neverse the charge"
+        },
+        {
+          "value": "reeeipt attaehed",
+          "box": [
+            33,
+            290,
+            460,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "reeeipt attaehed",
+            "TrOCR base": "\" successful cottage-wheel ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "reeeipt attaehed"
+        },
+        {
+          "value": "claim is pending",
+          "box": [
+            28,
+            433,
+            469,
+            117
+          ],
+          "readings": {
+            "PP-OCRv6": "claim is pending",
+            "TrOCR base": "allerina is paenneasing"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "claim is pending"
+        },
+        {
+          "value": "collect in person",
+          "box": [
+            77,
+            569,
+            485,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "colleet in person",
+            "TrOCR base": "coalleeet in Spanish ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "colleet",
+                "to": "collect",
+                "logRatios": [
+                  -3.6444,
+                  -0.5035
+                ]
+              }
+            ],
+            "alternate": "colleet in person",
+            "scale": 1.3
+          },
+          "baseline": "colleet in person"
+        },
+        {
+          "value": "service centre",
+          "box": [
+            92,
+            726,
+            388,
+            72
+          ],
+          "readings": {
+            "PP-OCRv6": "serviee centre",
+            "TrOCR base": "service centre"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "serviee",
+                "to": "service",
+                "logRatios": [
+                  -0.4709,
+                  -0.3727
+                ]
+              }
+            ],
+            "alternate": "serviee centre",
+            "scale": 1.3
+          },
+          "baseline": "serviee centre"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 7,
+      "variant": "angled",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "2eb80dc99fe41aeea5de6c1f8e930427322d3761ac93298ef2aca7047a3fde29",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "mail was returned",
+        "",
+        "address confirmed",
+        "joint savings",
+        "release the funds",
+        "paid last week"
+      ],
+      "fields": [
+        {
+          "value": "mail was returned",
+          "box": [
+            96,
+            19,
+            513,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "mail was returned",
+            "TrOCR base": "mail was returned"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "mail was returned"
+        },
+        {
+          "value": "address confirmed",
+          "box": [
+            40,
+            280,
+            534,
+            114
+          ],
+          "readings": {
+            "PP-OCRv6": "addness confirmed",
+            "TrOCR base": "adultness confirmed"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "addness",
+                "to": "address",
+                "logRatios": [
+                  -1.0384,
+                  3.2037
+                ]
+              }
+            ],
+            "alternate": "address confirmed",
+            "scale": 1.3
+          },
+          "baseline": "addness confirmed"
+        },
+        {
+          "value": "joint savings",
+          "box": [
+            19,
+            439,
+            384,
+            107
+          ],
+          "readings": {
+            "PP-OCRv6": "joint savings",
+            "TrOCR base": "against savings"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "joint savings"
+        },
+        {
+          "value": "release the funds",
+          "box": [
+            86,
+            578,
+            491,
+            106
+          ],
+          "readings": {
+            "PP-OCRv6": "release the funds",
+            "TrOCR base": "release the funds"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "release the funds"
+        },
+        {
+          "value": "paid last week",
+          "box": [
+            83,
+            711,
+            431,
+            111
+          ],
+          "readings": {
+            "PP-OCRv6": "paid last week",
+            "TrOCR base": "provided least week"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "paid last week"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 8,
+      "variant": "narrow",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "33275e30afb548d386dce13a299dd15bb00999d393066c4bbaf606812efd2f2f",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "send new contract",
+        "last instalment",
+        "",
+        "due next month",
+        "read all clauses",
+        "no further action"
+      ],
+      "fields": [
+        {
+          "value": "send new contract",
+          "box": [
+            77,
+            13,
+            440,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "send new contract",
+            "TrOCR base": "send new contract"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send new contract"
+        },
+        {
+          "value": "last instalment",
+          "box": [
+            43,
+            159,
+            355,
+            79
+          ],
+          "readings": {
+            "PP-OCRv6": "last instalment",
+            "TrOCR base": "last installment ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "last instalment"
+        },
+        {
+          "value": "due next month",
+          "box": [
+            112,
+            441,
+            384,
+            76
+          ],
+          "readings": {
+            "PP-OCRv6": "due next month",
+            "TrOCR base": "due next month"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "due next month"
+        },
+        {
+          "value": "read all clauses",
+          "box": [
+            45,
+            571,
+            382,
+            88
+          ],
+          "readings": {
+            "PP-OCRv6": "read all clauses",
+            "TrOCR base": "read all clauses"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "read all clauses"
+        },
+        {
+          "value": "no further action",
+          "box": [
+            40,
+            705,
+            417,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "no further aetion",
+            "TrOCR base": "# no further action ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "aetion",
+                "to": "action",
+                "logRatios": [
+                  -1.2408,
+                  0.0761
+                ]
+              }
+            ],
+            "alternate": "no further action",
+            "scale": 1.3
+          },
+          "baseline": "no further aetion"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 9,
+      "variant": "clean",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "20d24ec88b91b5864d29b7cae8d3a262908a2a12d8b7806acc77e423932ec350",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "payment is late",
+        "post my receipt",
+        "choose a date",
+        "",
+        "the case is closed",
+        "retain original"
+      ],
+      "fields": [
+        {
+          "value": "payment is late",
+          "box": [
+            35,
+            8,
+            470,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "payment is late",
+            "TrOCR base": "payment is late"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "payment is late"
+        },
+        {
+          "value": "post my receipt",
+          "box": [
+            23,
+            156,
+            458,
+            106
+          ],
+          "readings": {
+            "PP-OCRv6": "post my reeeipt",
+            "TrOCR base": "proset my receipt"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "reeeipt",
+                "to": "receipt",
+                "logRatios": [
+                  -3.333,
+                  -1.7084
+                ]
+              }
+            ],
+            "alternate": "post my reecipt",
+            "scale": 1.3
+          },
+          "baseline": "post my reeeipt"
+        },
+        {
+          "value": "choose a date",
+          "box": [
+            61,
+            293,
+            393,
+            87
+          ],
+          "readings": {
+            "PP-OCRv6": "choose a date",
+            "TrOCR base": "cheresse a date"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "choose a date"
+        },
+        {
+          "value": "the case is closed",
+          "box": [
+            76,
+            568,
+            513,
+            93
+          ],
+          "readings": {
+            "PP-OCRv6": "the case is closed",
+            "TrOCR base": "the case is closed"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "the case is closed"
+        },
+        {
+          "value": "retain original",
+          "box": [
+            72,
+            717,
+            417,
+            107
+          ],
+          "readings": {
+            "PP-OCRv6": "retain original",
+            "TrOCR base": "metain original"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "retain original"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 10,
+      "variant": "faded",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "df239cdf156304031839300f0d49fbb48f932e0f5dd4c9d19d7c228aac08d9ee",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "remove the hold",
+        "details enclosed",
+        "new policy issued",
+        "copy is certified",
+        "",
+        "fees in advance"
+      ],
+      "fields": [
+        {
+          "value": "remove the hold",
+          "box": [
+            69,
+            16,
+            463,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "remove the hold",
+            "TrOCR base": "revenue the naked"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "remove the hold"
+        },
+        {
+          "value": "details enclosed",
+          "box": [
+            51,
+            150,
+            442,
+            92
+          ],
+          "readings": {
+            "PP-OCRv6": "details enelosed",
+            "TrOCR base": "details enclosed"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "enelosed",
+                "to": "enclosed",
+                "logRatios": [
+                  -6.009,
+                  -5.7543
+                ]
+              }
+            ],
+            "alternate": "details enelosed",
+            "scale": 1.3
+          },
+          "baseline": "details enelosed"
+        },
+        {
+          "value": "new policy issued",
+          "box": [
+            84,
+            288,
+            518,
+            123
+          ],
+          "readings": {
+            "PP-OCRv6": "new poliey issued",
+            "TrOCR base": "screen spelling issues and"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "poliey",
+                "to": "policy",
+                "logRatios": [
+                  -5.8064,
+                  -5.6689
+                ]
+              }
+            ],
+            "alternate": "new poliey issued",
+            "scale": 1.3
+          },
+          "baseline": "new poliey issued"
+        },
+        {
+          "value": "copy is certified",
+          "box": [
+            71,
+            427,
+            488,
+            123
+          ],
+          "readings": {
+            "PP-OCRv6": "copy is certified",
+            "TrOCR base": "company its certified"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "copy is certified"
+        },
+        {
+          "value": "fees in advance",
+          "box": [
+            53,
+            714,
+            454,
+            106
+          ],
+          "readings": {
+            "PP-OCRv6": "fees in advanee",
+            "TrOCR base": "feed in advance ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "advanee",
+                "to": "advance",
+                "logRatios": [
+                  -3.7145,
+                  -2.2206
+                ]
+              }
+            ],
+            "alternate": "fees in advanee",
+            "scale": 1.3
+          },
+          "baseline": "fees in advanee"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 11,
+      "variant": "angled",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "8f8d7ded88a913898ffc3e4efc00f8d77de2b6cde635260a823591d1832478ec",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "authorised agent",
+        "please call back",
+        "leave a message",
+        "client declined",
+        "missing signature",
+        ""
+      ],
+      "fields": [
+        {
+          "value": "authorised agent",
+          "box": [
+            37,
+            13,
+            481,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "authorised agent",
+            "TrOCR base": "authorised agent"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "authorised agent"
+        },
+        {
+          "value": "please call back",
+          "box": [
+            107,
+            158,
+            463,
+            101
+          ],
+          "readings": {
+            "PP-OCRv6": "please call back",
+            "TrOCR base": "please call back"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please call back"
+        },
+        {
+          "value": "leave a message",
+          "box": [
+            90,
+            288,
+            485,
+            132
+          ],
+          "readings": {
+            "PP-OCRv6": "leave a message",
+            "TrOCR base": "leave a message"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "leave a message"
+        },
+        {
+          "value": "client declined",
+          "box": [
+            85,
+            433,
+            420,
+            87
+          ],
+          "readings": {
+            "PP-OCRv6": "client deelined",
+            "TrOCR base": "client declined"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "deelined",
+                "to": "declined",
+                "logRatios": [
+                  -5.6137,
+                  -5.9084
+                ]
+              }
+            ],
+            "alternate": "client deelined",
+            "scale": 1.3
+          },
+          "baseline": "client deelined"
+        },
+        {
+          "value": "missing signature",
+          "box": [
+            105,
+            575,
+            489,
+            110
+          ],
+          "readings": {
+            "PP-OCRv6": "missing signature",
+            "TrOCR base": "missing signature"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "missing signature"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 12,
+      "variant": "narrow",
+      "cohort": "fresh",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "eb92573710f1f5c4f04b787f5cf50d2ec8fa969775cc5234252cc8e892dd553f",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "",
+        "limit exceeded",
+        "mark as complete",
+        "debit from savings",
+        "branch is closed",
+        "second reminder"
+      ],
+      "fields": [
+        {
+          "value": "limit exeeeded",
+          "box": [
+            78,
+            151,
+            337,
+            87
+          ],
+          "readings": {
+            "PP-OCRv6": "limit exeeeded",
+            "TrOCR base": "limit exceeded"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "limit exeeeded",
+            "scale": 1.3
+          },
+          "baseline": "limit exeeeded"
+        },
+        {
+          "value": "mark as complete",
+          "box": [
+            116,
+            289,
+            436,
+            111
+          ],
+          "readings": {
+            "PP-OCRv6": "mark as complete",
+            "TrOCR base": "meark as complete"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "mark as complete"
+        },
+        {
+          "value": "debit from savings",
+          "box": [
+            43,
+            423,
+            445,
+            129
+          ],
+          "readings": {
+            "PP-OCRv6": "debit from savings",
+            "TrOCR base": "debit from savings ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "debit from savings"
+        },
+        {
+          "value": "branch is closed",
+          "box": [
+            75,
+            571,
+            401,
+            87
+          ],
+          "readings": {
+            "PP-OCRv6": "branch is closed",
+            "TrOCR base": "branch is closed ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "branch is closed"
+        },
+        {
+          "value": "second reminder",
+          "box": [
+            60,
+            711,
+            400,
+            88
+          ],
+          "readings": {
+            "PP-OCRv6": "second reminder",
+            "TrOCR base": "seccored remainder ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "second reminder"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 13,
+      "variant": "clean",
+      "cohort": "controls",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "bcf68256bea6ecd221432a9c133856d3dff7e72c3469f4a057fda254c33466eb",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "file at zentora",
+        "",
+        "signed by ferva",
+        "my zevrix code",
+        "the cheek mark",
+        "letter to marlen"
+      ],
+      "fields": [
+        {
+          "value": "file at zentora",
+          "box": [
+            50,
+            16,
+            425,
+            105
+          ],
+          "readings": {
+            "PP-OCRv6": "file at zentora",
+            "TrOCR base": "file at zentorra"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "file at zentora"
+        },
+        {
+          "value": "signed by ferva",
+          "box": [
+            30,
+            296,
+            446,
+            110
+          ],
+          "readings": {
+            "PP-OCRv6": "signed by ferva",
+            "TrOCR base": "sigceeded by Ferrea"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "signed by ferva"
+        },
+        {
+          "value": "my zevrix code",
+          "box": [
+            88,
+            439,
+            439,
+            104
+          ],
+          "readings": {
+            "PP-OCRv6": "my zevrix code",
+            "TrOCR base": "my zearrix cede"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "my zevrix code"
+        },
+        {
+          "value": "the cheek mark",
+          "box": [
+            94,
+            575,
+            449,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "the cheek mark",
+            "TrOCR base": "the cheek mark"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "the cheek mark"
+        },
+        {
+          "value": "letter to marlen",
+          "box": [
+            109,
+            715,
+            458,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "letter to marlen",
+            "TrOCR base": "letter to merden ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "letter to marlen",
+            "scale": 1.3,
+            "withheld": {
+              "reason": "possible name",
+              "proposal": "letter to marten"
+            }
+          },
+          "baseline": "letter to marlen"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 14,
+      "variant": "faded",
+      "cohort": "controls",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "96455dbfcd400373387928e2feb74d39255bcc8bf9670eabf87646e7324d81f1",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "the coast is clear",
+        "route via vellin",
+        "",
+        "the cost is low",
+        "copy for temlin",
+        "the teal box"
+      ],
+      "fields": [
+        {
+          "value": "the coast is clear",
+          "box": [
+            95,
+            16,
+            483,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "the coast is clear",
+            "TrOCR base": "the exact is clear"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "the coast is clear"
+        },
+        {
+          "value": "route via vellin",
+          "box": [
+            51,
+            154,
+            438,
+            87
+          ],
+          "readings": {
+            "PP-OCRv6": "route via vellin",
+            "TrOCR base": "recurate visa mellins ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "route via vellin"
+        },
+        {
+          "value": "the cost is low",
+          "box": [
+            91,
+            434,
+            429,
+            87
+          ],
+          "readings": {
+            "PP-OCRv6": "the cost is low",
+            "TrOCR base": "the coast is less than"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "the cost is low"
+        },
+        {
+          "value": "copy for temlin",
+          "box": [
+            80,
+            573,
+            453,
+            114
+          ],
+          "readings": {
+            "PP-OCRv6": "copy for temlin",
+            "TrOCR base": "category from tennis ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "copy for temlin"
+        },
+        {
+          "value": "the teal box",
+          "box": [
+            65,
+            710,
+            361,
+            93
+          ],
+          "readings": {
+            "PP-OCRv6": "the teal box",
+            "TrOCR base": "the team has"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "the teal box"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 15,
+      "variant": "angled",
+      "cohort": "controls",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "1da1a0fdb64424d34a956c274af2e83f1d09e1a5e7dcabaa07684e93613a7bc4",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "ref nordexa",
+        "call renvic now",
+        "we will meet",
+        "",
+        "mark as void",
+        "the seal is red"
+      ],
+      "fields": [
+        {
+          "value": "ref nordexa",
+          "box": [
+            49,
+            12,
+            344,
+            111
+          ],
+          "readings": {
+            "PP-OCRv6": "ref nordexa",
+            "TrOCR base": "neff alderdexa ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "ref nordexa"
+        },
+        {
+          "value": "call renvie now",
+          "box": [
+            79,
+            159,
+            443,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "call renvie now",
+            "TrOCR base": "call new tie now"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "call renvie now"
+        },
+        {
+          "value": "we will meet",
+          "box": [
+            73,
+            301,
+            374,
+            81
+          ],
+          "readings": {
+            "PP-OCRv6": "we will meet",
+            "TrOCR base": "were will meet"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "we will meet"
+        },
+        {
+          "value": "mark as void",
+          "box": [
+            49,
+            579,
+            396,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "mark as void",
+            "TrOCR base": "mearrle as void"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "mark as void"
+        },
+        {
+          "value": "the seal is red",
+          "box": [
+            39,
+            714,
+            422,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "the seal is red",
+            "TrOCR base": "the seal is red"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "the seal is red"
+        }
+      ]
+    },
+    {
+      "file": "cursive-validation",
+      "page": 16,
+      "variant": "narrow",
+      "cohort": "controls",
+      "pdf": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+      "png": "489bde3b5cb42514c44d0368a9b13c386cf817dfd0d0f2819a6a5a69b1a49248",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "mail to davren",
+        "the price fell",
+        "send to calder",
+        "use the old form",
+        "",
+        "the file is safe"
+      ],
+      "fields": [
+        {
+          "value": "mail to darren",
+          "box": [
+            120,
+            11,
+            365,
+            87
+          ],
+          "readings": {
+            "PP-OCRv6": "mail to darren",
+            "TrOCR base": "small to dampers ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "mail to davnen",
+            "scale": 1.3
+          },
+          "baseline": "mail to darren"
+        },
+        {
+          "value": "the price fell",
+          "box": [
+            93,
+            152,
+            331,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "the priee fell",
+            "TrOCR base": "the price fell ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "priee",
+                "to": "price",
+                "logRatios": [
+                  -5.4878,
+                  -2.0985
+                ]
+              }
+            ],
+            "alternate": "the priee fell",
+            "scale": 1.3
+          },
+          "baseline": "the priee fell"
+        },
+        {
+          "value": "send to calder",
+          "box": [
+            47,
+            296,
+            351,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "send to calder",
+            "TrOCR base": "seend to cellular"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "send to calder",
+            "scale": 1.3,
+            "withheld": {
+              "reason": "possible name",
+              "proposal": "send to colder"
+            }
+          },
+          "baseline": "send to calder"
+        },
+        {
+          "value": "use the old form",
+          "box": [
+            52,
+            431,
+            406,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "use the old form",
+            "TrOCR base": "use the old farm ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "use the old form"
+        },
+        {
+          "value": "the file is safe",
+          "box": [
+            45,
+            709,
+            355,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "the file is safe",
+            "TrOCR base": "the file is safe ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "the file is safe"
+        }
+      ]
+    },
+    {
+      "file": "cursive-stress",
+      "page": 1,
+      "variant": "joined pen",
+      "cohort": "original",
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "90993e4498df9e3f8c5a1723ede68720633afa6ff23c2b7ecf211ae66ccd7229",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "approve the amount",
+        "update the refund",
+        "cancel the request",
+        "",
+        "extend the notice",
+        "verify the order"
+      ],
+      "fields": [
+        {
+          "value": "approve the amount",
+          "box": [
+            65,
+            7,
+            564,
+            111
+          ],
+          "readings": {
+            "PP-OCRv6": "approve the amount",
+            "TrOCR base": "appressive the amusement"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "approve the amount"
+        },
+        {
+          "value": "update the refund",
+          "box": [
+            27,
+            117,
+            529,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "update the refund",
+            "TrOCR base": "upedate the refined"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "update the refund"
+        },
+        {
+          "value": "cancel the request",
+          "box": [
+            99,
+            252,
+            508,
+            104
+          ],
+          "readings": {
+            "PP-OCRv6": "caneel the request",
+            "TrOCR base": "cameel the request"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "caneel",
+                "to": "cancel",
+                "logRatios": [
+                  -3.7034,
+                  -5.5376
+                ]
+              }
+            ],
+            "alternate": "caneel the nequest",
+            "scale": 1.3
+          },
+          "baseline": "caneel the request"
+        },
+        {
+          "value": "extend the notice",
+          "box": [
+            45,
+            484,
+            482,
+            88
+          ],
+          "readings": {
+            "PP-OCRv6": "extend the notiee",
+            "TrOCR base": "extend the notice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "notiee",
+                "to": "notice",
+                "logRatios": [
+                  -1.7464,
+                  1.6189
+                ]
+              }
+            ],
+            "alternate": "extend the notice",
+            "scale": 1.3
+          },
+          "baseline": "extend the notiee"
+        },
+        {
+          "value": "verify the order",
+          "box": [
+            104,
+            604,
+            455,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "verify the order",
+            "TrOCR base": "overify the order"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "verify the order"
+        }
+      ]
+    },
+    {
+      "file": "cursive-stress",
+      "page": 2,
+      "variant": "joined pen",
+      "cohort": "original",
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "57d0ee889f1e05b4ae64ab09abb47fa65dfe6470defd071516472116a78658e5",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "please confirm deposit",
+        "credit the transfer",
+        "",
+        "review the invoice",
+        "check the renewal",
+        "hold the payment"
+      ],
+      "fields": [
+        {
+          "value": "please confirm deposit",
+          "box": [
+            8,
+            0,
+            644,
+            125
+          ],
+          "readings": {
+            "PP-OCRv6": "please confirm deposit",
+            "TrOCR base": "spressive certifications sleepers it"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please confirm deposit"
+        },
+        {
+          "value": "credit the transfer",
+          "box": [
+            48,
+            108,
+            525,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "credit the transfer",
+            "TrOCR base": "cuddett the transfer"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "credit the transfer"
+        },
+        {
+          "value": "review the invoice",
+          "box": [
+            66,
+            374,
+            499,
+            80
+          ],
+          "readings": {
+            "PP-OCRv6": "review the invoiee",
+            "TrOCR base": "review three inmates"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "invoiee",
+                "to": "invoice",
+                "logRatios": [
+                  -1.1149,
+                  -3.1959
+                ]
+              }
+            ],
+            "alternate": "review the invoiee",
+            "scale": 1.3
+          },
+          "baseline": "review the invoiee"
+        },
+        {
+          "value": "cheek the renewal",
+          "box": [
+            42,
+            483,
+            516,
+            91
+          ],
+          "readings": {
+            "PP-OCRv6": "cheek the renewal",
+            "TrOCR base": "check the reserves"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "cheek the renewal"
+        },
+        {
+          "value": "hold the payment",
+          "box": [
+            106,
+            604,
+            510,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "hold the payment",
+            "TrOCR base": "labeled three passengers event ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "hold the payment"
+        }
+      ]
+    },
+    {
+      "file": "cursive-stress",
+      "page": 3,
+      "variant": "joined pen",
+      "cohort": "original",
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "cf06990e84b0c35c8e381b18283cdc703aae5a529e7683e1d12a118520afbe1b",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "return the balance",
+        "",
+        "send the amount",
+        "approve the refund",
+        "update the request",
+        "cancel the notice"
+      ],
+      "fields": [
+        {
+          "value": "return the balance",
+          "box": [
+            44,
+            10,
+            514,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "return the balanee",
+            "TrOCR base": "return the balance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "balanee",
+                "to": "balance",
+                "logRatios": [
+                  -2.6365,
+                  -1.8331
+                ]
+              }
+            ],
+            "alternate": "neturn the balanee",
+            "scale": 1.3
+          },
+          "baseline": "return the balanee"
+        },
+        {
+          "value": "send the amount",
+          "box": [
+            82,
+            249,
+            464,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "send the amount",
+            "TrOCR base": "send the amount"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send the amount"
+        },
+        {
+          "value": "approve the refund",
+          "box": [
+            70,
+            366,
+            558,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "approve the refund",
+            "TrOCR base": "appearance the refumed"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "approve the refund"
+        },
+        {
+          "value": "update the request",
+          "box": [
+            70,
+            485,
+            541,
+            111
+          ],
+          "readings": {
+            "PP-OCRv6": "update the request",
+            "TrOCR base": "update the request"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "update the request"
+        },
+        {
+          "value": "cancel the notice",
+          "box": [
+            96,
+            599,
+            486,
+            94
+          ],
+          "readings": {
+            "PP-OCRv6": "caneel the notiee",
+            "TrOCR base": "cameel the notice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "caneel",
+                "to": "cancel",
+                "logRatios": [
+                  -6.1326,
+                  -4.5875
+                ]
+              },
+              {
+                "index": 2,
+                "from": "notiee",
+                "to": "notice",
+                "logRatios": [
+                  -1.8111,
+                  0.2865
+                ]
+              }
+            ],
+            "alternate": "caneel the notice",
+            "scale": 1.3
+          },
+          "baseline": "caneel the notiee"
+        }
+      ]
+    },
+    {
+      "file": "cursive-stress",
+      "page": 4,
+      "variant": "joined pen",
+      "cohort": "original",
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "1a6279fbd5e2526df2ed2cd6e0b0045d963d755b247f92eb5741f264fd712a56",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "",
+        "extend the order",
+        "verify the deposit",
+        "please confirm transfer",
+        "credit the invoice",
+        "review the renewal"
+      ],
+      "fields": [
+        {
+          "value": "extend the order",
+          "box": [
+            38,
+            131,
+            474,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "extend the order",
+            "TrOCR base": "extressed the order"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "extend the order"
+        },
+        {
+          "value": "verify the deposit",
+          "box": [
+            35,
+            240,
+            508,
+            123
+          ],
+          "readings": {
+            "PP-OCRv6": "verify the deposit",
+            "TrOCR base": "swerrilla three deepnessist ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "verify the deposit"
+        },
+        {
+          "value": "please confirm transfer",
+          "box": [
+            61,
+            360,
+            675,
+            124
+          ],
+          "readings": {
+            "PP-OCRv6": "please confirm transfer",
+            "TrOCR base": "palearase ceasefire transfer ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please confirm transfer"
+        },
+        {
+          "value": "credit the invoice",
+          "box": [
+            47,
+            489,
+            477,
+            93
+          ],
+          "readings": {
+            "PP-OCRv6": "credit the invoiee",
+            "TrOCR base": "creadit the injustice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "invoiee",
+                "to": "invoice",
+                "logRatios": [
+                  -1.7548,
+                  -1.7143
+                ]
+              }
+            ],
+            "alternate": "credit the invoiee",
+            "scale": 1.3
+          },
+          "baseline": "credit the invoiee"
+        },
+        {
+          "value": "review the renewal",
+          "box": [
+            33,
+            591,
+            547,
+            104
+          ],
+          "readings": {
+            "PP-OCRv6": "neview the nenewal",
+            "TrOCR base": "review . When the rehearsal"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "neview",
+                "to": "review",
+                "logRatios": [
+                  -1.4237,
+                  -0.5664
+                ]
+              },
+              {
+                "index": 2,
+                "from": "nenewal",
+                "to": "renewal",
+                "logRatios": [
+                  -0.6657,
+                  -0.1035
+                ]
+              }
+            ],
+            "alternate": "neview the nenewal",
+            "scale": 1.3
+          },
+          "baseline": "neview the nenewal"
+        }
+      ]
+    },
+    {
+      "file": "cursive-stress",
+      "page": 5,
+      "variant": "Pristina",
+      "cohort": "fonts",
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "55cfc7eb58efdddcea0a208e8b9f695c664e737a43985550cda9f08a6350d8cd",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "check the payment",
+        "hold the balance",
+        "return the amount",
+        "send the refund",
+        "approve the request",
+        ""
+      ],
+      "fields": [
+        {
+          "value": "check the payment",
+          "box": [
+            99,
+            14,
+            376,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "check the payment",
+            "TrOCR base": "check the payment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "check the payment"
+        },
+        {
+          "value": "hold the balance",
+          "box": [
+            40,
+            138,
+            317,
+            79
+          ],
+          "readings": {
+            "PP-OCRv6": "hold the balance",
+            "TrOCR base": "hold the balance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "hold the balance"
+        },
+        {
+          "value": "return the amount",
+          "box": [
+            69,
+            263,
+            359,
+            75
+          ],
+          "readings": {
+            "PP-OCRv6": "return the amount",
+            "TrOCR base": "return the amount"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "return the amount"
+        },
+        {
+          "value": "send the refund",
+          "box": [
+            27,
+            378,
+            321,
+            94
+          ],
+          "readings": {
+            "PP-OCRv6": "send the refund",
+            "TrOCR base": "send the refund"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send the refund"
+        },
+        {
+          "value": "approve the request",
+          "box": [
+            56,
+            498,
+            386,
+            111
+          ],
+          "readings": {
+            "PP-OCRv6": "approve the request",
+            "TrOCR base": "approgressive the request"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "approve the request"
+        }
+      ]
+    },
+    {
+      "file": "cursive-stress",
+      "page": 6,
+      "variant": "Mistral",
+      "cohort": "fonts",
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "60f14eeb63fb208729c7a218346d6156a447e77532c05925bca64bd920375243",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "update the notice",
+        "cancel the order",
+        "extend the deposit",
+        "verify the transfer",
+        "",
+        "please confirm invoice"
+      ],
+      "fields": [
+        {
+          "value": "update the notice",
+          "box": [
+            85,
+            22,
+            337,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "update the notice",
+            "TrOCR base": "expelled with the existence"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "update the notice"
+        },
+        {
+          "value": "cancel the order",
+          "box": [
+            57,
+            146,
+            311,
+            62
+          ],
+          "readings": {
+            "PP-OCRv6": "cancel the order",
+            "TrOCR base": "commercial the workers ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "cancel the order"
+        },
+        {
+          "value": "extend the deposit",
+          "box": [
+            87,
+            269,
+            353,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "extend the deposit",
+            "TrOCR base": "extreme and the deepness"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "extend the deposit"
+        },
+        {
+          "value": "verify the transfer",
+          "box": [
+            100,
+            380,
+            363,
+            87
+          ],
+          "readings": {
+            "PP-OCRv6": "verify the transfer",
+            "TrOCR base": "exertifying the business offer"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "verify the transfer"
+        },
+        {
+          "value": "please confirm invoice",
+          "box": [
+            100,
+            624,
+            440,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "please confirm invoice",
+            "TrOCR base": "gulence and a specific sense in America"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please confirm invoice"
+        }
+      ]
+    },
+    {
+      "file": "cursive-stress",
+      "page": 7,
+      "variant": "French Script MT",
+      "cohort": "fonts",
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "21a537fd95bc863aac3e4c169747b0eb56c90928a6b43191310b509ed8d9e1c5",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "credit the renewal",
+        "review the payment",
+        "check the balance",
+        "",
+        "hold the amount",
+        "return the refund"
+      ],
+      "fields": [
+        {
+          "value": "credit the renewal",
+          "box": [
+            49,
+            33,
+            300,
+            53
+          ],
+          "readings": {
+            "PP-OCRv6": "credit the renewal",
+            "TrOCR base": "credil the renewal"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "credit the renewal"
+        },
+        {
+          "value": "review the payment",
+          "box": [
+            44,
+            153,
+            330,
+            79
+          ],
+          "readings": {
+            "PP-OCRv6": "review the payment",
+            "TrOCR base": "review the payment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "review the payment"
+        },
+        {
+          "value": "check the balance",
+          "box": [
+            98,
+            273,
+            301,
+            53
+          ],
+          "readings": {
+            "PP-OCRv6": "check the balance",
+            "TrOCR base": "check the balance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "check the balance"
+        },
+        {
+          "value": "hold the amount",
+          "box": [
+            36,
+            514,
+            281,
+            53
+          ],
+          "readings": {
+            "PP-OCRv6": "hold the amount",
+            "TrOCR base": "hold the amount"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "hold the amount"
+        },
+        {
+          "value": "return the refund",
+          "box": [
+            32,
+            629,
+            294,
+            75
+          ],
+          "readings": {
+            "PP-OCRv6": "return the refund",
+            "TrOCR base": "return the refund"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "return the refund"
+        }
+      ]
+    },
+    {
+      "file": "cursive-stress",
+      "page": 8,
+      "variant": "Rage Italic",
+      "cohort": "fonts",
+      "pdf": "a76f39c743bc8933bf3dfbac45cc61ed01fb410211d67549221dbdf90c22e3ad",
+      "png": "fceca7191beca737eb29e337dd7e4178bb9fe1a3ed257a315dbec04453470089",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "send the request",
+        "approve the notice",
+        "",
+        "update the order",
+        "cancel the deposit",
+        "extend the transfer"
+      ],
+      "fields": [
+        {
+          "value": "send the request",
+          "box": [
+            93,
+            24,
+            364,
+            81
+          ],
+          "readings": {
+            "PP-OCRv6": "send the request",
+            "TrOCR base": "seendittles to be"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send the request"
+        },
+        {
+          "value": "approve the notice",
+          "box": [
+            56,
+            144,
+            399,
+            81
+          ],
+          "readings": {
+            "PP-OCRv6": "approve the notice",
+            "TrOCR base": "suppearance the existence"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "approve the notice"
+        },
+        {
+          "value": "update the order",
+          "box": [
+            35,
+            390,
+            361,
+            75
+          ],
+          "readings": {
+            "PP-OCRv6": "update the order",
+            "TrOCR base": "expediate the order"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "update the order"
+        },
+        {
+          "value": "cancel the deposit",
+          "box": [
+            49,
+            501,
+            394,
+            79
+          ],
+          "readings": {
+            "PP-OCRv6": "cancel the deposit",
+            "TrOCR base": "commercial three degrees ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "cancel the deposit"
+        },
+        {
+          "value": "extend the transfer",
+          "box": [
+            67,
+            615,
+            409,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "extend the transfer",
+            "TrOCR base": "sentenced the transfer"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "extend the transfer"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 5,
+      "variant": "Segoe Script",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "e0bbafd79189f1c46793edd8c6bd211844183b4d2b0a45963a2f423f8530845c",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "update the invoice",
+        "cancel the renewal",
+        "extend the payment",
+        "verify the balance",
+        "please confirm amount",
+        ""
+      ],
+      "fields": [
+        {
+          "value": "update the invoice",
+          "box": [
+            120,
+            20,
+            596,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "update the invoice",
+            "TrOCR base": "expediate the insurance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "update the invoice"
+        },
+        {
+          "value": "cancel the renewal",
+          "box": [
+            77,
+            149,
+            527,
+            67
+          ],
+          "readings": {
+            "PP-OCRv6": "cancel the renewal",
+            "TrOCR base": "carsced the renewal"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "cancel the renewal"
+        },
+        {
+          "value": "extend the payment",
+          "box": [
+            31,
+            263,
+            558,
+            75
+          ],
+          "readings": {
+            "PP-OCRv6": "extend the payment",
+            "TrOCR base": "extended the payment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "extend the payment"
+        },
+        {
+          "value": "verify the balance",
+          "box": [
+            94,
+            381,
+            515,
+            81
+          ],
+          "readings": {
+            "PP-OCRv6": "verify the balance",
+            "TrOCR base": "presify the balance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "verify the balance"
+        },
+        {
+          "value": "please confirm amount",
+          "box": [
+            49,
+            505,
+            641,
+            75
+          ],
+          "readings": {
+            "PP-OCRv6": "please confirm amount",
+            "TrOCR base": "please confirm announcement"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please confirm amount"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 6,
+      "variant": "Brush Script MT",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "3881f0162f4aad0c05b02529112ca0d0126ce4870945e2b3a67c538386491fea",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "credit the refund",
+        "review the request",
+        "check the notice",
+        "hold the order",
+        "",
+        "return the deposit"
+      ],
+      "fields": [
+        {
+          "value": "credit the refund",
+          "box": [
+            47,
+            30,
+            328,
+            76
+          ],
+          "readings": {
+            "PP-OCRv6": "credit the refund",
+            "TrOCR base": "credet the refined"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "credit the refund"
+        },
+        {
+          "value": "review the request",
+          "box": [
+            70,
+            149,
+            328,
+            73
+          ],
+          "readings": {
+            "PP-OCRv6": "review the request",
+            "TrOCR base": "recentness like engagement"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "review the request"
+        },
+        {
+          "value": "check the notice",
+          "box": [
+            40,
+            274,
+            259,
+            53
+          ],
+          "readings": {
+            "PP-OCRv6": "check the notice",
+            "TrOCR base": "collectable the settlers"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "check the notice"
+        },
+        {
+          "value": "hold the order",
+          "box": [
+            105,
+            393,
+            243,
+            53
+          ],
+          "readings": {
+            "PP-OCRv6": "hold the order",
+            "TrOCR base": "should the order ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "hold the order"
+        },
+        {
+          "value": "return the deposit",
+          "box": [
+            107,
+            633,
+            319,
+            67
+          ],
+          "readings": {
+            "PP-OCRv6": "return the deposit",
+            "TrOCR base": "meetiness the disposal"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "return the deposit"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 7,
+      "variant": "Lucida Handwriting",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "8eb3f852f06d1f7f1e71441f1a907a04be6a202ce0973797db87bce2e0152bb2",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "send the transfer",
+        "approve the invoice",
+        "update the renewal",
+        "",
+        "cancel the payment",
+        "extend the balance"
+      ],
+      "fields": [
+        {
+          "value": "send the transfer",
+          "box": [
+            30,
+            20,
+            526,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "send the transfer",
+            "TrOCR base": "send the transfer"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send the transfer"
+        },
+        {
+          "value": "approve the invoice",
+          "box": [
+            65,
+            136,
+            661,
+            95
+          ],
+          "readings": {
+            "PP-OCRv6": "approve the invoice",
+            "TrOCR base": "approgressive thriscoce"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "approve the invoice"
+        },
+        {
+          "value": "update the renewal",
+          "box": [
+            32,
+            257,
+            630,
+            93
+          ],
+          "readings": {
+            "PP-OCRv6": "update the renewal",
+            "TrOCR base": "update the renewal"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "update the renewal"
+        },
+        {
+          "value": "cancel the payment",
+          "box": [
+            56,
+            499,
+            588,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "cancel the payment",
+            "TrOCR base": "carnell the payment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "cancel the payment"
+        },
+        {
+          "value": "extend the balance",
+          "box": [
+            109,
+            615,
+            634,
+            79
+          ],
+          "readings": {
+            "PP-OCRv6": "extend the balance",
+            "TrOCR base": "extempt the balance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "extend the balance"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 8,
+      "variant": "Freestyle Script",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "912ec7df021e36db88a1fd5a691a92e1bc1a59318e048a649d9f994103cc9cfc",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "verify the amount",
+        "please confirm refund",
+        "",
+        "credit the request",
+        "review the notice",
+        "check the order"
+      ],
+      "fields": [
+        {
+          "value": "verify the amount",
+          "box": [
+            28,
+            30,
+            272,
+            74
+          ],
+          "readings": {
+            "PP-OCRv6": "verify the amount",
+            "TrOCR base": "exempology the assessment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "verify the amount"
+        },
+        {
+          "value": "please confirm refund",
+          "box": [
+            89,
+            149,
+            335,
+            74
+          ],
+          "readings": {
+            "PP-OCRv6": "please confirm refund",
+            "TrOCR base": "spokescence a confirm trafficked"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please confirm refund"
+        },
+        {
+          "value": "credit the request",
+          "box": [
+            41,
+            394,
+            266,
+            67
+          ],
+          "readings": {
+            "PP-OCRv6": "credit the request",
+            "TrOCR base": "ex credit the request"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "credit the request"
+        },
+        {
+          "value": "review the notice",
+          "box": [
+            102,
+            516,
+            260,
+            54
+          ],
+          "readings": {
+            "PP-OCRv6": "review the notice",
+            "TrOCR base": "services the notice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "review the notice"
+        },
+        {
+          "value": "check the order",
+          "box": [
+            63,
+            634,
+            243,
+            53
+          ],
+          "readings": {
+            "PP-OCRv6": "check the order",
+            "TrOCR base": "check the order"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "check the order"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 9,
+      "variant": "Segoe Script",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "c31483e756f0eb09c4fb0934e1a78906e15105c86e72332d2b64616c8ab21917",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "hold the deposit",
+        "",
+        "return the transfer",
+        "send the invoice",
+        "approve the renewal",
+        "update the payment"
+      ],
+      "fields": [
+        {
+          "value": "hold the deposit",
+          "box": [
+            90,
+            23,
+            488,
+            81
+          ],
+          "readings": {
+            "PP-OCRv6": "hold the deposit",
+            "TrOCR base": "hold the deposit"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "hold the deposit"
+        },
+        {
+          "value": "return the transfer",
+          "box": [
+            111,
+            259,
+            593,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "return the transfer",
+            "TrOCR base": "return the transfer"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "return the transfer"
+        },
+        {
+          "value": "send the invoice",
+          "box": [
+            89,
+            380,
+            520,
+            74
+          ],
+          "readings": {
+            "PP-OCRv6": "send the invoice",
+            "TrOCR base": "send the invoice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send the invoice"
+        },
+        {
+          "value": "approve the renewal",
+          "box": [
+            113,
+            500,
+            636,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "approve the renewal",
+            "TrOCR base": "appprovise the renewal"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "approve the renewal"
+        },
+        {
+          "value": "update the payment",
+          "box": [
+            43,
+            623,
+            596,
+            81
+          ],
+          "readings": {
+            "PP-OCRv6": "update the payment",
+            "TrOCR base": "suppolate the payment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "update the payment"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 10,
+      "variant": "Brush Script MT",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "340638430138973c2620eb6fb2ae51145f5205876441add0268172d4546b96f4",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "",
+        "cancel the balance",
+        "extend the amount",
+        "verify the refund",
+        "please confirm request",
+        "credit the notice"
+      ],
+      "fields": [
+        {
+          "value": "cancel the balance",
+          "box": [
+            72,
+            152,
+            341,
+            55
+          ],
+          "readings": {
+            "PP-OCRv6": "cancel the balance",
+            "TrOCR base": "cancel the balance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "cancel the balance"
+        },
+        {
+          "value": "extend the amount",
+          "box": [
+            54,
+            276,
+            301,
+            49
+          ],
+          "readings": {
+            "PP-OCRv6": "extend the amount",
+            "TrOCR base": "extend the amount"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "extend the amount"
+        },
+        {
+          "value": "verify the refund",
+          "box": [
+            68,
+            393,
+            294,
+            67
+          ],
+          "readings": {
+            "PP-OCRv6": "verify the refund",
+            "TrOCR base": "overrify the refused"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "verify the refund"
+        },
+        {
+          "value": "please confirm request",
+          "box": [
+            50,
+            517,
+            376,
+            61
+          ],
+          "readings": {
+            "PP-OCRv6": "please confirm request",
+            "TrOCR base": "please confirm request"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please confirm request"
+        },
+        {
+          "value": "credit the notice",
+          "box": [
+            115,
+            634,
+            277,
+            53
+          ],
+          "readings": {
+            "PP-OCRv6": "credit the notice",
+            "TrOCR base": "credit the notice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "credit the notice"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 11,
+      "variant": "Lucida Handwriting",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "dcee594a87b6c762d97c9d1708f32882117247b6b36c90b9ae2f55bd5cd286c2",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "review the order",
+        "check the deposit",
+        "hold the transfer",
+        "return the invoice",
+        "send the renewal",
+        ""
+      ],
+      "fields": [
+        {
+          "value": "review the order",
+          "box": [
+            106,
+            21,
+            505,
+            68
+          ],
+          "readings": {
+            "PP-OCRv6": "review the order",
+            "TrOCR base": "review the order"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "review the order"
+        },
+        {
+          "value": "check the deposit",
+          "box": [
+            85,
+            134,
+            572,
+            95
+          ],
+          "readings": {
+            "PP-OCRv6": "check the deposit",
+            "TrOCR base": "check the deposit"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "check the deposit"
+        },
+        {
+          "value": "hold the transfer",
+          "box": [
+            109,
+            256,
+            545,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "hold the transfer",
+            "TrOCR base": "hold the transfer"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "hold the transfer"
+        },
+        {
+          "value": "return the invoice",
+          "box": [
+            109,
+            378,
+            593,
+            72
+          ],
+          "readings": {
+            "PP-OCRv6": "return the invoice",
+            "TrOCR base": "return the invoice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "return the invoice"
+        },
+        {
+          "value": "send the renewal",
+          "box": [
+            94,
+            503,
+            529,
+            69
+          ],
+          "readings": {
+            "PP-OCRv6": "send the renewal",
+            "TrOCR base": "send the renewal"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send the renewal"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 12,
+      "variant": "Freestyle Script",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "ebca38804dfb970977aa787261ec7237b9cfbc3d8cf78edea0b83de3bb412a90",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "approve the payment",
+        "update the balance",
+        "cancel the amount",
+        "extend the refund",
+        "",
+        "verify the request"
+      ],
+      "fields": [
+        {
+          "value": "approve the payment",
+          "box": [
+            92,
+            33,
+            306,
+            69
+          ],
+          "readings": {
+            "PP-OCRv6": "approve the payment",
+            "TrOCR base": "approreve the payment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "approve the payment"
+        },
+        {
+          "value": "update the balance",
+          "box": [
+            28,
+            150,
+            283,
+            73
+          ],
+          "readings": {
+            "PP-OCRv6": "update the balance",
+            "TrOCR base": "update the balance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "update the balance"
+        },
+        {
+          "value": "cancel the amount",
+          "box": [
+            72,
+            275,
+            249,
+            50
+          ],
+          "readings": {
+            "PP-OCRv6": "cancel the amount",
+            "TrOCR base": "cancel the amount"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "cancel the amount"
+        },
+        {
+          "value": "extend the refund",
+          "box": [
+            103,
+            393,
+            264,
+            67
+          ],
+          "readings": {
+            "PP-OCRv6": "extend the refund",
+            "TrOCR base": "extend the refund"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "extend the refund"
+        },
+        {
+          "value": "verify the request",
+          "box": [
+            99,
+            631,
+            276,
+            72
+          ],
+          "readings": {
+            "PP-OCRv6": "verify the request",
+            "TrOCR base": "overrify the request"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "verify the request"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 13,
+      "variant": "Segoe Script",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "5883c98fbaa803d11df86aea7fc74425b45b8b4e323ef66f62f5b25db3abd78e",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "please confirm notice",
+        "credit the order",
+        "review the deposit",
+        "",
+        "check the transfer",
+        "hold the invoice"
+      ],
+      "fields": [
+        {
+          "value": "please confirm notice",
+          "box": [
+            52,
+            21,
+            616,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "please confirm notice",
+            "TrOCR base": "please conformance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please confirm notice"
+        },
+        {
+          "value": "credit the order",
+          "box": [
+            117,
+            148,
+            451,
+            67
+          ],
+          "readings": {
+            "PP-OCRv6": "credit the order",
+            "TrOCR base": "credit the order"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "credit the order"
+        },
+        {
+          "value": "review the deposit",
+          "box": [
+            49,
+            263,
+            548,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "review the deposit",
+            "TrOCR base": "reviews the deposit"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "review the deposit"
+        },
+        {
+          "value": "check the transfer",
+          "box": [
+            34,
+            497,
+            567,
+            91
+          ],
+          "readings": {
+            "PP-OCRv6": "check the transfer",
+            "TrOCR base": "check the transfer"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "check the transfer"
+        },
+        {
+          "value": "hold the invoice",
+          "box": [
+            119,
+            621,
+            513,
+            72
+          ],
+          "readings": {
+            "PP-OCRv6": "hold the invoice",
+            "TrOCR base": "hold the invoice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "hold the invoice"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 14,
+      "variant": "Brush Script MT",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "bfedb7f546158a488652514ebc25888abcc16625311b68a8c0d43c70e839511f",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "return the renewal",
+        "send the payment",
+        "",
+        "approve the balance",
+        "update the amount",
+        "cancel the refund"
+      ],
+      "fields": [
+        {
+          "value": "return the renewal",
+          "box": [
+            39,
+            34,
+            312,
+            53
+          ],
+          "readings": {
+            "PP-OCRv6": "return the renewal",
+            "TrOCR base": "meetresses that never reached"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "return the renewal"
+        },
+        {
+          "value": "send the payment",
+          "box": [
+            88,
+            153,
+            298,
+            61
+          ],
+          "readings": {
+            "PP-OCRv6": "send the payment",
+            "TrOCR base": "succeeded to the peeragement"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send the payment"
+        },
+        {
+          "value": "approve the balance",
+          "box": [
+            34,
+            390,
+            352,
+            67
+          ],
+          "readings": {
+            "PP-OCRv6": "approve the balance",
+            "TrOCR base": "appearance the balance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "approve the balance"
+        },
+        {
+          "value": "update the amount",
+          "box": [
+            71,
+            512,
+            344,
+            66
+          ],
+          "readings": {
+            "PP-OCRv6": "update the amount",
+            "TrOCR base": "suppledable the assessment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "update the amount"
+        },
+        {
+          "value": "cancel the refund",
+          "box": [
+            38,
+            635,
+            294,
+            68
+          ],
+          "readings": {
+            "PP-OCRv6": "cancel the refund",
+            "TrOCR base": "creasseed the reefwood"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "cancel the refund"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 15,
+      "variant": "Lucida Handwriting",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "3f53ce0836db54bab4ad9716445efe2f73f6a94503f324498ce083df246c6197",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "extend the request",
+        "",
+        "verify the notice",
+        "please confirm order",
+        "credit the deposit",
+        "review the transfer"
+      ],
+      "fields": [
+        {
+          "value": "extend the request",
+          "box": [
+            49,
+            16,
+            559,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "extend the request",
+            "TrOCR base": "extend the request"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "extend the request"
+        },
+        {
+          "value": "verify the notice",
+          "box": [
+            74,
+            259,
+            504,
+            88
+          ],
+          "readings": {
+            "PP-OCRv6": "verify the notice",
+            "TrOCR base": "serrify the notice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "verify the notice"
+        },
+        {
+          "value": "please confirm order",
+          "box": [
+            104,
+            370,
+            701,
+            101
+          ],
+          "readings": {
+            "PP-OCRv6": "please confirm order",
+            "TrOCR base": "please confirm order"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please confirm order"
+        },
+        {
+          "value": "credit the deposit",
+          "box": [
+            119,
+            501,
+            524,
+            87
+          ],
+          "readings": {
+            "PP-OCRv6": "credit the deposit",
+            "TrOCR base": "creditist the deposit"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "credit the deposit"
+        },
+        {
+          "value": "review the transfer",
+          "box": [
+            113,
+            619,
+            583,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "review the transfer",
+            "TrOCR base": "review the transfer"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "review the transfer"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 16,
+      "variant": "Freestyle Script",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "3ec7a851d18f99b3bafa332d858d2b28a1fa3fe777718a3a73529266f34cebe0",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "",
+        "check the invoice",
+        "hold the renewal",
+        "return the payment",
+        "send the balance",
+        "approve the amount"
+      ],
+      "fields": [
+        {
+          "value": "check the invoice",
+          "box": [
+            113,
+            149,
+            269,
+            56
+          ],
+          "readings": {
+            "PP-OCRv6": "check the invoice",
+            "TrOCR base": "check the invasive"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "check the invoice"
+        },
+        {
+          "value": "hold the renewal",
+          "box": [
+            99,
+            274,
+            248,
+            54
+          ],
+          "readings": {
+            "PP-OCRv6": "hold the renewal",
+            "TrOCR base": "health the renewal"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "hold the renewal"
+        },
+        {
+          "value": "return the payment",
+          "box": [
+            107,
+            394,
+            281,
+            67
+          ],
+          "readings": {
+            "PP-OCRv6": "return the payment",
+            "TrOCR base": "# require the engagement"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "return the payment"
+        },
+        {
+          "value": "send the balance",
+          "box": [
+            41,
+            514,
+            245,
+            55
+          ],
+          "readings": {
+            "PP-OCRv6": "send the balance",
+            "TrOCR base": "second the balance ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send the balance"
+        },
+        {
+          "value": "approve the amount",
+          "box": [
+            32,
+            632,
+            277,
+            69
+          ],
+          "readings": {
+            "PP-OCRv6": "approve the amount",
+            "TrOCR base": "suppearance the assessment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "approve the amount"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 17,
+      "variant": "Segoe Script",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "24841f016a8ba03922e8244268da4ebe9ad13d8b0db8e8cd7651c0e3ccbb74c1",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "update the refund",
+        "cancel the request",
+        "extend the notice",
+        "verify the order",
+        "please confirm deposit",
+        ""
+      ],
+      "fields": [
+        {
+          "value": "update the refund",
+          "box": [
+            114,
+            27,
+            519,
+            76
+          ],
+          "readings": {
+            "PP-OCRv6": "update the refund",
+            "TrOCR base": "upolate the refund"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "update the refund"
+        },
+        {
+          "value": "cancel the request",
+          "box": [
+            44,
+            144,
+            497,
+            74
+          ],
+          "readings": {
+            "PP-OCRv6": "cancel the request",
+            "TrOCR base": "cancel the request"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "cancel the request"
+        },
+        {
+          "value": "extend the notice",
+          "box": [
+            102,
+            265,
+            500,
+            68
+          ],
+          "readings": {
+            "PP-OCRv6": "extend the notice",
+            "TrOCR base": "extempt the notice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "extend the notice"
+        },
+        {
+          "value": "verify the order",
+          "box": [
+            113,
+            385,
+            442,
+            76
+          ],
+          "readings": {
+            "PP-OCRv6": "verify the order",
+            "TrOCR base": "verrify the order"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "verify the order"
+        },
+        {
+          "value": "please confirm deposit",
+          "box": [
+            72,
+            502,
+            663,
+            81
+          ],
+          "readings": {
+            "PP-OCRv6": "please confirm deposit",
+            "TrOCR base": "please confirm deposit"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please confirm deposit"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 18,
+      "variant": "Brush Script MT",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "de0976deb44663aabd2e5fa2dccf0452f3626cae45ea9028aed35aaccc6284a7",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "credit the transfer",
+        "review the invoice",
+        "check the renewal",
+        "hold the payment",
+        "",
+        "return the balance"
+      ],
+      "fields": [
+        {
+          "value": "credit the transfer",
+          "box": [
+            105,
+            30,
+            333,
+            72
+          ],
+          "readings": {
+            "PP-OCRv6": "credit the transfer",
+            "TrOCR base": "credits the transfer"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "credit the transfer"
+        },
+        {
+          "value": "review the invoice",
+          "box": [
+            77,
+            152,
+            327,
+            55
+          ],
+          "readings": {
+            "PP-OCRv6": "review the invoice",
+            "TrOCR base": "review the invoice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "review the invoice"
+        },
+        {
+          "value": "check the renewal",
+          "box": [
+            123,
+            273,
+            315,
+            54
+          ],
+          "readings": {
+            "PP-OCRv6": "check the renewal",
+            "TrOCR base": "check the renewal"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "check the renewal"
+        },
+        {
+          "value": "hold the payment",
+          "box": [
+            61,
+            392,
+            314,
+            68
+          ],
+          "readings": {
+            "PP-OCRv6": "hold the payment",
+            "TrOCR base": "hold the payment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "hold the payment"
+        },
+        {
+          "value": "return the balance",
+          "box": [
+            51,
+            637,
+            299,
+            49
+          ],
+          "readings": {
+            "PP-OCRv6": "return the balance",
+            "TrOCR base": "returns the balance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "return the balance"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 19,
+      "variant": "Lucida Handwriting",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "96e49f239f95ebb38500adad003781a4ed6169285b5522b8b3d6790474c51021",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "send the amount",
+        "approve the refund",
+        "update the request",
+        "",
+        "cancel the notice",
+        "extend the order"
+      ],
+      "fields": [
+        {
+          "value": "send the amount",
+          "box": [
+            93,
+            15,
+            583,
+            79
+          ],
+          "readings": {
+            "PP-OCRv6": "send the amount",
+            "TrOCR base": "send the amount"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "send the amount"
+        },
+        {
+          "value": "approve the refund",
+          "box": [
+            94,
+            130,
+            649,
+            101
+          ],
+          "readings": {
+            "PP-OCRv6": "approve the refund",
+            "TrOCR base": "approgressive refunds ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "approve the refund"
+        },
+        {
+          "value": "update the request",
+          "box": [
+            35,
+            254,
+            609,
+            95
+          ],
+          "readings": {
+            "PP-OCRv6": "update the request",
+            "TrOCR base": "update the request"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "update the request"
+        },
+        {
+          "value": "cancel the notice",
+          "box": [
+            86,
+            498,
+            554,
+            72
+          ],
+          "readings": {
+            "PP-OCRv6": "cancel the notice",
+            "TrOCR base": "cancel the notice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "cancel the notice"
+        },
+        {
+          "value": "extend the order",
+          "box": [
+            63,
+            614,
+            564,
+            80
+          ],
+          "readings": {
+            "PP-OCRv6": "extend the order",
+            "TrOCR base": "extempt the order"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "extend the order"
+        }
+      ]
+    },
+    {
+      "file": "cursive",
+      "page": 20,
+      "variant": "Freestyle Script",
+      "cohort": "fonts",
+      "pdf": "d991731d0dc9d8965e939afcdc50293f18d20f96b16bc02d242ca08844202909",
+      "png": "8d6eb1805e28c2b58c341fc9433c76e1af8e11ba644d5dde299612fed7dccb6c",
+      "width": 960,
+      "height": 720,
+      "rows": [
+        "verify the deposit",
+        "please confirm transfer",
+        "",
+        "credit the invoice",
+        "review the renewal",
+        "check the payment"
+      ],
+      "fields": [
+        {
+          "value": "verify the deposit",
+          "box": [
+            73,
+            33,
+            263,
+            68
+          ],
+          "readings": {
+            "PP-OCRv6": "verify the deposit",
+            "TrOCR base": "verrify the deposit"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "verify the deposit"
+        },
+        {
+          "value": "please confirm transfer",
+          "box": [
+            74,
+            150,
+            364,
+            73
+          ],
+          "readings": {
+            "PP-OCRv6": "please confirm transfer",
+            "TrOCR base": "please confirm transfer"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "please confirm transfer"
+        },
+        {
+          "value": "credit the invoice",
+          "box": [
+            74,
+            393,
+            264,
+            54
+          ],
+          "readings": {
+            "PP-OCRv6": "credit the invoice",
+            "TrOCR base": "credits the invasive"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "credit the invoice"
+        },
+        {
+          "value": "review the renewal",
+          "box": [
+            54,
+            509,
+            310,
+            56
+          ],
+          "readings": {
+            "PP-OCRv6": "review the renewal",
+            "TrOCR base": "review the renewal"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "review the renewal"
+        },
+        {
+          "value": "check the payment",
+          "box": [
+            100,
+            627,
+            303,
+            75
+          ],
+          "readings": {
+            "PP-OCRv6": "check the payment",
+            "TrOCR base": "check the payment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": []
+          },
+          "baseline": "check the payment"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "sha256": "25f3cfbe1a4a1e1a8acac17eaf54ab327c73246e2d4f3a126add9c780ad1d4b8",
+  "pages": [
+    {
+      "page": 1,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "reconcile my fees",
+        "",
+        "release the cheque",
+        "enter new details",
+        "accrued charges",
+        "review the file"
+      ]
+    },
+    {
+      "page": 2,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "credit balance",
+        "change the code",
+        "",
+        "refund issued",
+        "change my account",
+        "check the charge"
+      ]
+    },
+    {
+      "page": 3,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "signed agreement",
+        "service cancelled",
+        "receive a refund",
+        "",
+        "direct credit",
+        "payment agreed"
+      ]
+    },
+    {
+      "page": 4,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "cecil lane",
+        "peter mills",
+        "erica stone",
+        "derek clark",
+        "",
+        "roger dean"
+      ]
+    },
+    {
+      "page": 5,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "bianca",
+        "elena cole",
+        "castor hale",
+        "eileen ford",
+        "clara stone",
+        ""
+      ]
+    },
+    {
+      "page": 6,
+      "style": "Original pen",
+      "family": "control",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "cameron lane",
+        "stephen",
+        "tessa crane",
+        "eric moon",
+        "henry jones"
+      ]
+    },
+    {
+      "page": 7,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "check each item",
+        "",
+        "accept this offer",
+        "verify the fee",
+        "accept the policy",
+        "new expiry date"
+      ]
+    },
+    {
+      "page": 8,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "check collection",
+        "office expenses",
+        "",
+        "new mailing list",
+        "correct the code",
+        "contact by mail"
+      ]
+    },
+    {
+      "page": 9,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "monthly fee due",
+        "cash collected",
+        "office address",
+        "",
+        "insurance renewal",
+        "remove my details"
+      ]
+    },
+    {
+      "page": 10,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "carolyn reed",
+        "janet dale",
+        "brice mason",
+        "carla kent",
+        "",
+        "seth wells"
+      ]
+    },
+    {
+      "page": 11,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "rebecca",
+        "alex mercer",
+        "candice snow",
+        "neil hart",
+        "chase perry",
+        ""
+      ]
+    },
+    {
+      "page": 12,
+      "style": "Round upright",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "carrie long",
+        "elaine",
+        "iris beck",
+        "casey kent",
+        "leslie young"
+      ]
+    },
+    {
+      "page": 13,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "deduct the cost",
+        "",
+        "please check dates",
+        "please send forms",
+        "account details",
+        "update my address"
+      ]
+    },
+    {
+      "page": 14,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "request a copy",
+        "balance confirmed",
+        "",
+        "order renewed",
+        "process a claim",
+        "send the licence"
+      ]
+    },
+    {
+      "page": 15,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "agree to renew",
+        "account verified",
+        "certified copy",
+        "",
+        "late cancellation",
+        "overdue rent"
+      ]
+    },
+    {
+      "page": 16,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "celine ross",
+        "george king",
+        "lacey grant",
+        "curtis reed",
+        "",
+        "elsie park"
+      ]
+    },
+    {
+      "page": 17,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "clarence",
+        "louis cook",
+        "claude morris",
+        "leah wade",
+        "marcia dean",
+        ""
+      ]
+    },
+    {
+      "page": 18,
+      "style": "Tall loops",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "cedar brooks",
+        "genevieve",
+        "eve cooper",
+        "callum ward",
+        "janine lake"
+      ]
+    },
+    {
+      "page": 19,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "cancel direct debit",
+        "",
+        "record the credit",
+        "issue my letter",
+        "access denied",
+        "the terms expired"
+      ]
+    },
+    {
+      "page": 20,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "collect in branch",
+        "licence cancelled",
+        "",
+        "settlement due",
+        "check receipt",
+        "record the debit"
+      ]
+    },
+    {
+      "page": 21,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "delete the entry",
+        "credit adjustment",
+        "transfer complete",
+        "",
+        "receipt number",
+        "reserve funds"
+      ]
+    },
+    {
+      "page": 22,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "marcel fox",
+        "ellie woods",
+        "grace foster",
+        "marco price",
+        "",
+        "fred evans"
+      ]
+    },
+    {
+      "page": 23,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "nicole",
+        "wendy chase",
+        "alice hart",
+        "emma hope",
+        "lucille gray",
+        ""
+      ]
+    },
+    {
+      "page": 24,
+      "style": "Compact italic",
+      "family": "redrawn",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "celia tanner",
+        "estelle",
+        "erin craig",
+        "celeste ray",
+        "laura webber"
+      ]
+    },
+    {
+      "page": 25,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "reject the notice",
+        "",
+        "balance checked",
+        "fee waived",
+        "accept payment",
+        "payment released"
+      ]
+    },
+    {
+      "page": 26,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "receipt copy",
+        "cycle complete",
+        "",
+        "funds returned",
+        "accept my cheque",
+        "cancel the card"
+      ]
+    },
+    {
+      "page": 27,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "hold this payment",
+        "change the limit",
+        "second notice",
+        "",
+        "centre closed",
+        "send me details"
+      ]
+    },
+    {
+      "page": 28,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "Cora Bell",
+        "Renee Hill",
+        "Lucy Carter",
+        "Chloe Tate",
+        "",
+        "Vera Hunt"
+      ]
+    },
+    {
+      "page": 29,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "Cecilia",
+        "Miles Crane",
+        "Connor Finch",
+        "Edward Lee",
+        "Felice Nash",
+        ""
+      ]
+    },
+    {
+      "page": 30,
+      "style": "Script MT Bold",
+      "family": "font",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "Vincent Lee",
+        "Denise",
+        "Alan Prince",
+        "Rachel North",
+        "Keith Warren"
+      ]
+    },
+    {
+      "page": 31,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "clean",
+      "rows": [
+        "invoice received",
+        "",
+        "secure my credit",
+        "renew my lease",
+        "account amended",
+        "extend my limit"
+      ]
+    },
+    {
+      "page": 32,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "faded",
+      "rows": [
+        "process my refund",
+        "case reference",
+        "",
+        "next review date",
+        "access confirmed",
+        "new beneficiary"
+      ]
+    },
+    {
+      "page": 33,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "phrases",
+      "variant": "tilted",
+      "rows": [
+        "return the form",
+        "annual service",
+        "collect my cheque",
+        "",
+        "charge reduced",
+        "fee estimate"
+      ]
+    },
+    {
+      "page": 34,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "names",
+      "variant": "clean",
+      "rows": [
+        "Chester Ray",
+        "Helen Green",
+        "Tracy West",
+        "Francis Page",
+        "",
+        "Jane Blair"
+      ]
+    },
+    {
+      "page": 35,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "names",
+      "variant": "faded",
+      "rows": [
+        "Beauclaire",
+        "Sophie Cross",
+        "Victor Bell",
+        "Eva Shaw",
+        "Felix Rice",
+        ""
+      ]
+    },
+    {
+      "page": 36,
+      "style": "Vladimir Script",
+      "family": "font",
+      "kind": "names",
+      "variant": "tilted",
+      "rows": [
+        "",
+        "Clive Hall",
+        "Terry",
+        "Zoe Case",
+        "Cynthia Wood",
+        "Jamie Snow"
+      ]
+    }
+  ]
+}

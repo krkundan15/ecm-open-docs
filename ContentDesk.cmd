@@ -7,8 +7,10 @@ if not exist "node_modules\lucide-static" (
   echo Run pnpm install --frozen-lockfile before starting ContentDesk.
   exit /b 1
 )
-if /I "%~1"=="--aws" (
-  node apps/api/start.js --aws
+if /I "%~1"=="--manual" (
+  node apps/api/start.js --manual
+) else if /I "%~1"=="--aws" (
+  node scripts/aws-cycle.js --browser
 ) else (
   node apps/api/start.js
 )

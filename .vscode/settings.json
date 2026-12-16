@@ -1,0 +1,7 @@
+{
+  "markdown-preview-enhanced.automaticallyShowPreviewOfMarkdownBeingEdited": true,
+  "markdown-preview-enhanced.scrollSync": true,
+  "markdown-preview-enhanced.liveUpdate": true,
+  "markdown-preview-enhanced.enableScriptExecution": false,
+  "markdown-preview-enhanced.enablePreviewScripts": false
+}

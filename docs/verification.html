@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file: 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>ContentDesk · Verification walkthrough</title>
+<style>
+:root{--ink:#092f32;--green:#096756;--paper:#f8f7f1;--muted:#536361;--line:#d5ddd8;--mint:#a3efd5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 'Segoe UI',system-ui,sans-serif}
+.wrap{width:min(1160px,92%);margin:auto}
+header{background:var(--ink);color:white;padding:20px 0 34px}
+nav,.row,.tools,.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav,.row,.actions{justify-content:space-between}
+nav{padding-bottom:26px;border-bottom:1px solid #ffffff32}
+nav strong{font-size:21px;letter-spacing:-.7px}
+header a{color:var(--mint)}
+a{color:var(--green);text-underline-offset:4px}
+h1{font-size:clamp(30px,4.4vw,52px);line-height:1.04;letter-spacing:-1.6px;margin:28px 0 12px}
+h2,h3,p{margin:0 0 12px}
+h2{font-size:28px;line-height:1.2;letter-spacing:-.6px}
+h3{font-size:17px}
+#stamp{font-size:14px;color:#d2e4e1}
+main{padding:24px 0}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);background:white;border-radius:8px;padding:9px 14px;max-width:100%}
+button:hover,select:hover{border-color:var(--green)}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d19228;outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}
+.primary{color:white;background:var(--green);border-color:var(--green);font-weight:600}
+.partial{color:#21467c;background:#e4edff}
+ol{padding-left:24px}ol li{padding-left:6px;margin-bottom:13px}ol li::marker{font-weight:700;color:var(--green)}
+.pill{display:inline-block;border-radius:6px;font-size:13px;font-weight:700;padding:4px 9px;background:#ffebc1;color:#734808}
+.pass{background:#d7f7e9;color:#095842}.fail{background:#ffe0da;color:#9b291c}.planned{background:#edf0f3;color:#425062}
+#workspace{display:grid;grid-template-columns:300px minmax(0,1fr);gap:24px;align-items:start;margin:18px 0}
+aside,article{background:#fff;border:1px solid var(--line);border-radius:14px;min-width:0}
+aside{padding:12px}article{padding:clamp(16px,3vw,34px);overflow-wrap:anywhere}
+aside button{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:550;border:1px solid transparent;width:100%;padding:11px 8px;text-align:left}
+aside button[aria-current]{background:#e1f5ed;border-color:#b6e7d6}
+aside span{font:12px monospace;color:var(--green)}
+aside b{margin-left:auto}
+aside p,.small,footer{color:var(--muted);font-size:14px}
+aside p{margin:8px}
+.overline{text-transform:uppercase;letter-spacing:1.5px;color:var(--green);font-size:12px;font-weight:700;margin-bottom:14px}
+.rule{border-left:4px solid #24a583;background:#effaf5;padding:16px 18px;margin:16px 0}
+.rule p{margin:4px 0}
+pre{background:var(--ink);color:#b6f7df;padding:14px;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}
+ul{padding-left:20px}
+li{margin:7px 0}
+.actions{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px;margin:14px 0}
+th,td{border-bottom:1px solid var(--line);padding:7px 4px;text-align:right}
+td:first-child,th:first-child{text-align:left}
+summary{cursor:pointer;color:var(--green);font-weight:600;margin:14px 0}
+.stats{display:flex;gap:12px 28px;flex-wrap:wrap;margin:20px 0 0;font-size:15px}
+.stats strong{font-size:22px;margin-right:6px;color:var(--mint)}
+footer{padding:0 0 36px}
+@media(max-width:780px){#workspace{display:flex;flex-direction:column;gap:14px}aside,article{width:100%}#steps{display:flex;overflow-x:auto;gap:6px}aside button{width:auto;flex-shrink:0}aside{padding:6px}aside p{display:none}nav{gap:8px;padding-bottom:14px}.stats{gap:3px 14px}.stats strong{font-size:17px}.tools{gap:8px}.row{gap:8px}select{width:100%}th,td{font-size:12px}h2{font-size:24px}}
+@media print{nav,aside,button,select{display:none}header{color:black;background:white;padding:0}#stamp,.stats strong{color:black}#workspace{display:block}article{border:0;padding:0}pre{color:black;background:white}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<nav><strong>ContentDesk</strong><div class="tools"><a href="vision.html">Vision</a><a href="ContentDesk-Roadmap.html">Roadmap</a><a href="acceptance.md">Criteria (.md)</a></div></nav>
+<div class="row"><h1>Verification walkthrough</h1><div class="tools"><span id="local" class="pill">Awaiting results</span><span class="pill">Gates 1 and 2 open</span></div></div>
+<div id="stamp">Run pnpm run verify:phase2 from the project folder, then reopen this page with verification-data.js beside it.</div>
+<div id="stats" class="stats"></div>
+</div></header>
+<main class="wrap">
+<p class="tools"><a href="#P1.A">Review the four Phase 1 approvals</a><a href="#P2.1">Review Phase 2 workloads</a></p>
+<div class="row"><label for="phase"><b>Review a phase</b></label><select id="phase"></select></div>
+<div id="workspace">
+<aside><p id="stepsLabel">Select a check</p><div id="steps"></div></aside>
+<article id="panel" tabindex="-1" aria-live="polite">Loading the saved evidence…</article>
+</div>
+<details open><summary>How to reproduce this report</summary>
+<p>From the project root with Node 24 and the locked dependencies, run the command below. Browser verification uses local Chrome and Playwright. The test works with disposable files on loopback. It does not call AWS.</p>
+<pre>pnpm run verify:phase2</pre>
+<p>If PowerShell cannot find pnpm on the prepared Windows machine, use the bundled Codex runtime.</p>
+<pre>.\scripts\pnpm.cmd run verify:phase2</pre>
+<p>Reload this page and compare the timestamp and build fingerprint. Missing or skipped evidence blocks a local pass. If a step fails, run its command, correct the cause and repeat the full suite. See the <a href="phase-1.md">operator walkthrough</a>.</p></details>
+</main>
+<footer class="wrap">This page displays a saved run. Navigation never changes test results. Enterprise approval requires separate evidence for P1.A–P1.D.</footer>
+<script src="verification-data.js"></script>
+<script>
+const $ = id => document.getElementById(id)
+const add = (parent, tag, text, cls) => {
+  const el = document.createElement(tag)
+  if (text != null) el.textContent = text
+  if (cls) el.className = cls
+  parent.append(el)
+  return el
+}
+const button = (parent, text, run, cls) => {
+  const el = add(parent,'button',text,cls)
+  el.onclick = run
+  return el
+}
+const badge = (parent, status) => add(parent,'b',status,'pill '+status.toLowerCase())
+const data = window.verification
+const number = n => typeof n === 'number' ? n.toLocaleString('en-AU') : 'Missing'
+if (data) {
+  $('local').textContent = 'Phase 1 local · ' + data.local
+  $('local').classList.add(data.local.toLowerCase())
+  if (data.phase2) badge($('local').parentNode,data.phase2.local).textContent='Phase 2 local · '+data.phase2.local
+  $('stamp').textContent = 'Synthetic data · ' + new Date(data.date).toLocaleString('en-AU',{timeZone:'Australia/Sydney'})+' Sydney · Node '+data.node+' · Build '+data.fingerprint.slice(0,12)
+  const drill = data.steps[6].observations
+  for(const [value,label] of [[data.passed+'/'+data.total,'Phase 1 tests'],[data.phase2 ? data.phase2.passed+'/'+data.phase2.total : 'Pending','Phase 2 tests'],[number(drill?.documents),'documents'],[number(drill?.restoredRevisions),'restored revisions'],[number(drill?.crossTenantDenials),'denied reads']]){
+    const stat = add($('stats'),'span')
+    add(stat,'strong',value)
+    stat.append(label)
+  }
+  for(const phase of data.phases) add($('phase'),'option',phase.id+' · '+phase.title).value = phase.id
+  $('phase').onchange = () => location.hash = $('phase').value
+  function render() {
+    const ref = location.hash.slice(1)
+    const phase = data.phases.find(p => p.id === ref || p.rows.some(r => r.code === ref)) || data.phases[0]
+    const index = Math.max(0,phase.rows.findIndex(r => r.code === ref))
+    const row = phase.rows[index]
+    $('phase').value = phase.id
+    const evidence = code => data.steps.find(s => s.code === code) || data.phase2?.steps.find(s => s.code === code)
+    const status = code => evidence(code)?.status || (['P1','P2'].includes(phase.id) ? 'OPEN' : 'PLANNED')
+    const go = n => location.hash = phase.rows[n].code
+    $('stepsLabel').textContent = phase.id === 'P1' ? '8 local checks · 4 approvals' : 'Acceptance criteria'
+    $('steps').replaceChildren()
+    phase.rows.forEach((r,i) => {
+      const item = button($('steps'),'',() => go(i))
+      add(item,'span',r.code)
+      item.append(r.label)
+      badge(item,status(r.code))
+      if(i === index) item.setAttribute('aria-current','step')
+    })
+    const active = $('steps').querySelector('[aria-current]')
+    $('steps').scrollLeft = active.offsetLeft - $('steps').offsetLeft
+    const panel = $('panel')
+    panel.replaceChildren()
+    const topline = add(panel,'div',null,'row overline')
+    add(topline,'span',row.code+' · Step '+(index+1)+' of '+phase.rows.length)
+    badge(topline,status(row.code))
+    add(panel,'h2',row.label)
+    add(panel,'p',row.exercise)
+    const step = evidence(row.code)
+    if(step) add(panel,'pre',step.command)
+    const rule = add(panel,'div',null,'rule')
+    add(rule,'strong','Pass condition')
+    add(rule,'p',row.rule)
+    if(data.actions?.[row.code]){
+      add(panel,'h3','How to close this requirement')
+      const actions = add(panel,'ol')
+      for(const action of data.actions[row.code]) add(actions,'li',action)
+      add(panel,'a','Open the Phase 1 evidence checklist').href='phase-1-closeout.md'
+    }
+    if(phase.id === 'P2'){
+      add(panel,'h3','Local development · Gate 2 open')
+      add(panel,'p',step?.demo || 'Run pnpm run verify:phase2 to generate workload evidence.')
+      add(panel,'a','Read the scope and remaining work').href='phase-2.md'
+    }
+    if(step) {
+      const result = step.observations
+      add(panel,'h3','Observed output')
+      if(!result || result.length === 0) add(panel,'p','No complete evidence. Rerun this check.')
+      else if(index < 6) {
+        add(panel,'p',result.filter(r=>r.status==='PASS').length+' of '+result.length+' tests passed.')
+        for (const t of result) {
+          const line = add(panel,'p')
+          badge(line,t.status)
+          line.append(' '+t.name)
+        }
+      } else if(index === 6) {
+        const table = add(panel,'table')
+        const header = add(table,'tr')
+        for(const title of ['Measure','Required','Observed','Result']) add(header,'th',title)
+        for(const [key,target] of Object.entries(data.required)){
+          const tr = add(table,'tr')
+          add(tr,'td',key.replace(/[A-Z]/g,c=>' '+c.toLowerCase()))
+          add(tr,'td',number(target))
+          add(tr,'td',number(result[key]))
+          badge(add(tr,'td'),result[key]===target?'PASS':'FAIL')
+        }
+        add(panel,'p','Restore and reconciliation took '+number(result.restoreAndReconcileMs)+' ms in this run. No performance threshold applies.','small')
+      } else {
+        for (const r of result) {
+          add(panel,'h3',r.width+' × '+r.height)
+          add(panel,'p','Chunk offsets in bytes · '+r.offsets.map(number).join(' → '))
+          add(panel,'p',r.revisions+' revision · '+number(r.verifiedBytes)+' verified bytes')
+        }
+      }
+      const more = add(panel,'details')
+      add(more,'summary','Inspect raw evidence')
+      add(more,'pre',JSON.stringify(result,null,2))
+    }
+    add(panel,'h3',phase.id === 'P2' ? 'Evidence still required' : step ? 'If this check fails' : 'Required evidence')
+    add(panel,'p',row.evidence)
+    add(panel,'p',phase.owner,'small')
+    const actions = add(panel,'div',null,'actions')
+    button(actions,'← Previous',()=>go(index-1)).disabled = !index
+    if(index+1<phase.rows.length) button(actions,index===7?'Review open approvals →':'Next check →',()=>go(index+1),'primary')
+    else if(phase.id==='P1') button(actions,'Review Phase 2 →',()=>location.hash='P2.1','primary')
+    else button(actions,'Back to start',()=>go(0),'primary')
+    if(location.hash && panel.getBoundingClientRect().top < 0) panel.scrollIntoView()
+  }
+  window.addEventListener('hashchange',()=>{render();$('panel').focus({preventScroll:true})})
+  render()
+} else $('panel').textContent='Evidence unavailable. Generate a fresh report before reviewing the results.'
+</script>
+</body></html>
