@@ -10,6 +10,8 @@
 
 ## Release sequence
 
+[Check Phase 1 results](verification.html) · [Review all acceptance criteria and evidence requirements](acceptance.md)
+
 **Start with the content engine.** Prove that a person with the right access can retrieve the exact version after a failure. Then move records in and out, read them, and let people verify a business answer in their everyday tools.
 
 Month 1 begins only after a separate decision to fund development. The windows below are planning estimates for parallel teams. Reforecast after each review. An unmet criterion delays dependent work and limits release scope.
@@ -26,7 +28,7 @@ Month 1 begins only after a separate decision to fund development. The windows b
 | [8 · M25–30](#p8) | Compare both incumbent workloads and rehearse rollout | Decide release eligibility within proven limits. |
 | [9 · M31 onward](#p9) | Qualify seven billion, then ten billion documents | Make two separate decisions on funded evidence. |
 
-**Current position** · A local prototype demonstrates filing, revision conflicts and verified retrieval. Live storage evidence is limited to a small private AWS smoke test. All nine phases remain proposed. No launch date, capacity claim or production migration follows from this plan.
+**Current position** · All eight local Phase 1 checks passed. [Four independent decisions](phase-1-closeout.md) remain open. [Phase 2 development](phase-2.md) has started in isolation using synthetic agreements and statements. Both gates are open. Later phases and capacity targets remain proposals.
 
 <a id="pillars"></a>
 
@@ -78,7 +80,7 @@ Use 10,000 documents across two tenants. Reconcile every acknowledged revision. 
 
 **Months 4–6 · T04 · Accountable owner — core platform lead**
 
-Enter after Gate 1. One custody service must handle documents that people edit and reports that need to reproduce an issued record. Split the specialist work between two teams and share identity, grants, audit and recovery.
+Formal entry follows Gate 1. [Review the local experiments](verification.html#P2.1) for both workloads. One custody service must handle documents that people edit and reports that need to reproduce an issued record. Share identity, grants, audit and recovery.
 
 ### Working documents
 
@@ -106,6 +108,8 @@ Record every unsupported behaviour in the comparison register. Keep unsupported 
 
 ## Phase 3 · Move records in both directions
 
+[Run the local migration rehearsal](phase-3.md) · Synthetic checks passed. Formal entry and Gate 3 remain open.
+
 **Months 7–9 · T01 + T04 · Accountable owner — integration lead**
 
 Enter after both engine paths pass Gate 2. Deliver extract, transform and load (ETL) inside ContentDesk. An administrator must be able to plan a transfer, explain an exception and prove the result without running a separate integration product.
@@ -128,6 +132,8 @@ Inject a failed batch and a changed source permission during transfer. Verify th
 <a id="p4"></a>
 
 ## Phase 4 · Make every field verifiable
+
+[Run the synthetic review and administration exercise](phase-4.md) · Degraded scans missed the printed-field target. Gate 4 remains open.
 
 **Months 10–12 · T02 + T04 · Accountable owner — document intelligence lead**
 
@@ -155,6 +161,8 @@ If a class misses its threshold, keep that class manual. Adjust recognition or t
 
 ## Phase 5 · Complete the business workflow
 
+[Run the local renewal pilot](phase-5.md) · Synthetic channel checks passed. The officer study and formal Gate 5 decision remain open.
+
 **Months 13–15 · T03 with T01, T02 and T04 · Accountable owner — product lead**
 
 Enter with at least one approved agreement class and one validated report layout. Deliver the first complete synthetic product pilot. All channels use the same permissions, typed facts, evidence references and review decisions.
@@ -179,6 +187,8 @@ Run balanced trials with 12 officers using equivalent fictional cases. Compare t
 
 ## Phase 6 · Rehearse enterprise operations
 
+[Local build, acceptance evidence and outstanding operational work](phase-6.md)
+
 **Months 16–18 · All pillars · Accountable owner — service reliability lead**
 
 Enter after Gate 5 and a separately costed test plan. Exercise one million physically stored objects containing synthetic data. Record the number of logical documents, versions, pages, stored bytes and derivatives independently.
@@ -201,6 +211,8 @@ Recover from a zone failure within 15 minutes without losing an acknowledged rev
 <a id="p7"></a>
 
 ## Phase 7 · Find the safe size of a cell
+
+[Local four-cell rehearsal, test outcomes and remaining qualification work](phase-7.md)
 
 **Months 19–24 · T04 under all-pillar load · Accountable owner — platform lead**
 
@@ -226,6 +238,8 @@ Publish a per-cell operating limit for documents, retained bytes, peak rates, re
 
 ## Phase 8 · Prove replacement readiness
 
+[Local controls, reversal and outstanding evidence](phase-8.md)
+
 **Months 25–30 · All pillars · Accountable owner — product director**
 
 Enter with the measured cell limit, matched incumbent environments and an independently reviewed test plan. Freeze the versions, workloads, protection levels, costs, clients and acceptance thresholds before comparison. Turn generative AI off for core tests. Report p99, the time within which 99% of eligible requests finish.
@@ -249,6 +263,8 @@ Rehearse one synthetic cohort through read-only comparison, source write freeze,
 <a id="p9"></a>
 
 ## Phase 9 · Qualify billions independently
+
+[Local sample results, signed inventories and outstanding qualification work](phase-9.md)
 
 **Month 31 onward · T04 and the full product · Accountable owner — capacity programme lead**
 
@@ -275,6 +291,8 @@ Proceed only after closing 9A findings and reassessing cost. Recalculate capacit
 <a id="learning"></a>
 
 ## Optional track · Private model learning
+
+[Phase 10 local extension](phase-10.md) exercises dataset boundaries, withdrawal and paired evaluation before any training decision. It runs independently of the outstanding Phase 9 capacity gates.
 
 **Starts with Phase 5 · T02 with T01, T03 and T04 · Accountable owner — AI governance lead**
 

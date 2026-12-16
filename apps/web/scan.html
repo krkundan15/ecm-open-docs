@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ContentDesk · Scan review</title>
+<link rel="stylesheet" href="/desk.css"><link rel="stylesheet" href="/scan.css">
+<script type="module" src="/scan.js"></script>
+</head>
+<body>
+<header><div><strong>ContentDesk</strong><a href="/">Customer workspace</a></div></header>
+<main>
+<div class="kicker" id="ref">Evidence review · OCR / ICR</div>
+<h1 id="title">Scan review</h1>
+<p id="status" role="status">Opening the verified page…</p>
+<div class="alert" id="error" role="alert"></div>
+<div id="desk" hidden>
+<div class="tools">
+<label>Page <select id="page"></select></label>
+<label>Layer <select id="layer"></select></label>
+<label>Read as <select id="mode">
+<option value="print">Printed text</option><option value="digits">Handwritten numbers</option><option value="cursive">Cursive writing</option>
+</select></label>
+<button class="primary" id="run">Read page</button>
+</div>
+<div class="grid">
+<section class="card">
+<div class="row"><h2>Source page</h2><span class="pill good" id="source"></span></div>
+<div class="paper"><canvas id="pageView" aria-label="Grayscale page. Drag to select a line or use region coordinates."></canvas></div>
+<div class="row">
+<small>Drag across one line to read a specific region.</small>
+<button id="reset">Use full page</button>
+</div>
+<details><summary>Region coordinates</summary>
+<form id="coordinates" class="tools">
+<label>Left<input id="x" type="number" min="0" required></label>
+<label>Top<input id="y" type="number" min="0" required></label>
+<label>Width<input id="w" type="number" min="8" required></label>
+<label>Height<input id="h" type="number" min="8" required></label>
+<button>Select region</button></form></details>
+<details><summary>Revision and citation</summary><code id="citation"></code></details>
+<details><summary id="history">Review history</summary><div id="notes"></div></details>
+</section>
+<section class="card">
+<div class="row"><h2>Review readings</h2><span class="pill" id="progress"></span></div>
+<p id="instructions"></p>
+<div id="fields"></div>
+<div id="editor">
+<div class="row"><h3 id="region">Selected line</h3><small id="state"></small></div>
+<div id="cropbox"><canvas id="crop" aria-label="Selected source pixels"></canvas></div>
+<aside id="spelling" hidden>
+<h3>Suggested spelling</h3>
+<p id="changes"></p>
+<small>Two views of the handwriting support this English word choice. Check the original, especially names and uncommon words.</small>
+</aside>
+<aside id="strokes" hidden>
+<h3 id="shapeTitle">Check letter shapes</h3>
+<p id="shapeChanges"></p>
+<small id="shapeHint"></small>
+</aside>
+<aside id="letterCheck" hidden>
+<h3 id="letterTitle">Check c and e</h3>
+<p id="letterChanges"></p>
+<small id="letterHint"></small>
+</aside>
+<div id="readings"></div>
+<div id="initialChoices" hidden>
+<p>The first letter of a possible name changed. Check the scan, then choose a reading or enter your own.</p>
+<div id="nameOptions"></div>
+</div>
+<form id="note">
+<label>Verified text<input id="value" required maxlength="512" autocomplete="off"></label>
+<label>Reason<input id="reason" required minlength="5" maxlength="300" placeholder="What did you check on the original?"></label>
+<button class="primary" id="save">Save manual review</button>
+</form>
+</div>
+</section>
+</div>
+</div>
+</main></body></html>

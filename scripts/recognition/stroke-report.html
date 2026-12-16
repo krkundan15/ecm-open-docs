@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ContentDesk · Connected handwriting evaluation</title>
+@@style@@
+<style>
+tbody tr:nth-child(4) th,tbody tr:nth-child(4) td{border-top:0}
+tbody tr:nth-child(3) th,tbody tr:nth-child(3) td{border-top:2px solid #80a199}
+#list button small{line-height:1.5} .metric{font-size:clamp(38px,5.3vw,70px)}
+</style>
+</head>
+<body>
+<header><div><strong>ContentDesk &nbsp; / &nbsp; Recognition</strong>
+<a href="../../../docs/native-recognition/strokes/README.md">Method and sources</a></div></header>
+<main>
+<div class="tag">@@engine@@ &nbsp; · &nbsp; English &nbsp; · &nbsp; Synthetic data only</div>
+<h1>Reading connected handwriting</h1>
+<div class="hero"><div>
+<small>Scan 2 and Scan 3 on 120 previously unseen lines</small>
+<div class="metric"><span>@@before@@</span><i>→</i><b>@@after@@</b></div>
+<p><strong>@@outcome@@</strong> · @@previous@@ → @@correct@@ exact lines</p>
+<p>Character errors &nbsp; <b>@@edits@@</b> &nbsp; across @@chars@@ characters</p></div>
+<aside><strong>What this measures</strong><br>All 120 complete lines are new. The same synthetic stroke alphabet produced both training and test samples. These results cannot establish accuracy on other writers. Every suggestion still needs review.</aside></div>
+<section><h2>How the reader performed</h2>
+<p>The first two rows make up the final test. One wrong character fails the line. The reader proposed @@proposed@@ lines for 120 populated slots. Empty slots are checked separately.</p>
+<div class="scroll"><table><thead><tr><th>Test group</th><th>Scan 2</th><th>Scan 3</th><th>Exact</th><th>Fixed</th><th>Regressed</th><th>Character error</th></tr></thead>
+<tbody>@@summary@@</tbody></table></div>
+<p class="muted">All 96 pages combined produced @@invented@@ invented values in @@blanks@@ blank slots. The script fonts are a separate regression test.</p>
+</section>
+<section><h2>Where the mistakes came from</h2>
+<p>The previous reader missed five of 40 lines. It read “c” as “e” in four of them and “r” as “n” in one name. A second reader compares the shape of the ink against examples from 100 earlier lines. It corrected all five on replay.</p>
+<p>The first attempt on the next 120 lines reached 113/120 (94.17%). Comparing several estimates of letter height and keeping name checks specific to each word improved the replay to 119/120. Those pages became development examples. Only the final 120 count towards the target above 95%.</p>
+<p><strong>Five misses remain on the final test.</strong> Every one involves “c” read as “e”. Three affect names. Both neural readers agreed on the incorrect spelling “colleet”. One more incorrect line would put the overall result at exactly 95%.</p>
+</section>
+<section><h2>Inspect each changed or missed line</h2>
+<p>Compare the original pixels with both suggestions. The TrOCR reading is shown as an additional check.</p>
+@@examples@@
+<footer><nav><a href="paired.json">Paired readings</a><a href="../../../docs/native-recognition/cursive/index.html">Previous benchmark</a>
+<a href="../../../examples/recognition/cursive-blind.pdf">Final test pages</a></nav></footer>
+</main>
+@@script@@

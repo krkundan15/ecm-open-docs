@@ -1,0 +1,317 @@
+{
+  "sha256": "834d72d37088a7c4a94eea35b5e8854ad9220356c1b31716fa1d509dec5b58d2",
+  "pages": [
+    {
+      "page": 1,
+      "variant": "clean",
+      "cohort": "blindBusiness",
+      "rows": [
+        "add my initials",
+        "",
+        "confirm the cost",
+        "receipt required",
+        "cancel this claim",
+        "change the amount"
+      ]
+    },
+    {
+      "page": 2,
+      "variant": "faded",
+      "cohort": "blindBusiness",
+      "rows": [
+        "interest accrued",
+        "my credit limit",
+        "",
+        "send by courier",
+        "weekly allowance",
+        "payment received"
+      ]
+    },
+    {
+      "page": 3,
+      "variant": "angled",
+      "cohort": "blindBusiness",
+      "rows": [
+        "accept the charge",
+        "check my details",
+        "open an account",
+        "",
+        "withdraw my offer",
+        "balance owing"
+      ]
+    },
+    {
+      "page": 4,
+      "variant": "narrow",
+      "cohort": "blindBusiness",
+      "rows": [
+        "keep receipts",
+        "new access card",
+        "firm has closed",
+        "cancel the cheque",
+        "",
+        "process the refund"
+      ]
+    },
+    {
+      "page": 5,
+      "variant": "clean",
+      "cohort": "blindBusiness",
+      "rows": [
+        "monthly statement",
+        "letter received",
+        "correct my name",
+        "office relocation",
+        "contract renewed",
+        ""
+      ]
+    },
+    {
+      "page": 6,
+      "variant": "faded",
+      "cohort": "blindBusiness",
+      "rows": [
+        "",
+        "save my address",
+        "renew the cover",
+        "accept my request",
+        "credit received",
+        "return to sender"
+      ]
+    },
+    {
+      "page": 7,
+      "variant": "angled",
+      "cohort": "blindBusiness",
+      "rows": [
+        "recover my login",
+        "",
+        "release on request",
+        "current account",
+        "reminder posted",
+        "please call today"
+      ]
+    },
+    {
+      "page": 8,
+      "variant": "narrow",
+      "cohort": "blindBusiness",
+      "rows": [
+        "invoice enclosed",
+        "lodge the claim",
+        "",
+        "issue a receipt",
+        "register a change",
+        "charge waived"
+      ]
+    },
+    {
+      "page": 9,
+      "variant": "clean",
+      "cohort": "blindBusiness",
+      "rows": [
+        "collect the card",
+        "move next week",
+        "please confirm fee",
+        "",
+        "account locked",
+        "overdue payment"
+      ]
+    },
+    {
+      "page": 10,
+      "variant": "faded",
+      "cohort": "blindBusiness",
+      "rows": [
+        "early collection",
+        "update my policy",
+        "case under review",
+        "payment schedule",
+        "",
+        "cancel the cover"
+      ]
+    },
+    {
+      "page": 11,
+      "variant": "angled",
+      "cohort": "blindBusiness",
+      "rows": [
+        "return my cheque",
+        "customer called",
+        "claim approved",
+        "collect the cash",
+        "mail a statement",
+        ""
+      ]
+    },
+    {
+      "page": 12,
+      "variant": "narrow",
+      "cohort": "blindBusiness",
+      "rows": [
+        "",
+        "covered in full",
+        "notice of closure",
+        "policy is current",
+        "reject the offer",
+        "settle in advance"
+      ]
+    },
+    {
+      "page": 13,
+      "variant": "clean",
+      "cohort": "blindNames",
+      "rows": [
+        "send to celia",
+        "",
+        "signed by martin",
+        "visitor at dallas",
+        "sent from kieran",
+        "call hugo"
+      ]
+    },
+    {
+      "page": 14,
+      "variant": "faded",
+      "cohort": "blindNames",
+      "rows": [
+        "letter for cedra",
+        "please notify ruth",
+        "",
+        "post via anton",
+        "agent oliver",
+        "mail to gareth"
+      ]
+    },
+    {
+      "page": 15,
+      "variant": "angled",
+      "cohort": "blindNames",
+      "rows": [
+        "payee jason",
+        "from adrian",
+        "contact eric",
+        "",
+        "message for alex",
+        "ask freya now"
+      ]
+    },
+    {
+      "page": 16,
+      "variant": "narrow",
+      "cohort": "blindNames",
+      "rows": [
+        "dear beatrice",
+        "customer roger",
+        "call steven",
+        "direct to irisane",
+        "",
+        "officer denis"
+      ]
+    },
+    {
+      "page": 17,
+      "variant": "clean",
+      "cohort": "blindNames",
+      "rows": [
+        "send to bruno",
+        "signed by silvia",
+        "visitor at boston",
+        "sent from clare",
+        "call finley",
+        ""
+      ]
+    },
+    {
+      "page": 18,
+      "variant": "faded",
+      "cohort": "blindNames",
+      "rows": [
+        "",
+        "letter for greta",
+        "please notify drew",
+        "post via nadia",
+        "agent alan",
+        "mail to vincent"
+      ]
+    },
+    {
+      "page": 19,
+      "variant": "angled",
+      "cohort": "blindNames",
+      "rows": [
+        "payee leonard",
+        "",
+        "from cristian",
+        "contact simone",
+        "message for helen",
+        "ask raven now"
+      ]
+    },
+    {
+      "page": 20,
+      "variant": "narrow",
+      "cohort": "blindNames",
+      "rows": [
+        "dear morgan",
+        "customer cassie",
+        "",
+        "call rupert",
+        "direct to cody",
+        "officer franco"
+      ]
+    },
+    {
+      "page": 21,
+      "variant": "clean",
+      "cohort": "blindNames",
+      "rows": [
+        "send to maeve",
+        "signed by bevan",
+        "visitor at kent",
+        "",
+        "sent from alice",
+        "call andre"
+      ]
+    },
+    {
+      "page": 22,
+      "variant": "faded",
+      "cohort": "blindNames",
+      "rows": [
+        "letter for ivan",
+        "please notify emma",
+        "post via brian",
+        "agent connor",
+        "",
+        "mail to felicity"
+      ]
+    },
+    {
+      "page": 23,
+      "variant": "angled",
+      "cohort": "blindNames",
+      "rows": [
+        "payee casper",
+        "from edwin",
+        "contact vernon",
+        "message for erika",
+        "ask noah now",
+        ""
+      ]
+    },
+    {
+      "page": 24,
+      "variant": "narrow",
+      "cohort": "blindNames",
+      "rows": [
+        "",
+        "dear daniel",
+        "customer grant",
+        "call bruce",
+        "direct to megan",
+        "officer carla"
+      ]
+    }
+  ]
+}

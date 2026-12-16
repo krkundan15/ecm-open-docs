@@ -1,0 +1,109 @@
+{
+  "sha256": "5ea1e48bbdbd1fd06adc97bca77abe652d5472dfe544cad5e6ada80f2d4342a2",
+  "pages": [
+    {
+      "page": 1,
+      "variant": "clean",
+      "cohort": "final",
+      "rows": [
+        "unlock the locker",
+        "",
+        "deliver before noon",
+        "office is moving",
+        "renew my licence",
+        "secure the records"
+      ]
+    },
+    {
+      "page": 2,
+      "variant": "faded",
+      "cohort": "final",
+      "rows": [
+        "debit next week",
+        "show my charges",
+        "",
+        "return all copies",
+        "pay on arrival",
+        "account closure"
+      ]
+    },
+    {
+      "page": 3,
+      "variant": "angled",
+      "cohort": "final",
+      "rows": [
+        "cross the line",
+        "monthly income",
+        "fee is overdue",
+        "",
+        "scan this page",
+        "keep a duplicate"
+      ]
+    },
+    {
+      "page": 4,
+      "variant": "narrow",
+      "cohort": "final",
+      "rows": [
+        "resolve this case",
+        "insurance policy",
+        "clear the arrears",
+        "authorise a loan",
+        "",
+        "report attached"
+      ]
+    },
+    {
+      "page": 5,
+      "variant": "clean",
+      "cohort": "names",
+      "rows": [
+        "send to keldon",
+        "signed by brook",
+        "visitor at denver",
+        "sent from perlin",
+        "call carven",
+        ""
+      ]
+    },
+    {
+      "page": 6,
+      "variant": "faded",
+      "cohort": "names",
+      "rows": [
+        "",
+        "letter for rylan",
+        "please notify tess",
+        "post via soren",
+        "agent birch",
+        "mail to riven"
+      ]
+    },
+    {
+      "page": 7,
+      "variant": "angled",
+      "cohort": "names",
+      "rows": [
+        "payee merin",
+        "",
+        "from carsten",
+        "contact orlen",
+        "message for carly",
+        "ask darwen now"
+      ]
+    },
+    {
+      "page": 8,
+      "variant": "narrow",
+      "cohort": "names",
+      "rows": [
+        "dear sander",
+        "customer trent",
+        "",
+        "call norvin",
+        "direct to arlen",
+        "officer maris"
+      ]
+    }
+  ]
+}

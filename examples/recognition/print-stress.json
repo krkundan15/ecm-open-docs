@@ -1,0 +1,165 @@
+{
+  "sha256": "229ab8615b75c0ebb92aeb608f8b9123f101a3a83e979b137a013135f43eba50",
+  "pages": [
+    {
+      "page": 1,
+      "variant": "table",
+      "quality": "tilted",
+      "rows": [
+        "Charge 000 (incl. GST)",
+        "AUD 00083.00",
+        "Charge 001 (incl. GST)",
+        "AUD 01253.13",
+        "Charge 002 (incl. GST)",
+        "AUD 02937.26",
+        "",
+        "",
+        "Charge 003 (incl. GST)",
+        "AUD 05135.39",
+        "Charge 004 (incl. GST)",
+        "AUD 07847.52"
+      ],
+      "columns": 2
+    },
+    {
+      "page": 2,
+      "variant": "table",
+      "quality": "faded",
+      "rows": [
+        "Charge 005 (incl. GST)",
+        "AUD 11073.65",
+        "Charge 006 (incl. GST)",
+        "AUD 14813.78",
+        "",
+        "",
+        "Charge 007 (incl. GST)",
+        "AUD 19067.91",
+        "Charge 008 (incl. GST)",
+        "AUD 23835.04",
+        "Charge 009 (incl. GST)",
+        "AUD 29117.17"
+      ],
+      "columns": 2
+    },
+    {
+      "page": 3,
+      "variant": "table",
+      "quality": "tilted",
+      "rows": [
+        "Charge 010 (incl. GST)",
+        "AUD 34913.30",
+        "",
+        "",
+        "Charge 011 (incl. GST)",
+        "AUD 41223.43",
+        "Charge 012 (incl. GST)",
+        "AUD 48047.56",
+        "Charge 013 (incl. GST)",
+        "AUD 55385.69",
+        "Charge 014 (incl. GST)",
+        "AUD 63237.82"
+      ],
+      "columns": 2
+    },
+    {
+      "page": 4,
+      "variant": "table",
+      "quality": "faded",
+      "rows": [
+        "",
+        "",
+        "Charge 015 (incl. GST)",
+        "AUD 71603.95",
+        "Charge 016 (incl. GST)",
+        "AUD 80483.08",
+        "Charge 017 (incl. GST)",
+        "AUD 89877.21",
+        "Charge 018 (incl. GST)",
+        "AUD 99785.34",
+        "Charge 019 (incl. GST)",
+        "AUD 10207.47"
+      ],
+      "columns": 2
+    },
+    {
+      "page": 5,
+      "variant": "table",
+      "quality": "tilted",
+      "rows": [
+        "Charge 020 (incl. GST)",
+        "AUD 21143.60",
+        "Charge 021 (incl. GST)",
+        "AUD 32593.73",
+        "Charge 022 (incl. GST)",
+        "AUD 44557.86",
+        "Charge 023 (incl. GST)",
+        "AUD 57035.99",
+        "Charge 024 (incl. GST)",
+        "AUD 70027.12",
+        "",
+        ""
+      ],
+      "columns": 2
+    },
+    {
+      "page": 6,
+      "variant": "table",
+      "quality": "faded",
+      "rows": [
+        "Charge 025 (incl. GST)",
+        "AUD 83533.25",
+        "Charge 026 (incl. GST)",
+        "AUD 97553.38",
+        "Charge 027 (incl. GST)",
+        "AUD 12087.51",
+        "Charge 028 (incl. GST)",
+        "AUD 27135.64",
+        "",
+        "",
+        "Charge 029 (incl. GST)",
+        "AUD 42697.77"
+      ],
+      "columns": 2
+    },
+    {
+      "page": 7,
+      "variant": "table",
+      "quality": "tilted",
+      "rows": [
+        "Charge 030 (incl. GST)",
+        "AUD 58773.90",
+        "Charge 031 (incl. GST)",
+        "AUD 75363.03",
+        "Charge 032 (incl. GST)",
+        "AUD 92467.16",
+        "",
+        "",
+        "Charge 033 (incl. GST)",
+        "AUD 10085.29",
+        "Charge 034 (incl. GST)",
+        "AUD 28217.42"
+      ],
+      "columns": 2
+    },
+    {
+      "page": 8,
+      "variant": "table",
+      "quality": "faded",
+      "rows": [
+        "Charge 035 (incl. GST)",
+        "AUD 46863.55",
+        "Charge 036 (incl. GST)",
+        "AUD 66023.68",
+        "",
+        "",
+        "Charge 037 (incl. GST)",
+        "AUD 85697.81",
+        "Charge 038 (incl. GST)",
+        "AUD 05885.94",
+        "Charge 039 (incl. GST)",
+        "AUD 26587.07"
+      ],
+      "columns": 2
+    }
+  ]
+}

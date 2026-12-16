@@ -1,0 +1,3672 @@
+{
+  "engine": "ContentDesk scan 3",
+  "build": {
+    "modelSet": "14c58d00c7e298d14373726807f4aec3247400e48eb72a2e3c052294a92c109e",
+    "decoder": "fc7424e0797a108053bc24c5692a2130ce71ecdb60f50effd2dd6832965db582",
+    "readers": "5989f6ff12c8a168fc3516508de8c4dd9fd692bb954b2bc268bafdaecb3870a2",
+    "guard": "d4317c3377f9a2fbfee85edb3cd55f215beeb074cfa9b465dc9b5246e5e2326a",
+    "alignment": "f549e93ea401db09b870941ec9f4abf35298307cb6fd767d19032f276a020ac0",
+    "strokeReader": "a21cc9f2d4968b0d3ac4d56f3c4d3ee7f3df94cd0c7dc7eac55f8f34560206fc",
+    "profileHash": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+  },
+  "records": [
+    {
+      "file": "cursive-holdout",
+      "page": 2,
+      "variant": "faded",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "c597688d4ce6d84697cd6f3565ec4683c2aee04ed65d979e6fc2dc09b4612374",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "urgent case review",
+        "cash received",
+        "",
+        "verify the total",
+        "update contact",
+        "move the balance"
+      ],
+      "fields": [
+        {
+          "value": "urgent case review",
+          "box": [
+            83,
+            23,
+            538,
+            101
+          ],
+          "readings": {
+            "PP-OCRv6": "urgent case review",
+            "TrOCR base": "supponent career \""
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "urgent case review"
+        },
+        {
+          "value": "cash received",
+          "box": [
+            45,
+            152,
+            390,
+            92
+          ],
+          "readings": {
+            "PP-OCRv6": "cash neeeived",
+            "TrOCR base": "coast-receased"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "cash neeeived",
+              "edits": [
+                {
+                  "index": 1,
+                  "from": "neeeived",
+                  "to": "received",
+                  "name": false,
+                  "gain": 2.5155
+                }
+              ],
+              "scale": 1,
+              "loss": 0.868
+            }
+          },
+          "baseline": "cash neeeived"
+        },
+        {
+          "value": "verify the total",
+          "box": [
+            32,
+            424,
+            457,
+            125
+          ],
+          "readings": {
+            "PP-OCRv6": "verify the total",
+            "TrOCR base": "sverify the textual"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "verify the total"
+        },
+        {
+          "value": "uplate contact",
+          "box": [
+            75,
+            567,
+            421,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "uplate contaet",
+            "TrOCR base": "\" specialize considered"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "uplate contaet",
+              "edits": [
+                {
+                  "index": 1,
+                  "from": "contaet",
+                  "to": "contact",
+                  "name": false,
+                  "gain": 0.5412
+                }
+              ],
+              "scale": 1,
+              "loss": 1.437
+            }
+          },
+          "baseline": "uplate contaet"
+        },
+        {
+          "value": "move the balance",
+          "box": [
+            35,
+            704,
+            500,
+            98
+          ],
+          "readings": {
+            "PP-OCRv6": "move the balanee",
+            "TrOCR base": "where the balance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "balanee",
+                "to": "balance",
+                "logRatios": [
+                  -3.5373,
+                  -2.0713
+                ]
+              }
+            ],
+            "alternate": "move the balanee",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "move the balance"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 4,
+      "variant": "narrow",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "7b46ca6b1ded8a04bfda32b8bfcb381b2909fb702dc30f735cd1ee508fc1c221",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "early settlement",
+        "collect the parcel",
+        "cover expires soon",
+        "pay by cheque",
+        "",
+        "transfer cancelled"
+      ],
+      "fields": [
+        {
+          "value": "early settlement",
+          "box": [
+            68,
+            18,
+            401,
+            105
+          ],
+          "readings": {
+            "PP-OCRv6": "early settlement",
+            "TrOCR base": "early settlement ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "early settlement"
+        },
+        {
+          "value": "collect the parcel",
+          "box": [
+            78,
+            149,
+            432,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "collect the pareel",
+            "TrOCR base": "cosfleet the parcel"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "pareel",
+                "to": "parcel",
+                "logRatios": [
+                  -5.0557,
+                  2.1431
+                ]
+              }
+            ],
+            "alternate": "collect the parcel",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "collect the parcel"
+        },
+        {
+          "value": "cover expires soon",
+          "box": [
+            99,
+            311,
+            427,
+            87
+          ],
+          "readings": {
+            "PP-OCRv6": "cover expines soon",
+            "TrOCR base": "German experiences seem"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "expines",
+                "to": "expires",
+                "logRatios": [
+                  -1.4809,
+                  -1.3053
+                ]
+              }
+            ],
+            "alternate": "cover expines soon",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "cover expires soon"
+        },
+        {
+          "value": "pay by cheque",
+          "box": [
+            101,
+            439,
+            362,
+            106
+          ],
+          "readings": {
+            "PP-OCRv6": "pay by cheque",
+            "TrOCR base": "speay by colleague"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "pay by cheque"
+        },
+        {
+          "value": "transfer cancelled",
+          "box": [
+            81,
+            715,
+            440,
+            105
+          ],
+          "readings": {
+            "PP-OCRv6": "transfer caneelled",
+            "TrOCR base": "transfer cancelled"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "caneelled",
+                "to": "cancelled",
+                "logRatios": [
+                  -6.1088,
+                  -3.564
+                ]
+              }
+            ],
+            "alternate": "transfer caneelled",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "transfer cancelled"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 6,
+      "variant": "faded",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "d7d6cc673a3accf24ea354a7a571fbb740cb9486dd66bb1e4877881f948b2da1",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "",
+        "schedule a visit",
+        "final payment date",
+        "decline the offer",
+        "print two copies",
+        "resend the letter"
+      ],
+      "fields": [
+        {
+          "value": "schedule a visit",
+          "box": [
+            94,
+            151,
+            442,
+            92
+          ],
+          "readings": {
+            "PP-OCRv6": "sehedule a visit",
+            "TrOCR base": "setheetable a visit ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "sehedule",
+                "to": "schedule",
+                "logRatios": [
+                  -4.8758,
+                  -4.2953
+                ]
+              }
+            ],
+            "alternate": "sehedule a visit",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "schedule a visit"
+        },
+        {
+          "value": "final payment date",
+          "box": [
+            99,
+            288,
+            549,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "final payment date",
+            "TrOCR base": "financial management debate ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "final payment date"
+        },
+        {
+          "value": "decline the offer",
+          "box": [
+            44,
+            422,
+            482,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "deeline the offer",
+            "TrOCR base": "alpellisse the offer"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "deeline the offer",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "deeline the offer",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "deeline",
+                  "to": "decline",
+                  "name": false,
+                  "gain": 0.4922
+                }
+              ],
+              "scale": 1.1,
+              "loss": 1.1767
+            }
+          },
+          "baseline": "deeline the offer"
+        },
+        {
+          "value": "print two copies",
+          "box": [
+            20,
+            577,
+            468,
+            106
+          ],
+          "readings": {
+            "PP-OCRv6": "print two copies",
+            "TrOCR base": "against tax-000000companies ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "print two copies"
+        },
+        {
+          "value": "resend the letter",
+          "box": [
+            87,
+            708,
+            483,
+            93
+          ],
+          "readings": {
+            "PP-OCRv6": "resend the letter",
+            "TrOCR base": "reissued the letter ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "resend the letter"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 8,
+      "variant": "narrow",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "fc12de79bb29a7a38e8fe85be6fd920228c3e36df493ee13c8d823bf98947d03",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "review all fees",
+        "correct the entry",
+        "",
+        "claim accepted",
+        "balance carried",
+        "no payment due"
+      ],
+      "fields": [
+        {
+          "value": "review all fees",
+          "box": [
+            48,
+            8,
+            359,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "neview all fees",
+            "TrOCR base": "reviews are well ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "neview",
+                "to": "review",
+                "logRatios": [
+                  -0.2617,
+                  9.2608
+                ]
+              }
+            ],
+            "alternate": "review all fees",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "review all fees"
+        },
+        {
+          "value": "correct the entry",
+          "box": [
+            51,
+            153,
+            408,
+            114
+          ],
+          "readings": {
+            "PP-OCRv6": "correet the entry",
+            "TrOCR base": "centrement the entry"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "corneet the entry",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "correet the entry",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "correet",
+                  "to": "correct",
+                  "name": false,
+                  "gain": 0.119
+                }
+              ],
+              "scale": 1.22,
+              "loss": 1.0699
+            }
+          },
+          "baseline": "correet the entry"
+        },
+        {
+          "value": "claim aecepted",
+          "box": [
+            104,
+            426,
+            369,
+            117
+          ],
+          "readings": {
+            "PP-OCRv6": "claim aeeepted",
+            "TrOCR base": "claim accepted"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "claim aeeepted",
+              "edits": [
+                {
+                  "index": 1,
+                  "from": "aeeepted",
+                  "to": "aecepted",
+                  "name": false,
+                  "gain": 0.4646
+                }
+              ],
+              "scale": 1.1,
+              "loss": 1.1336
+            }
+          },
+          "baseline": "claim aeeepted"
+        },
+        {
+          "value": "balance carried",
+          "box": [
+            54,
+            568,
+            385,
+            92
+          ],
+          "readings": {
+            "PP-OCRv6": "balanee carried",
+            "TrOCR base": "balance carried"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "balanee",
+                "to": "balance",
+                "logRatios": [
+                  -3.006,
+                  -2.0277
+                ]
+              }
+            ],
+            "alternate": "balanee carried",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "balance carried"
+        },
+        {
+          "value": "no payment due",
+          "box": [
+            53,
+            710,
+            408,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "no payment due",
+            "TrOCR base": "over payment due"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "no payment due"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 10,
+      "variant": "faded",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "462bc6ac4f274cf93f1602838c0b1b7f9c03fbeba976039557053651e3c9d302",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "verify my identity",
+        "send the receipt",
+        "claim rejected",
+        "new contact number",
+        "",
+        "missing document"
+      ],
+      "fields": [
+        {
+          "value": "verify my identity",
+          "box": [
+            102,
+            19,
+            512,
+            105
+          ],
+          "readings": {
+            "PP-OCRv6": "verify my identity",
+            "TrOCR base": "averagefully every interesting"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "verify my identity"
+        },
+        {
+          "value": "send the receipt",
+          "box": [
+            89,
+            151,
+            465,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "send the reeeipt",
+            "TrOCR base": "sensual three successful"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "reeeipt",
+                "to": "receipt",
+                "logRatios": [
+                  -3.5862,
+                  -1.1227
+                ]
+              }
+            ],
+            "alternate": "send the reeeipt",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "send the receipt"
+        },
+        {
+          "value": "claim rejected",
+          "box": [
+            50,
+            295,
+            424,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "claim rejeeted",
+            "TrOCR base": "alrain registered"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "rejeeted",
+                "to": "rejected",
+                "logRatios": [
+                  -2.1829,
+                  -2.344
+                ]
+              }
+            ],
+            "alternate": "claim rejeeted",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "claim rejected"
+        },
+        {
+          "value": "new contact number",
+          "box": [
+            68,
+            442,
+            571,
+            81
+          ],
+          "readings": {
+            "PP-OCRv6": "new contaet number",
+            "TrOCR base": "new-centered number ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "contaet",
+                "to": "contact",
+                "logRatios": [
+                  -1.6412,
+                  -5.7965
+                ]
+              }
+            ],
+            "alternate": "new contaet number",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "new contact number"
+        },
+        {
+          "value": "missing document",
+          "box": [
+            43,
+            711,
+            520,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "missing doeument",
+            "TrOCR base": "swissizing assessment"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "doeument",
+                "to": "document",
+                "logRatios": [
+                  -5.7526,
+                  -2.1222
+                ]
+              }
+            ],
+            "alternate": "missing doeument",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "missing document"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 12,
+      "variant": "narrow",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "6a8206ad4c90e03c276b5aaff585700b236d9ac295b4f4a22e62f8fb1be230fd",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "",
+        "cancel my booking",
+        "pay tax monthly",
+        "record a complaint",
+        "check account fees",
+        "branch transfer"
+      ],
+      "fields": [
+        {
+          "value": "cancel my booking",
+          "box": [
+            47,
+            142,
+            456,
+            126
+          ],
+          "readings": {
+            "PP-OCRv6": "caneel my booking",
+            "TrOCR base": "carnevel my hooking"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "caneel my booking",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "caneel my booking",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "caneel",
+                  "to": "cancel",
+                  "name": false,
+                  "gain": 0.5717
+                }
+              ],
+              "scale": 1.1,
+              "loss": 1.0057
+            }
+          },
+          "baseline": "caneel my booking"
+        },
+        {
+          "value": "pay tax monthly",
+          "box": [
+            109,
+            290,
+            405,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "pay tax monthly",
+            "TrOCR base": "spany tax monthly"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "pay tax monthly"
+        },
+        {
+          "value": "record a complaint",
+          "box": [
+            58,
+            432,
+            459,
+            107
+          ],
+          "readings": {
+            "PP-OCRv6": "reeord a complaint",
+            "TrOCR base": "recommand a commonplaceist"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "reeord",
+                "to": "record",
+                "logRatios": [
+                  -1.4215,
+                  -0.9296
+                ]
+              }
+            ],
+            "alternate": "reeord a complaint",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "record a complaint"
+        },
+        {
+          "value": "check account fees",
+          "box": [
+            90,
+            565,
+            452,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "cheek aeeount fees",
+            "TrOCR base": "check account fees ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "cheek aeeount fees",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "cheek",
+                  "to": "check",
+                  "name": false,
+                  "gain": 0.403
+                },
+                {
+                  "index": 1,
+                  "from": "aeeount",
+                  "to": "account",
+                  "name": false,
+                  "gain": 0.236
+                }
+              ],
+              "scale": 1.22,
+              "loss": 0.9032
+            }
+          },
+          "baseline": "cheek aeeount fees"
+        },
+        {
+          "value": "branch transfer",
+          "box": [
+            40,
+            704,
+            387,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "braneh transfer",
+            "TrOCR base": "branch transfer ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "braneh",
+                "to": "branch",
+                "logRatios": [
+                  -5.761,
+                  -2.0814
+                ]
+              }
+            ],
+            "alternate": "braneh transfer",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "branch transfer"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 14,
+      "variant": "faded",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "86749f63a6f356c8d793904903bb2087e3479870143199aedb3d0a4e76325c60",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "letter for darcy",
+        "please notify erin",
+        "",
+        "post via cedric",
+        "agent roland",
+        "mail to devin"
+      ],
+      "fields": [
+        {
+          "value": "letter for darcy",
+          "box": [
+            65,
+            8,
+            457,
+            117
+          ],
+          "readings": {
+            "PP-OCRv6": "letter for darey",
+            "TrOCR base": "letter for Germany"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "letter for darey",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "letter for darey",
+              "edits": [
+                {
+                  "index": 2,
+                  "from": "darey",
+                  "to": "darcy",
+                  "name": true,
+                  "gain": 1.1524
+                }
+              ],
+              "scale": 1,
+              "loss": 1.1189
+            }
+          },
+          "baseline": "letter for darey"
+        },
+        {
+          "value": "please notify erin",
+          "box": [
+            59,
+            145,
+            522,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "please notify erin",
+            "TrOCR base": "pelcome netify crisis"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "please notify erin",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "please notify erin"
+        },
+        {
+          "value": "post via cedric",
+          "box": [
+            62,
+            434,
+            434,
+            105
+          ],
+          "readings": {
+            "PP-OCRv6": "post via cedrie",
+            "TrOCR base": "present wise creative"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "post via cedrie",
+              "edits": [
+                {
+                  "index": 2,
+                  "from": "cedrie",
+                  "to": "cedric",
+                  "name": true,
+                  "gain": 0.2242
+                }
+              ],
+              "scale": 1,
+              "loss": 1.0321
+            }
+          },
+          "baseline": "post via cedrie"
+        },
+        {
+          "value": "agent roland",
+          "box": [
+            94,
+            569,
+            381,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "agent roland",
+            "TrOCR base": "cagment released"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "agent roland"
+        },
+        {
+          "value": "mail to devin",
+          "box": [
+            35,
+            712,
+            381,
+            87
+          ],
+          "readings": {
+            "PP-OCRv6": "mail to devin",
+            "TrOCR base": "small tea debris ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "mail to devin",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "mail to devin"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 16,
+      "variant": "narrow",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "e2195adbff471d90c0456abae3c0d3aa82177eb792dd1656e61809b84bb152a8",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "dear lauren",
+        "customer tanner",
+        "call enric",
+        "direct to carson",
+        "",
+        "officer neil"
+      ],
+      "fields": [
+        {
+          "value": "dear lauren",
+          "box": [
+            102,
+            15,
+            294,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "dear lauren",
+            "TrOCR base": "clear learners"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "dear lauren",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "dear lauren"
+        },
+        {
+          "value": "customer tanner",
+          "box": [
+            77,
+            165,
+            384,
+            73
+          ],
+          "readings": {
+            "PP-OCRv6": "customer tanner",
+            "TrOCR base": "customer tanner"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "customer tanner"
+        },
+        {
+          "value": "call enric",
+          "box": [
+            66,
+            296,
+            241,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "call enrie",
+            "TrOCR base": "call ennie ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "call enrie",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "call enrie",
+              "edits": [
+                {
+                  "index": 1,
+                  "from": "enrie",
+                  "to": "enric",
+                  "name": true,
+                  "gain": 0.1912
+                }
+              ],
+              "scale": 1.35,
+              "loss": 1.0433
+            }
+          },
+          "baseline": "call enrie"
+        },
+        {
+          "value": "direct to carson",
+          "box": [
+            71,
+            442,
+            377,
+            75
+          ],
+          "readings": {
+            "PP-OCRv6": "dineet to carson",
+            "TrOCR base": "direct to canseen"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "dineet to carson",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "dineet to carson",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "dineet",
+                  "to": "direct",
+                  "name": false,
+                  "gain": 3.3546
+                }
+              ],
+              "scale": 1.22,
+              "loss": 1.159
+            }
+          },
+          "baseline": "dineet to carson"
+        },
+        {
+          "value": "officer neil",
+          "box": [
+            105,
+            702,
+            296,
+            126
+          ],
+          "readings": {
+            "PP-OCRv6": "offieer neil",
+            "TrOCR base": "officier nail ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "offieer neil",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "offieer",
+                  "to": "officer",
+                  "name": false,
+                  "gain": 0.2041
+                }
+              ],
+              "scale": 1.35,
+              "loss": 1.5491
+            }
+          },
+          "baseline": "offieer neil"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 18,
+      "variant": "faded",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "8f60589e13a80b102b4129c7c41cbda8673f61075ec53586418ff411a7d66444",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "",
+        "letter for varun",
+        "please notify ann",
+        "post via cameron",
+        "agent celine",
+        "mail to calvin"
+      ],
+      "fields": [
+        {
+          "value": "letter for varun",
+          "box": [
+            57,
+            150,
+            444,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "letter for varun",
+            "TrOCR base": "letter from overseas ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "letter for varun"
+        },
+        {
+          "value": "please notify ann",
+          "box": [
+            79,
+            294,
+            507,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "please notify ann",
+            "TrOCR base": "pelcome rectify course ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "please notify ann"
+        },
+        {
+          "value": "post via cameron",
+          "box": [
+            110,
+            445,
+            498,
+            93
+          ],
+          "readings": {
+            "PP-OCRv6": "post via cameron",
+            "TrOCR base": "present since CERNINGTONs ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "post via cameron"
+        },
+        {
+          "value": "agent celine",
+          "box": [
+            106,
+            563,
+            361,
+            125
+          ],
+          "readings": {
+            "PP-OCRv6": "agent celine",
+            "TrOCR base": "agest celine ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "agent celine",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "agent celine"
+        },
+        {
+          "value": "mail to calvin",
+          "box": [
+            76,
+            709,
+            414,
+            91
+          ],
+          "readings": {
+            "PP-OCRv6": "mail to calvin",
+            "TrOCR base": "small tea callsign ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "mail to calvin"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 20,
+      "variant": "narrow",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "3a3c490966aa750ee36a132f2ca0e79e7c8e1ad8b0179acf5325006a62cb41ff",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "dear sylvia",
+        "customer reece",
+        "",
+        "call orson",
+        "direct to marcus",
+        "officer cyrus"
+      ],
+      "fields": [
+        {
+          "value": "dear sylvia",
+          "box": [
+            48,
+            13,
+            279,
+            114
+          ],
+          "readings": {
+            "PP-OCRv6": "dear sylvia",
+            "TrOCR base": "clear , , celebrities ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "dear sylvia"
+        },
+        {
+          "value": "customer reece",
+          "box": [
+            52,
+            170,
+            356,
+            67
+          ],
+          "readings": {
+            "PP-OCRv6": "customer reeee",
+            "TrOCR base": "custom-"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "customer reeee",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "customer reeee",
+              "edits": [
+                {
+                  "index": 1,
+                  "from": "reeee",
+                  "to": "reece",
+                  "name": true,
+                  "gain": 0.2962
+                }
+              ],
+              "scale": 1.1,
+              "loss": 1.046
+            }
+          },
+          "baseline": "customer reeee"
+        },
+        {
+          "value": "call orson",
+          "box": [
+            62,
+            431,
+            259,
+            88
+          ],
+          "readings": {
+            "PP-OCRv6": "call onson",
+            "TrOCR base": "call on season ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "call onson",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "call onson",
+              "edits": [
+                {
+                  "index": 1,
+                  "from": "onson",
+                  "to": "orson",
+                  "name": true,
+                  "gain": 2.1758
+                }
+              ],
+              "scale": 1.22,
+              "loss": 1.0963
+            }
+          },
+          "baseline": "call onson"
+        },
+        {
+          "value": "direct to marcus",
+          "box": [
+            80,
+            573,
+            398,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "direet to mareus",
+            "TrOCR base": "adineet to marreus ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "direet",
+                "to": "direct",
+                "logRatios": [
+                  -3.2949,
+                  -5.6238
+                ]
+              }
+            ],
+            "alternate": "dineet to mareus",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "direct to mareus",
+              "edits": [
+                {
+                  "index": 2,
+                  "from": "mareus",
+                  "to": "marcus",
+                  "name": true,
+                  "gain": 1.3332
+                }
+              ],
+              "scale": 1.1,
+              "loss": 1.5976
+            }
+          },
+          "baseline": "direct to mareus"
+        },
+        {
+          "value": "officer cyrus",
+          "box": [
+            112,
+            708,
+            323,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "offieer cyrus",
+            "TrOCR base": "officier Cyrus ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "offieer cyrus",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "offieer",
+                  "to": "officer",
+                  "name": false,
+                  "gain": 0.8449
+                }
+              ],
+              "scale": 1.22,
+              "loss": 1.1287
+            }
+          },
+          "baseline": "offieer cyrus"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 22,
+      "variant": "faded",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "553a1697eee49e9a36e0ab5df3974aa5069df05ae5afbc223f2ff4611e9091c2",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "letter for lucas",
+        "please notify iris",
+        "post via darren",
+        "agent romeo",
+        "",
+        "mail to conrad"
+      ],
+      "fields": [
+        {
+          "value": "letter for lucas",
+          "box": [
+            115,
+            15,
+            442,
+            106
+          ],
+          "readings": {
+            "PP-OCRv6": "letter for lueas",
+            "TrOCR base": "letter for success ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "letter for lueas",
+              "edits": [
+                {
+                  "index": 2,
+                  "from": "lueas",
+                  "to": "lucas",
+                  "name": true,
+                  "gain": 0.2775
+                }
+              ],
+              "scale": 1.1,
+              "loss": 1.1013
+            }
+          },
+          "baseline": "letter for lueas"
+        },
+        {
+          "value": "please notify iris",
+          "box": [
+            105,
+            141,
+            490,
+            126
+          ],
+          "readings": {
+            "PP-OCRv6": "please notify iris",
+            "TrOCR base": "spelcome wrestling crisis ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "please notify iris"
+        },
+        {
+          "value": "post via darren",
+          "box": [
+            55,
+            302,
+            444,
+            95
+          ],
+          "readings": {
+            "PP-OCRv6": "post via darnen",
+            "TrOCR base": "\" present brief document"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "post via darren",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "post via darnen",
+              "edits": [
+                {
+                  "index": 2,
+                  "from": "darnen",
+                  "to": "darren",
+                  "name": true,
+                  "gain": 2.7351
+                }
+              ],
+              "scale": 1,
+              "loss": 1.2367
+            }
+          },
+          "baseline": "post via darnen"
+        },
+        {
+          "value": "agent romeo",
+          "box": [
+            109,
+            436,
+            376,
+            110
+          ],
+          "readings": {
+            "PP-OCRv6": "agent romeo",
+            "TrOCR base": "exaggerment , 1,00022000"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "agent romeo"
+        },
+        {
+          "value": "mail to conrad",
+          "box": [
+            104,
+            714,
+            429,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "mail to conrad",
+            "TrOCR base": "small to command"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "mail to conrad"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 24,
+      "variant": "narrow",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "58fec29d3869ad7c502a1c517b84c8b323a39fa835547b2a0b6463cd456589dd",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "",
+        "dear terence",
+        "customer avery",
+        "call evelyn",
+        "direct to leon",
+        "officer noel"
+      ],
+      "fields": [
+        {
+          "value": "dear terence",
+          "box": [
+            81,
+            163,
+            306,
+            74
+          ],
+          "readings": {
+            "PP-OCRv6": "dear terenee",
+            "TrOCR base": "clear tenessee ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "dear terenee",
+              "edits": [
+                {
+                  "index": 1,
+                  "from": "terenee",
+                  "to": "terence",
+                  "name": true,
+                  "gain": 0.3978
+                }
+              ],
+              "scale": 1.1,
+              "loss": 1.1354
+            }
+          },
+          "baseline": "dear terenee"
+        },
+        {
+          "value": "customer avery",
+          "box": [
+            82,
+            300,
+            373,
+            104
+          ],
+          "readings": {
+            "PP-OCRv6": "customer avery",
+            "TrOCR base": "causekeeper every"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "customer avery",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "customer avery"
+        },
+        {
+          "value": "call evelyn",
+          "box": [
+            107,
+            426,
+            286,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "call evelyn",
+            "TrOCR base": "call Evelyn ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "call evelyn"
+        },
+        {
+          "value": "direet to leon",
+          "box": [
+            69,
+            571,
+            333,
+            91
+          ],
+          "readings": {
+            "PP-OCRv6": "direet to leon",
+            "TrOCR base": "dineet to learn"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "dineet to leon",
+            "scale": 1.3,
+            "withheld": {
+              "reason": "possible name",
+              "proposal": "direct to lean"
+            },
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "direet to leon"
+        },
+        {
+          "value": "officer noel",
+          "box": [
+            39,
+            709,
+            295,
+            114
+          ],
+          "readings": {
+            "PP-OCRv6": "offieer noel",
+            "TrOCR base": "officier need"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "offieer noel",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "offieer noel",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "offieer",
+                  "to": "officer",
+                  "name": false,
+                  "gain": 0.1401
+                }
+              ],
+              "scale": 1.22,
+              "loss": 1.1078
+            }
+          },
+          "baseline": "offieer noel"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 1,
+      "variant": "clean",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "51680f47fb81e0d5ddb396684be27a873f373e9e5d10af603f9fbd947ae303ea",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "confirm my balance",
+        "",
+        "restart payments",
+        "lost access code",
+        "please check again",
+        "order new forms"
+      ],
+      "fields": [
+        {
+          "value": "confirm my balance",
+          "box": [
+            33,
+            12,
+            558,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "confirm my balanee",
+            "TrOCR base": "censiform my balance"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "balanee",
+                "to": "balance",
+                "logRatios": [
+                  -3.3677,
+                  -1.7803
+                ]
+              }
+            ],
+            "alternate": "confirm my balanee",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "confirm my balance"
+        },
+        {
+          "value": "restart payments",
+          "box": [
+            108,
+            300,
+            501,
+            110
+          ],
+          "readings": {
+            "PP-OCRv6": "restart payments",
+            "TrOCR base": "western payments payments ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "restart payments"
+        },
+        {
+          "value": "lost access code",
+          "box": [
+            47,
+            430,
+            460,
+            88
+          ],
+          "readings": {
+            "PP-OCRv6": "lost aecess code",
+            "TrOCR base": "last access code"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "aecess",
+                "to": "access",
+                "logRatios": [
+                  -0.6007,
+                  -2.6418
+                ]
+              }
+            ],
+            "alternate": "lost aeeess code",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "lost access code"
+        },
+        {
+          "value": "please check again",
+          "box": [
+            90,
+            568,
+            541,
+            125
+          ],
+          "readings": {
+            "PP-OCRv6": "please cheek again",
+            "TrOCR base": "please check again"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "please cheek again",
+              "edits": [
+                {
+                  "index": 1,
+                  "from": "cheek",
+                  "to": "check",
+                  "name": false,
+                  "gain": 0.5518
+                }
+              ],
+              "scale": 1,
+              "loss": 0.9455
+            }
+          },
+          "baseline": "please cheek again"
+        },
+        {
+          "value": "order new forms",
+          "box": [
+            108,
+            716,
+            496,
+            105
+          ],
+          "readings": {
+            "PP-OCRv6": "order new forms",
+            "TrOCR base": "order new forms ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "order new forms"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 3,
+      "variant": "angled",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "70097dc6d65179af59345366f3ec51bc4ecee038947c4f185a329c211499defa",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "close the dispute",
+        "tax invoice due",
+        "release my deposit",
+        "",
+        "amount reduced",
+        "card is blocked"
+      ],
+      "fields": [
+        {
+          "value": "close the dispute",
+          "box": [
+            73,
+            16,
+            487,
+            117
+          ],
+          "readings": {
+            "PP-OCRv6": "close the dispute",
+            "TrOCR base": "please the dispute"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "close the dispute"
+        },
+        {
+          "value": "tax invoice due",
+          "box": [
+            82,
+            155,
+            425,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "tax invoice due",
+            "TrOCR base": "tax invoice due"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "tax invoice due"
+        },
+        {
+          "value": "release my deposit",
+          "box": [
+            32,
+            295,
+            536,
+            111
+          ],
+          "readings": {
+            "PP-OCRv6": "release my deposit",
+            "TrOCR base": "release my deposit"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "release my deposit"
+        },
+        {
+          "value": "amount reduced",
+          "box": [
+            53,
+            583,
+            456,
+            88
+          ],
+          "readings": {
+            "PP-OCRv6": "amount redueed",
+            "TrOCR base": "amount reduced"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "redueed",
+                "to": "reduced",
+                "logRatios": [
+                  -1.0045,
+                  -1.8753
+                ]
+              }
+            ],
+            "alternate": "amount redueed",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "amount reduced"
+        },
+        {
+          "value": "card is blocked",
+          "box": [
+            110,
+            716,
+            445,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "card is blocked",
+            "TrOCR base": "carred is falsecked"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "card is blocked"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 5,
+      "variant": "clean",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "b682f5ca96042d56276e192d7500bd6a472b945c4e60d63f2023f7c19b0b7301",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "set a new limit",
+        "confirm delivery",
+        "deposit enclosed",
+        "renew the permit",
+        "process the credit",
+        ""
+      ],
+      "fields": [
+        {
+          "value": "set a new limit",
+          "box": [
+            117,
+            18,
+            440,
+            79
+          ],
+          "readings": {
+            "PP-OCRv6": "set a new limit",
+            "TrOCR base": "set a new limit"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "set a new limit"
+        },
+        {
+          "value": "confirm delivery",
+          "box": [
+            78,
+            154,
+            466,
+            114
+          ],
+          "readings": {
+            "PP-OCRv6": "confirm delivery",
+            "TrOCR base": "cessiform delivery"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "confirm delivery"
+        },
+        {
+          "value": "deposit enelosed",
+          "box": [
+            55,
+            293,
+            481,
+            110
+          ],
+          "readings": {
+            "PP-OCRv6": "deposit enelosed",
+            "TrOCR base": "depressist enveloped"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "deposit enelosed",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "deposit enelosed"
+        },
+        {
+          "value": "renew the permit",
+          "box": [
+            35,
+            424,
+            493,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "renew the permit",
+            "TrOCR base": "renever the permit"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "renew the permit"
+        },
+        {
+          "value": "process the credit",
+          "box": [
+            70,
+            576,
+            507,
+            106
+          ],
+          "readings": {
+            "PP-OCRv6": "proeess the credit",
+            "TrOCR base": "processes the credit"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "proeess",
+                "to": "process",
+                "logRatios": [
+                  -5.3905,
+                  -2.0399
+                ]
+              }
+            ],
+            "alternate": "proeess the credit",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "process the credit"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 7,
+      "variant": "angled",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "2d11acb896a9446a433b56c42ef297fcf59d8bf82581148631efed792f29c35f",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "customer deceased",
+        "",
+        "change of address",
+        "export records",
+        "lock my card",
+        "clear the invoice"
+      ],
+      "fields": [
+        {
+          "value": "customer deeeased",
+          "box": [
+            71,
+            28,
+            517,
+            74
+          ],
+          "readings": {
+            "PP-OCRv6": "customer deeeased",
+            "TrOCR base": "customer career ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "customer deeeased",
+            "scale": 1.3,
+            "withheld": {
+              "reason": "possible name",
+              "proposal": "customer deceased"
+            },
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "customer deeeased"
+        },
+        {
+          "value": "change of address",
+          "box": [
+            91,
+            274,
+            517,
+            131
+          ],
+          "readings": {
+            "PP-OCRv6": "change of address",
+            "TrOCR base": "change of address"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "change of address"
+        },
+        {
+          "value": "export records",
+          "box": [
+            99,
+            442,
+            419,
+            101
+          ],
+          "readings": {
+            "PP-OCRv6": "export reeords",
+            "TrOCR base": "expect net records"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "reeords",
+                "to": "records",
+                "logRatios": [
+                  -1.8876,
+                  -1.7902
+                ]
+              }
+            ],
+            "alternate": "export reeords",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "export records"
+        },
+        {
+          "value": "lock my card",
+          "box": [
+            70,
+            559,
+            422,
+            124
+          ],
+          "readings": {
+            "PP-OCRv6": "loek my card",
+            "TrOCR base": "lookers"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "loek",
+                "to": "lock",
+                "logRatios": [
+                  -1.8136,
+                  -3.2091
+                ]
+              }
+            ],
+            "alternate": "loek my card",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "lock my card"
+        },
+        {
+          "value": "clear the invoice",
+          "box": [
+            86,
+            714,
+            471,
+            101
+          ],
+          "readings": {
+            "PP-OCRv6": "clear the invoiee",
+            "TrOCR base": "clear the invoice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "invoiee",
+                "to": "invoice",
+                "logRatios": [
+                  -3.4013,
+                  -2.1091
+                ]
+              }
+            ],
+            "alternate": "clear the invoiee",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "clear the invoice"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 9,
+      "variant": "clean",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "a08f3adebb330aa2aa6fd7d56b12a6d8aad2b8556f68861ac524f258af6d8046",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "cheque returned",
+        "accept the terms",
+        "close this file",
+        "",
+        "credit approved",
+        "request received"
+      ],
+      "fields": [
+        {
+          "value": "cheque returned",
+          "box": [
+            39,
+            7,
+            460,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "cheque neturned",
+            "TrOCR base": "cheague returned"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 1,
+                "from": "neturned",
+                "to": "returned",
+                "logRatios": [
+                  -3.0914,
+                  0.9799
+                ]
+              }
+            ],
+            "alternate": "cheque returned",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "cheque returned"
+        },
+        {
+          "value": "accept the terms",
+          "box": [
+            39,
+            148,
+            475,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "aeeept the terms",
+            "TrOCR base": "accept the terms"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "aeeept the terms",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "aeeept",
+                  "to": "accept",
+                  "name": false,
+                  "gain": 1.0252
+                }
+              ],
+              "scale": 1,
+              "loss": 1.2516
+            }
+          },
+          "baseline": "aeeept the terms"
+        },
+        {
+          "value": "close this file",
+          "box": [
+            73,
+            283,
+            387,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "close this file",
+            "TrOCR base": "please this file"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "close this file"
+        },
+        {
+          "value": "credit approved",
+          "box": [
+            56,
+            572,
+            440,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "credit approved",
+            "TrOCR base": "concealit appearances ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "credit approved"
+        },
+        {
+          "value": "request reeeived",
+          "box": [
+            50,
+            703,
+            467,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "request reeeived",
+            "TrOCR base": "request received"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "nequest neeeived",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "request reeeived"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 11,
+      "variant": "angled",
+      "cohort": "business",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "0d927048925a3616b73950c55026b920ff017657ef1f73240eedc7fed4876b6d",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "amend the notice",
+        "cash on delivery",
+        "increase the cover",
+        "phone after six",
+        "activate my card",
+        ""
+      ],
+      "fields": [
+        {
+          "value": "amend the notice",
+          "box": [
+            52,
+            19,
+            496,
+            94
+          ],
+          "readings": {
+            "PP-OCRv6": "amend the notiee",
+            "TrOCR base": "ampered the notice"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 2,
+                "from": "notiee",
+                "to": "notice",
+                "logRatios": [
+                  -2.2096,
+                  0.0557
+                ]
+              }
+            ],
+            "alternate": "amend the notice",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "amend the notice"
+        },
+        {
+          "value": "cash on delivery",
+          "box": [
+            95,
+            157,
+            479,
+            124
+          ],
+          "readings": {
+            "PP-OCRv6": "cash on delivery",
+            "TrOCR base": "coach on delivery"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "cash on delivery"
+        },
+        {
+          "value": "inerease the cover",
+          "box": [
+            109,
+            300,
+            509,
+            76
+          ],
+          "readings": {
+            "PP-OCRv6": "inenease the cover",
+            "TrOCR base": "insensease the cover"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "inenease the cover",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "inenease",
+                  "to": "inerease",
+                  "name": false,
+                  "gain": 1.959
+                }
+              ],
+              "scale": 0.9,
+              "loss": 0.9251
+            }
+          },
+          "baseline": "inenease the cover"
+        },
+        {
+          "value": "phone after six",
+          "box": [
+            68,
+            434,
+            434,
+            106
+          ],
+          "readings": {
+            "PP-OCRv6": "phone after six",
+            "TrOCR base": "pheome after six"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "phone after six"
+        },
+        {
+          "value": "activate my card",
+          "box": [
+            104,
+            578,
+            506,
+            110
+          ],
+          "readings": {
+            "PP-OCRv6": "aetivate my card",
+            "TrOCR base": "activate my camel"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [
+              {
+                "index": 0,
+                "from": "aetivate",
+                "to": "activate",
+                "logRatios": [
+                  -2.3942,
+                  -3.0794
+                ]
+              }
+            ],
+            "alternate": "aetivate my card",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "activate my card"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 13,
+      "variant": "clean",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "d6fae23b4264ceca3065455c7292e0e41c3dbdacf3a7ecb427ed90fb2f7cde41",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "send to corin",
+        "",
+        "signed by trevor",
+        "visitor at milton",
+        "sent from caelan",
+        "call violet"
+      ],
+      "fields": [
+        {
+          "value": "send to corin",
+          "box": [
+            116,
+            17,
+            380,
+            81
+          ],
+          "readings": {
+            "PP-OCRv6": "send to corin",
+            "TrOCR base": "seemed tea carries ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "send to corin"
+        },
+        {
+          "value": "signed by trevor",
+          "box": [
+            87,
+            291,
+            477,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "signed by trevor",
+            "TrOCR base": "signed by trevor ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "signed by trevor",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "signed by trevor"
+        },
+        {
+          "value": "visitor at milton",
+          "box": [
+            114,
+            435,
+            459,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "visitor at milton",
+            "TrOCR base": "visiter at milton ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "visitor at milton"
+        },
+        {
+          "value": "sent from caelan",
+          "box": [
+            86,
+            578,
+            475,
+            101
+          ],
+          "readings": {
+            "PP-OCRv6": "sent from caelan",
+            "TrOCR base": "sent from caelan ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "sent from caelan"
+        },
+        {
+          "value": "call violet",
+          "box": [
+            42,
+            719,
+            297,
+            79
+          ],
+          "readings": {
+            "PP-OCRv6": "call violet",
+            "TrOCR base": "call violet ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "call violet"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 15,
+      "variant": "angled",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "c6da6ccf8647b8a549e89aac14b8504e450ee1b7356efc647f16e8646558c5c3",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "payee nolan",
+        "from melvin",
+        "contact clive",
+        "",
+        "message for brice",
+        "ask ronan now"
+      ],
+      "fields": [
+        {
+          "value": "payee nolan",
+          "box": [
+            80,
+            21,
+            375,
+            106
+          ],
+          "readings": {
+            "PP-OCRv6": "payee nolan",
+            "TrOCR base": "peayee necken ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "payee nolan"
+        },
+        {
+          "value": "from melvin",
+          "box": [
+            103,
+            151,
+            356,
+            112
+          ],
+          "readings": {
+            "PP-OCRv6": "from melvin",
+            "TrOCR base": "from medicine ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "from melvin"
+        },
+        {
+          "value": "contact clive",
+          "box": [
+            41,
+            310,
+            361,
+            76
+          ],
+          "readings": {
+            "PP-OCRv6": "contaet clive",
+            "TrOCR base": "commentment alive"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "contaet clive",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "contaet",
+                  "to": "contact",
+                  "name": false,
+                  "gain": 0.81
+                }
+              ],
+              "scale": 1,
+              "loss": 1.2152
+            }
+          },
+          "baseline": "contaet clive"
+        },
+        {
+          "value": "message for brice",
+          "box": [
+            34,
+            574,
+            499,
+            118
+          ],
+          "readings": {
+            "PP-OCRv6": "message for briee",
+            "TrOCR base": "message for brief"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "message for brice",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "message for briee",
+              "edits": [
+                {
+                  "index": 2,
+                  "from": "briee",
+                  "to": "brice",
+                  "name": true,
+                  "gain": 0.6111
+                }
+              ],
+              "scale": 0.9,
+              "loss": 0.8563
+            }
+          },
+          "baseline": "message for briee"
+        },
+        {
+          "value": "ask ronan now",
+          "box": [
+            94,
+            707,
+            447,
+            104
+          ],
+          "readings": {
+            "PP-OCRv6": "ask ronan now",
+            "TrOCR base": "castle woman now"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "ask ronan now",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "ask ronan now"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 17,
+      "variant": "clean",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "2fdb4c3ef5b593707fec1b79dc927087bbb264ab89c5869660cadf5cfb330ef8",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "send to robin",
+        "signed by claire",
+        "visitor at duncan",
+        "sent from rory",
+        "call esther",
+        ""
+      ],
+      "fields": [
+        {
+          "value": "send to robin",
+          "box": [
+            112,
+            12,
+            394,
+            91
+          ],
+          "readings": {
+            "PP-OCRv6": "send to robin",
+            "TrOCR base": "sevent to reclaim"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "send to robin"
+        },
+        {
+          "value": "signed by claire",
+          "box": [
+            55,
+            143,
+            469,
+            130
+          ],
+          "readings": {
+            "PP-OCRv6": "signed by claire",
+            "TrOCR base": "sigmued by claims"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "signed by claire"
+        },
+        {
+          "value": "visitor at duncan",
+          "box": [
+            79,
+            298,
+            490,
+            80
+          ],
+          "readings": {
+            "PP-OCRv6": "visitor at dunean",
+            "TrOCR base": "visiter at Dunneann"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "visitor at dunean",
+              "edits": [
+                {
+                  "index": 2,
+                  "from": "dunean",
+                  "to": "duncan",
+                  "name": true,
+                  "gain": 0.2462
+                }
+              ],
+              "scale": 1,
+              "loss": 1.5075
+            }
+          },
+          "baseline": "visitor at dunean"
+        },
+        {
+          "value": "sent from rory",
+          "box": [
+            102,
+            427,
+            437,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "sent from rory",
+            "TrOCR base": "sent from many"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "sent from rory",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "sent from rory"
+        },
+        {
+          "value": "call esther",
+          "box": [
+            108,
+            576,
+            298,
+            82
+          ],
+          "readings": {
+            "PP-OCRv6": "call esther",
+            "TrOCR base": "call either ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "call esther",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "call esther"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 19,
+      "variant": "angled",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "7d92e152d8704884b83c563b1245fca46d9f7420100fb6afbf77e5dd0669cae4",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "payee marvin",
+        "",
+        "from carol",
+        "contact renata",
+        "message for colin",
+        "ask elise now"
+      ],
+      "fields": [
+        {
+          "value": "payee marvin",
+          "box": [
+            107,
+            35,
+            403,
+            92
+          ],
+          "readings": {
+            "PP-OCRv6": "payee marvin",
+            "TrOCR base": "\" REOYEEL marviss"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "payee marvin",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "payee marvin"
+        },
+        {
+          "value": "from carol",
+          "box": [
+            72,
+            285,
+            332,
+            119
+          ],
+          "readings": {
+            "PP-OCRv6": "from carol",
+            "TrOCR base": "from carol"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "from carol"
+        },
+        {
+          "value": "contact renata",
+          "box": [
+            74,
+            445,
+            413,
+            76
+          ],
+          "readings": {
+            "PP-OCRv6": "contact nenata",
+            "TrOCR base": "counted mensata ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "contact nenata",
+              "edits": [
+                {
+                  "index": 1,
+                  "from": "nenata",
+                  "to": "renata",
+                  "name": true,
+                  "gain": 2.4924
+                }
+              ],
+              "scale": 1,
+              "loss": 0.8622
+            }
+          },
+          "baseline": "contact nenata"
+        },
+        {
+          "value": "message for colin",
+          "box": [
+            39,
+            560,
+            515,
+            123
+          ],
+          "readings": {
+            "PP-OCRv6": "message for colin",
+            "TrOCR base": "message for Colin"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "message for colin",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "message for colin"
+        },
+        {
+          "value": "ask elise now",
+          "box": [
+            80,
+            714,
+            403,
+            85
+          ],
+          "readings": {
+            "PP-OCRv6": "ask elise now",
+            "TrOCR base": "ask else new"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "ask elise now",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "ask elise now"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 21,
+      "variant": "clean",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "d3f58fa1ca456c0ae505f2e28e2b39540dc3a2896553072c5da3b9ebe75c9a97",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "send to tricia",
+        "signed by harvey",
+        "visitor at aston",
+        "",
+        "sent from norman",
+        "call devon"
+      ],
+      "fields": [
+        {
+          "value": "send to tricia",
+          "box": [
+            42,
+            21,
+            379,
+            79
+          ],
+          "readings": {
+            "PP-OCRv6": "send to trieia",
+            "TrOCR base": "seved to trivia ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "send to trieia",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "send to trieia",
+              "edits": [
+                {
+                  "index": 2,
+                  "from": "trieia",
+                  "to": "tricia",
+                  "name": true,
+                  "gain": 0.8425
+                }
+              ],
+              "scale": 1,
+              "loss": 0.9802
+            }
+          },
+          "baseline": "send to trieia"
+        },
+        {
+          "value": "signed by harvey",
+          "box": [
+            53,
+            149,
+            495,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "signed by harvey",
+            "TrOCR base": "signed by her crew ,"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "signed by harvey"
+        },
+        {
+          "value": "visitor at aston",
+          "box": [
+            70,
+            301,
+            426,
+            75
+          ],
+          "readings": {
+            "PP-OCRv6": "visitor at aston",
+            "TrOCR base": "visittern at eastern"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "visitor at aston"
+        },
+        {
+          "value": "sent from norman",
+          "box": [
+            72,
+            578,
+            509,
+            101
+          ],
+          "readings": {
+            "PP-OCRv6": "sent from norman",
+            "TrOCR base": "sent from marman"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "sent from norman",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "sent from norman"
+        },
+        {
+          "value": "call devon",
+          "box": [
+            41,
+            714,
+            305,
+            86
+          ],
+          "readings": {
+            "PP-OCRv6": "call devon",
+            "TrOCR base": "call tenons ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "call devon",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "call devon"
+        }
+      ]
+    },
+    {
+      "file": "cursive-holdout",
+      "page": 23,
+      "variant": "angled",
+      "cohort": "recipients",
+      "pdf": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+      "png": "449fd2a51cb84c586ba884ad3a3f01261be715cccf737b0d6d0a53d5d7716975",
+      "width": 1000,
+      "height": 840,
+      "rows": [
+        "payee gloria",
+        "from simon",
+        "contact victor",
+        "message for diane",
+        "ask rosie now",
+        ""
+      ],
+      "fields": [
+        {
+          "value": "payee gloria",
+          "box": [
+            59,
+            16,
+            358,
+            113
+          ],
+          "readings": {
+            "PP-OCRv6": "payee gloria",
+            "TrOCR base": "payee Algeria"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "payee gloria"
+        },
+        {
+          "value": "from simon",
+          "box": [
+            97,
+            145,
+            337,
+            120
+          ],
+          "readings": {
+            "PP-OCRv6": "from simon",
+            "TrOCR base": "from a minimum"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "from simon"
+        },
+        {
+          "value": "contact victor",
+          "box": [
+            67,
+            306,
+            384,
+            81
+          ],
+          "readings": {
+            "PP-OCRv6": "contaet vietor",
+            "TrOCR base": "counted water ."
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec",
+            "stroke": {
+              "before": "contaet vietor",
+              "edits": [
+                {
+                  "index": 0,
+                  "from": "contaet",
+                  "to": "contact",
+                  "name": false,
+                  "gain": 0.7943
+                },
+                {
+                  "index": 1,
+                  "from": "vietor",
+                  "to": "victor",
+                  "name": false,
+                  "gain": 0.2465
+                }
+              ],
+              "scale": 1.1,
+              "loss": 1.0346
+            }
+          },
+          "baseline": "contaet vietor"
+        },
+        {
+          "value": "message for diane",
+          "box": [
+            62,
+            423,
+            524,
+            124
+          ],
+          "readings": {
+            "PP-OCRv6": "message for diane",
+            "TrOCR base": "message for Diane"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "message for diane"
+        },
+        {
+          "value": "ask rosie now",
+          "box": [
+            47,
+            569,
+            395,
+            91
+          ],
+          "readings": {
+            "PP-OCRv6": "ask rosie now",
+            "TrOCR base": "ask rosie new"
+          },
+          "decoding": {
+            "decoder": "ctc-english-1",
+            "vocabulary": "98ef9ec68200c77cb03f81ce4fa924d6e3c5f97dde473506a07c7e544dcebfa5",
+            "edits": [],
+            "alternate": "ask rosie now",
+            "scale": 1.3,
+            "profile": "a3da568e3ba3c9b86fd859839f741f039fcacdd6d8549d1250fa57c02afa72ec"
+          },
+          "baseline": "ask rosie now"
+        }
+      ]
+    }
+  ]
+}

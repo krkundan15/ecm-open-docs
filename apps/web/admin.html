@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ContentDesk · Administration</title><link rel="stylesheet" href="/desk.css"><script type="module" src="/admin.js"></script></head>
+<body>
+<header><div><strong>ContentDesk</strong><a href="/">Customer workspace</a></div></header>
+<main>
+<div id="error" role="alert" class="alert"></div>
+<section id="login" class="card">
+<div class="kicker">Restricted access</div><h1>Admin login</h1>
+<p>Use the code displayed in the local ContentDesk terminal. The session expires after 15 minutes.</p>
+<form id="signIn" autocomplete="off"><label>Administrator code<input type="password" id="code" autocomplete="off" required maxlength="64"></label><button class="primary">Sign in</button></form>
+</section>
+<section id="console" hidden>
+<div class="row"><div><div class="kicker">Administration · Local operator</div><h1>Integrations and performance</h1></div>
+<div class="buttons"><button id="refresh">Refresh</button><button id="logout">Sign out</button></div></div>
+<p id="updated"></p>
+<div class="metrics"><div class="card"><small>Integrations</small><b id="total"></b></div>
+<div class="card"><small>Pending review</small><b id="pending"></b></div>
+<div class="card"><small>Performance</small><b id="gate"></b></div></div>
+<div class="grid">
+<section class="card"><h2>Product integrations</h2><p>Configured for this process. Isolated tools run separately.</p><div id="integrations"></div></section>
+<section class="card"><h2>Service performance</h2><p>Dated rows cover the current UTC month. Other rows show the last 100 eligible requests. Review p99 latency and any failure rate above 0.05%.</p>
+<div id="metrics"></div>
+<p>Exceptions apply only to the measured window. They leave the measured result and release gates unchanged.</p></section>
+</div>
+<section class="card" id="operations">
+<div class="row"><div><div class="kicker">Phase 6 · Synthetic only</div><h2>Recovery rehearsal</h2></div>
+<button id="rehearse" class="primary">Run isolated rehearsal</button></div>
+<p>Use temporary local stores to test key rotation, worker retries and recovery. Live records stay untouched.</p>
+<div id="report" role="status"></div>
+</section>
+<section class="card" id="capacity">
+<div class="row"><div><div class="kicker">Phase 7 · Synthetic only</div><h2>Cell capacity</h2></div>
+<button class="primary" id="exercise">Run four-cell test</button></div>
+<p>Check search, indexing and tenant isolation while a partition moves and returns. The test uses temporary local stores.</p>
+<div id="capacityReport" role="status"></div>
+</section>
+<section class="card" id="readiness">
+<div class="row"><div><div class="kicker">Phase 8 · Synthetic only</div><h2>Replacement readiness</h2></div>
+<button class="primary" id="compare">Run paired rehearsal</button></div>
+<p>Compare two local runs of ContentDesk, then switch a synthetic cohort and reverse the move. No incumbent systems are connected.</p>
+<div id="comparison" role="status"></div>
+</section>
+<section class="card" id="campaigns">
+<div class="kicker">Phase 9 · Synthetic only</div><h2>Scale campaigns</h2>
+<p>Verify the contents of four local stores. Each run uses new keys and a separate signed inventory.</p>
+<div class="buttons">
+<button id="sampleA" class="primary">Run 9A sample</button>
+<button id="sampleB" class="primary">Run 9B sample</button>
+</div>
+<div id="sampleResults" role="status"></div>
+</section>
+<section class="card" id="learning">
+<div class="row"><div><div class="kicker">Phase 10 · Synthetic only</div><h2>Private model controls</h2></div>
+<span class="pill">Training disabled</span></div>
+<p>Check which examples qualify, revoke a source or compare a proposed routing change with the current classifier. Each exercise starts with a fresh local copy.</p>
+<div class="tools">
+<button id="dataset" class="primary">Verify dataset</button>
+<button id="withdrawal">Withdraw a source</button>
+<button id="evaluation">Compare results</button>
+</div>
+<div id="learningResult" role="status"></div>
+</section>
+<section class="card" id="sourceLab">
+<div class="row"><div><div class="kicker">Phase 4 · Single scan</div><h2>Check a signed notice</h2></div>
+<button id="checkSource">Compare source records</button></div>
+<p>Inspect the same damaged image with and without a synthetic record signed before scanning. The OCR result stays unchanged.</p>
+<div id="sourceResult" role="status"></div>
+</section>
+<section class="card" id="delegation" hidden>
+<h2>Read-only MCP client</h2><p>Grant a local client access to renewal discovery and citations until you revoke access, sign out or your admin session expires. A new grant replaces the previous one.</p>
+<div class="tools"><button id="grant">Grant local access</button><button id="revoke">Revoke access</button></div>
+<output id="grantStatus"></output>
+</section>
+<section class="card" id="log"><h2>Recent admin decisions</h2><div id="decisions"></div></section>
+</section>
+</main></body></html>

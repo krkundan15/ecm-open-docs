@@ -1,0 +1,317 @@
+{
+  "sha256": "b670d7e1edd3e27a5918c442c52f3f6736eae45035c8e058d19c14528ff9bc77",
+  "pages": [
+    {
+      "page": 1,
+      "variant": "clean",
+      "cohort": "business",
+      "rows": [
+        "confirm my balance",
+        "",
+        "restart payments",
+        "lost access code",
+        "please check again",
+        "order new forms"
+      ]
+    },
+    {
+      "page": 2,
+      "variant": "faded",
+      "cohort": "business",
+      "rows": [
+        "urgent case review",
+        "cash received",
+        "",
+        "verify the total",
+        "update contact",
+        "move the balance"
+      ]
+    },
+    {
+      "page": 3,
+      "variant": "angled",
+      "cohort": "business",
+      "rows": [
+        "close the dispute",
+        "tax invoice due",
+        "release my deposit",
+        "",
+        "amount reduced",
+        "card is blocked"
+      ]
+    },
+    {
+      "page": 4,
+      "variant": "narrow",
+      "cohort": "business",
+      "rows": [
+        "early settlement",
+        "collect the parcel",
+        "cover expires soon",
+        "pay by cheque",
+        "",
+        "transfer cancelled"
+      ]
+    },
+    {
+      "page": 5,
+      "variant": "clean",
+      "cohort": "business",
+      "rows": [
+        "set a new limit",
+        "confirm delivery",
+        "deposit enclosed",
+        "renew the permit",
+        "process the credit",
+        ""
+      ]
+    },
+    {
+      "page": 6,
+      "variant": "faded",
+      "cohort": "business",
+      "rows": [
+        "",
+        "schedule a visit",
+        "final payment date",
+        "decline the offer",
+        "print two copies",
+        "resend the letter"
+      ]
+    },
+    {
+      "page": 7,
+      "variant": "angled",
+      "cohort": "business",
+      "rows": [
+        "customer deceased",
+        "",
+        "change of address",
+        "export records",
+        "lock my card",
+        "clear the invoice"
+      ]
+    },
+    {
+      "page": 8,
+      "variant": "narrow",
+      "cohort": "business",
+      "rows": [
+        "review all fees",
+        "correct the entry",
+        "",
+        "claim accepted",
+        "balance carried",
+        "no payment due"
+      ]
+    },
+    {
+      "page": 9,
+      "variant": "clean",
+      "cohort": "business",
+      "rows": [
+        "cheque returned",
+        "accept the terms",
+        "close this file",
+        "",
+        "credit approved",
+        "request received"
+      ]
+    },
+    {
+      "page": 10,
+      "variant": "faded",
+      "cohort": "business",
+      "rows": [
+        "verify my identity",
+        "send the receipt",
+        "claim rejected",
+        "new contact number",
+        "",
+        "missing document"
+      ]
+    },
+    {
+      "page": 11,
+      "variant": "angled",
+      "cohort": "business",
+      "rows": [
+        "amend the notice",
+        "cash on delivery",
+        "increase the cover",
+        "phone after six",
+        "activate my card",
+        ""
+      ]
+    },
+    {
+      "page": 12,
+      "variant": "narrow",
+      "cohort": "business",
+      "rows": [
+        "",
+        "cancel my booking",
+        "pay tax monthly",
+        "record a complaint",
+        "check account fees",
+        "branch transfer"
+      ]
+    },
+    {
+      "page": 13,
+      "variant": "clean",
+      "cohort": "recipients",
+      "rows": [
+        "send to corin",
+        "",
+        "signed by trevor",
+        "visitor at milton",
+        "sent from caelan",
+        "call violet"
+      ]
+    },
+    {
+      "page": 14,
+      "variant": "faded",
+      "cohort": "recipients",
+      "rows": [
+        "letter for darcy",
+        "please notify erin",
+        "",
+        "post via cedric",
+        "agent roland",
+        "mail to devin"
+      ]
+    },
+    {
+      "page": 15,
+      "variant": "angled",
+      "cohort": "recipients",
+      "rows": [
+        "payee nolan",
+        "from melvin",
+        "contact clive",
+        "",
+        "message for brice",
+        "ask ronan now"
+      ]
+    },
+    {
+      "page": 16,
+      "variant": "narrow",
+      "cohort": "recipients",
+      "rows": [
+        "dear lauren",
+        "customer tanner",
+        "call enric",
+        "direct to carson",
+        "",
+        "officer neil"
+      ]
+    },
+    {
+      "page": 17,
+      "variant": "clean",
+      "cohort": "recipients",
+      "rows": [
+        "send to robin",
+        "signed by claire",
+        "visitor at duncan",
+        "sent from rory",
+        "call esther",
+        ""
+      ]
+    },
+    {
+      "page": 18,
+      "variant": "faded",
+      "cohort": "recipients",
+      "rows": [
+        "",
+        "letter for varun",
+        "please notify ann",
+        "post via cameron",
+        "agent celine",
+        "mail to calvin"
+      ]
+    },
+    {
+      "page": 19,
+      "variant": "angled",
+      "cohort": "recipients",
+      "rows": [
+        "payee marvin",
+        "",
+        "from carol",
+        "contact renata",
+        "message for colin",
+        "ask elise now"
+      ]
+    },
+    {
+      "page": 20,
+      "variant": "narrow",
+      "cohort": "recipients",
+      "rows": [
+        "dear sylvia",
+        "customer reece",
+        "",
+        "call orson",
+        "direct to marcus",
+        "officer cyrus"
+      ]
+    },
+    {
+      "page": 21,
+      "variant": "clean",
+      "cohort": "recipients",
+      "rows": [
+        "send to tricia",
+        "signed by harvey",
+        "visitor at aston",
+        "",
+        "sent from norman",
+        "call devon"
+      ]
+    },
+    {
+      "page": 22,
+      "variant": "faded",
+      "cohort": "recipients",
+      "rows": [
+        "letter for lucas",
+        "please notify iris",
+        "post via darren",
+        "agent romeo",
+        "",
+        "mail to conrad"
+      ]
+    },
+    {
+      "page": 23,
+      "variant": "angled",
+      "cohort": "recipients",
+      "rows": [
+        "payee gloria",
+        "from simon",
+        "contact victor",
+        "message for diane",
+        "ask rosie now",
+        ""
+      ]
+    },
+    {
+      "page": 24,
+      "variant": "narrow",
+      "cohort": "recipients",
+      "rows": [
+        "",
+        "dear terence",
+        "customer avery",
+        "call evelyn",
+        "direct to leon",
+        "officer noel"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ContentDesk · Evidence review</title><link rel="stylesheet" href="/desk.css"><script type="module" src="/evidence.js"></script></head>
+<body>
+<header><div><strong>ContentDesk</strong><a href="/">Customer workspace</a></div></header>
+<main>
+<div class="kicker">Evidence review · Synthetic form · CUST1001</div>
+<h1>Renewal form</h1>
+<p>Check the original before confirming a value. Your notes stay separate from the document.</p>
+<div class="tools">
+<label>Version<select id="version"><option>2</option><option>1</option><option value="3">3 · Two captures</option><option value="4">4 · Single scan</option></select></label>
+<label>Page<select id="page"><option>1</option><option>2</option></select></label>
+<label>Layer<select id="layer"></select></label><button id="run" class="primary" disabled>Recognise page</button>
+</div>
+<div class="alert" id="error" role="alert"></div>
+<div class="grid" id="work" hidden>
+<section class="card"><div class="row"><h2>Original page</h2><span class="pill good" id="source"></span></div>
+<div class="paper"><canvas id="scan" aria-label="Original form with the selected field outlined"></canvas></div>
+<div class="row"><h3 id="region">Selected region</h3><small id="orientation"></small></div>
+<div id="cropbox"><canvas id="crop" aria-label="Selected original pixels"></canvas></div>
+<div class="alert warn" id="loss" role="status"></div>
+<p id="support" role="status"></p>
+<section id="rescan" hidden><h3>Second capture · manual check</h3>
+<div class="paper"><canvas id="second" aria-label="Original notice from the second capture"></canvas></div>
+<p id="candidate"></p><code id="retryHash"></code></section>
+<details><summary>Source and citation</summary><code id="anchor"></code><code id="checksum"></code></details>
+</section>
+<section class="card"><div class="row"><h2>Field review</h2><small id="engine"></small></div>
+<div id="notice" class="alert warn" role="status"></div><div id="fields"></div>
+<div id="samePage" class="alert warn" role="status"></div>
+<form id="note">
+<label id="valueLabel" for="value">Reviewed value</label><input id="value" maxlength="120" required>
+<label>Reason<input id="reason" minlength="5" maxlength="300" required placeholder="What did you verify on the page?"></label>
+<button class="primary" id="save">Save manual review</button>
+</form>
+<div id="timeline"><h3>Review history</h3><div id="notes"></div></div>
+</section></div>
+</main></body></html>

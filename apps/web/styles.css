@@ -1,6 +1,7 @@
 @font-face{font-family:DM;src:url('/sans.woff2') format('woff2');font-weight:100 1000;font-display:swap}
 :root{--ink:#192b3c;--muted:#677687;--line:#e3e8ed;--green:#08766c;--wash:#eaf7f4;--sidebar:242px;font:14px DM,sans-serif;color:var(--ink);background:#f5f7f9}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body,h1,h2,h3,h4,p{margin:0}
 button,input,select{font:inherit;color:inherit}
 button,select{cursor:pointer}

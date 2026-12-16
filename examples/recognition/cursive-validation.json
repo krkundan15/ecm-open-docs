@@ -1,0 +1,213 @@
+{
+  "sha256": "16e634eab280254f19a9351819694d5de6aa7ec8eee7a7867caa48de9acd83f1",
+  "pages": [
+    {
+      "page": 1,
+      "variant": "clean",
+      "cohort": "fresh",
+      "rows": [
+        "close my account",
+        "",
+        "new postal address",
+        "account is dormant",
+        "change my details",
+        "hold until friday"
+      ]
+    },
+    {
+      "page": 2,
+      "variant": "faded",
+      "cohort": "fresh",
+      "rows": [
+        "waive the fee",
+        "send a copy",
+        "",
+        "issue my card",
+        "call after lunch",
+        "mail the cheque"
+      ]
+    },
+    {
+      "page": 3,
+      "variant": "angled",
+      "cohort": "fresh",
+      "rows": [
+        "replace old card",
+        "authorise access",
+        "annual charge",
+        "",
+        "open a new case",
+        "funds are cleared"
+      ]
+    },
+    {
+      "page": 4,
+      "variant": "narrow",
+      "cohort": "fresh",
+      "rows": [
+        "recover lost files",
+        "reconcile records",
+        "please send cash",
+        "process my claim",
+        "",
+        "balance is correct"
+      ]
+    },
+    {
+      "page": 5,
+      "variant": "clean",
+      "cohort": "fresh",
+      "rows": [
+        "waiting for advice",
+        "signed by owner",
+        "statement is due",
+        "transfer to savings",
+        "urgent bank draft",
+        ""
+      ]
+    },
+    {
+      "page": 6,
+      "variant": "faded",
+      "cohort": "fresh",
+      "rows": [
+        "",
+        "reverse the charge",
+        "receipt attached",
+        "claim is pending",
+        "collect in person",
+        "service centre"
+      ]
+    },
+    {
+      "page": 7,
+      "variant": "angled",
+      "cohort": "fresh",
+      "rows": [
+        "mail was returned",
+        "",
+        "address confirmed",
+        "joint savings",
+        "release the funds",
+        "paid last week"
+      ]
+    },
+    {
+      "page": 8,
+      "variant": "narrow",
+      "cohort": "fresh",
+      "rows": [
+        "send new contract",
+        "last instalment",
+        "",
+        "due next month",
+        "read all clauses",
+        "no further action"
+      ]
+    },
+    {
+      "page": 9,
+      "variant": "clean",
+      "cohort": "fresh",
+      "rows": [
+        "payment is late",
+        "post my receipt",
+        "choose a date",
+        "",
+        "the case is closed",
+        "retain original"
+      ]
+    },
+    {
+      "page": 10,
+      "variant": "faded",
+      "cohort": "fresh",
+      "rows": [
+        "remove the hold",
+        "details enclosed",
+        "new policy issued",
+        "copy is certified",
+        "",
+        "fees in advance"
+      ]
+    },
+    {
+      "page": 11,
+      "variant": "angled",
+      "cohort": "fresh",
+      "rows": [
+        "authorised agent",
+        "please call back",
+        "leave a message",
+        "client declined",
+        "missing signature",
+        ""
+      ]
+    },
+    {
+      "page": 12,
+      "variant": "narrow",
+      "cohort": "fresh",
+      "rows": [
+        "",
+        "limit exceeded",
+        "mark as complete",
+        "debit from savings",
+        "branch is closed",
+        "second reminder"
+      ]
+    },
+    {
+      "page": 13,
+      "variant": "clean",
+      "cohort": "controls",
+      "rows": [
+        "file at zentora",
+        "",
+        "signed by ferva",
+        "my zevrix code",
+        "the cheek mark",
+        "letter to marlen"
+      ]
+    },
+    {
+      "page": 14,
+      "variant": "faded",
+      "cohort": "controls",
+      "rows": [
+        "the coast is clear",
+        "route via vellin",
+        "",
+        "the cost is low",
+        "copy for temlin",
+        "the teal box"
+      ]
+    },
+    {
+      "page": 15,
+      "variant": "angled",
+      "cohort": "controls",
+      "rows": [
+        "ref nordexa",
+        "call renvic now",
+        "we will meet",
+        "",
+        "mark as void",
+        "the seal is red"
+      ]
+    },
+    {
+      "page": 16,
+      "variant": "narrow",
+      "cohort": "controls",
+      "rows": [
+        "mail to davren",
+        "the price fell",
+        "send to calder",
+        "use the old form",
+        "",
+        "the file is safe"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>ContentDesk · Playwright review</title>
+<link rel="stylesheet" href="review.css">
+<script defer src="client.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><svg aria-hidden="true" width="33" height="31" viewBox="0 0 36 34"><path fill="#46b99f" d="M2 4h10l5 5h16v21H2z"/><path fill="white" d="M6 12h23v15H6z"/><path fill="#9cf4d5" d="M6 17h30l-4 13H2z"/></svg>ContentDesk</div>
+  <span class="sub">Playwright review</span><span class="local">Local · Synthetic data</span>
+  <button class="light" id="history">Review log</button>
+</header>
+<div class="shell">
+  <aside>
+    <div class="count"><strong>Test queue</strong><span id="count"></span></div>
+    <progress id="progress" aria-label="Accepted tests" value="0" max="1"></progress>
+    <div class="queue-tools"><input type="search" id="search" placeholder="Find a test" aria-label="Find a test"><button id="current">Current</button></div>
+    <nav id="queue" aria-label="Test previews"></nav>
+  </aside>
+  <main>
+    <div class="titlebar"><span class="eyebrow" id="index">Connecting to Playwright</span><span id="state" role="status"></span></div>
+    <h1 id="title">Waiting for the review session</h1>
+    <div id="meta"></div>
+    <section id="expectation"><h2>What to verify</h2><p id="expected"></p></section>
+    <section class="evidence">
+      <div class="count"><h2>Live evidence</h2><span id="elapsed"></span></div>
+      <div id="output" aria-live="polite">Start with pnpm run review:tests from the project root.</div>
+      <div id="film" hidden>
+        <button id="zoom" aria-label="Enlarge live capture"><img id="shot" alt=""></button>
+        <div id="frames"></div>
+      </div>
+      <div id="data"></div>
+    </section>
+    <div id="warning" role="alert"></div>
+    <footer>
+      <div id="hint"></div>
+      <div id="decisions"></div>
+    </footer>
+  </main>
+</div>
+<dialog id="dialog">
+  <div class="count"><strong id="modalTitle"></strong><button id="close">Close</button></div>
+  <div id="content"></div>
+</dialog>
+</body></html>
